@@ -1,15 +1,15 @@
 {
   "name": "la.maison.creole-website",
   "version": "1.0.0",
-  "main": "site/index.html",
+  "main": "src/index.js",
   "scripts": {
     "format": "prettier -w ./*",
-    "start": "prettier -w site/*; parcel site/index.html --open",
-    "watch": "prettier -w site/*; parcel watch site/index.html --open",
+    "start": "prettier -w src/*; parcel src/index.html --open",
+    "watch": "prettier -w src/*; parcel watch src/index.html --open",
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "parcel build"
   },
-  "source": "site/index.html",
+  "source": "src/index.html",
   "keywords": [],
   "author": "",
   "license": "ISC",

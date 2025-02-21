@@ -3,3 +3,4 @@ dist/
 .vscode/
 .parcel-cache/
 package-lock.json
+src/.DS_Store
