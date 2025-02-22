@@ -119,10 +119,41 @@
   }
 
   :root {
+    --clr-creole-red-300: hsl(0, 82%, 57%);
+    --clr-creole-red-400: hsl(0, 81%, 52%);
+    --clr-creole-red-500: hsl(0, 80%, 47%);
+    --clr-creole-red-600: hsl(0, 79%, 42%);
+    --clr-creole-red-700: hsl(0, 78%, 37%);
+
+    --clr-creole-dark-red-300: hsl(11, 98%, 43%);
+    --clr-creole-dark-red-400: hsl(11, 97%, 38%);
+    --clr-creole-dark-red-500: hsl(11, 96%, 33%);
+    --clr-creole-dark-red-600: hsl(11, 95%, 28%);
+    --clr-creole-dark-red-700: hsl(11, 94%, 23%);
+
+    --clr-creole-green-500: hsl(152, 87%, 40%);
+    --clr-creole-green-500: hsl(152, 86%, 35%);
+    --clr-creole-green-500: hsl(152, 85%, 30%);
+    --clr-creole-green-500: hsl(152, 84%, 25%);
+    --clr-creole-green-500: hsl(152, 83%, 20%);
+
+    --clr-creole-blue-300: hsl(220, 98%, 38%);
+    --clr-creole-blue-400: hsl(220, 97%, 33%);
+    --clr-creole-blue-500: hsl(220, 96%, 28%);
+    --clr-creole-blue-600: hsl(220, 95%, 23%);
+    --clr-creole-blue-700: hsl(220, 94%, 18%);
+
+    --clr-creole-yellow-300: hsl(45, 91%, 63%);
+    --clr-creole-yellow-400: hsl(45, 90%, 58%);
+    --clr-creole-yellow-500: hsl(45, 89%, 53%);
+    --clr-creole-yellow-600: hsl(45, 88%, 48%);
+    --clr-creole-yellow-700: hsl(45, 87%, 43%);
+  }
+
+  :root {
     --text-main: var(--clr-gray-100);
     --text-high-contrast: var(--clr-white);
-    --text-brand-dark: var(--clr-red-600)
-    --text-brand: var(--clr-red-500);
+    --text-brand-dark: var(--clr-red-600) --text-brand: var(--clr-red-500);
     --text-brand-light: var(--clr-red-400);
 
     --background-accent-extra-light: var(--clr-green-300);
@@ -131,17 +162,30 @@
     --background-accent-dark: var(--clr-green-600);
     --background-accent-extra-dark: var(--clr-green-700);
 
-    --accent-extra-light: var(--clr-yellow-300);
-    --accent-light: var(--clr-yellow-400);
-    --accent-main: var(--clr-yellow-500);
-    --accent-dark: var(--clr-yellow-600);
-    --accent-extra-dark: var(--clr-yellow-700);
+    --accent1-extra-light: var(--clr-creole-yellow-300);
+    --accent1-light: var(--clr-creole-yellow-400);
+    --accent1-main: var(--clr-creole-yellow-500);
+    --accent1-dark: var(--clr-creole-yellow-600);
+    --accent1-extra-dark: var(--clr-creole-yellow-700);
 
-    --background-extra-light: var(--clr-brown-300);
-    --background-light: var(--clr-brown-400);
-    --background-main: var(--clr-brown-500);
-    --background-dark: var(--clr-brown-600);
-    --background-extra-dark: var(--clr-brown-700);
+    --accent2-extra-light: var(--clr-creole-blue-300);
+    --accent2-light: var(--clr-creole-blue-400);
+    --accent2-main: var(--clr-creole-blue-500);
+    --accent2-dark: var(--clr-creole-blue-600);
+    --accent2-extra-dark: var(--clr-creole-blue-700);
+
+    --accent3-extra-light: var(--clr-creole-green-300);
+    --accent3-light: var(--clr-creole-green-400);
+    --accent3-main: var(--clr-creole-green-500);
+    --accent3-dark: var(--clr-creole-green-600);
+    --accent3-extra-dark: var(--clr-creole-green-700);
+
+    --background-extra-light: var(--clr-creole-dark-red-300);
+    --background-light: var(--clr-creole-dark-red-400);
+    --background-main: var(--clr-creole-dark-red-500);
+    --background-dark: var(--clr-creole-dark-red-600);
+    --background-extra-dark: var(--clr-creole-dark-red-700);
+
 
     --font-size-heading-sm: var(--fs-700);
     --font-size-heading-regular: var(--fs-800);
@@ -167,7 +211,7 @@
     border-bottom: 1px;
     border-color: grey;
     height: 10vh;
-    background-color: var(--background-main);
+    background-color: var(--accent1-extra-dark);
     width: 100vw;
     display: flex;
     align-items: center;
@@ -207,14 +251,14 @@
   }
   .main {
     padding-top: 80px;
-    margin: 1rem;
+    margin-block: 1rem;
     position: relative;
     top: 10vh;
     width: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background-color: var(--text-brand-light);
+    background-color: var(--background-main);
 
     section {
       padding-block: 1rem;
@@ -233,7 +277,7 @@
     section.story {
       flex-direction: row;
       justify-content: space-around;
-      background-color: var(--accent-dark);
+      background-color: var(--accent3-main);
     }
   }
 
@@ -243,7 +287,7 @@
     > span {
       display: block;
       font-size: var(--font-size-heading-xl);
-      color: var(--accent-dark);
+      color: var(--accent1-light);
     }
   }
 
@@ -259,7 +303,8 @@
     font-weight: 700;
     font-size: var(--font-size-md);
     text-decoration: none;
-    background-color: var(--accent-main);
+    color: var(--text-high-contrast);
+    background-color: var(--accent2-main);
     padding: 0.5rem 1rem;
     border-width: 0px;
     border-radius: var(--border-radius-1);
