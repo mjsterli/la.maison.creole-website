@@ -121,6 +121,7 @@
   :root {
     --text-main: var(--clr-gray-100);
     --text-high-contrast: var(--clr-white);
+    --text-brand-dark: var(--clr-red-600)
     --text-brand: var(--clr-red-500);
     --text-brand-light: var(--clr-red-400);
 
@@ -213,7 +214,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background-color: var(--background-light);
+    background-color: var(--text-brand-light);
 
     section {
       padding-block: 1rem;
@@ -232,7 +233,7 @@
     section.story {
       flex-direction: row;
       justify-content: space-around;
-      background-color: var(--background-accent-dark);
+      background-color: var(--accent-dark);
     }
   }
 
@@ -249,5 +250,18 @@
   body {
     height: 110vh;
     background-color: var(--background-main);
+  }
+
+  .button {
+    display: inline flex;
+    cursor: pointer;
+    font-family: var(--ff-heading);
+    font-weight: 700;
+    font-size: var(--font-size-md);
+    text-decoration: none;
+    background-color: var(--accent-main);
+    padding: 0.5rem 1rem;
+    border-width: 0px;
+    border-radius: var(--border-radius-1);
   }
 }
