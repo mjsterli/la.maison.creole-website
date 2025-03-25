@@ -186,7 +186,6 @@
     --background-dark: var(--clr-creole-dark-red-600);
     --background-extra-dark: var(--clr-creole-dark-red-700);
 
-
     --font-size-heading-sm: var(--fs-700);
     --font-size-heading-regular: var(--fs-800);
     --font-size-heading-lg: var(--fs-900);
@@ -278,6 +277,13 @@
       flex-direction: row;
       justify-content: space-around;
       background-color: var(--accent3-main);
+
+      div.parent {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 2rem;
+      }
     }
   }
 
@@ -308,5 +314,19 @@
     padding: 0.5rem 1rem;
     border-width: 0px;
     border-radius: var(--border-radius-1);
+  }
+
+  .equal-columns {
+    display: grid;
+    gap: 1rem;
+    align-items: start;
+  }
+
+  .card {
+    display: grid;
+    gap: 1rem;
+    align-content: start;
+    justify-items: start;
+    max-width: 240px;
   }
 }

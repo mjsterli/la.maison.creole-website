@@ -1,7 +1,6 @@
 {
   "name": "la.maison.creole-website",
   "version": "1.0.0",
-  "main": "src/index.js",
   "scripts": {
     "format": "prettier -w ./*",
     "start": "prettier -w src/*; parcel src/index.html --open",
@@ -17,5 +16,8 @@
   "dependencies": {
     "parcel": "^2.13.3",
     "prettier": "^3.5.1"
+  },
+  "devDependencies": {
+    "svgo": "^3.3.2"
   }
 }
