@@ -16,6 +16,15 @@ return (
       justifyContent: 'center',     // Horizontal center (optional)
     }}
     >
+    <Box sx={{
+      position: 'absolute',
+      background: 'linear-gradient(0turn, #f69d3c, #3f87a6, #ebf8e1)',
+      height: '100vh',
+      width: '100vw',
+      zIndex: -1
+    }}>
+
+    </Box>
     {/* <Box sx={{flexGrow: 1, border: '10px gold solid', height: '95vh', width: '98vw', position: 'absolute' }}>
     </Box>
     <Box container spacing={0} sx={{border: '10px grey solid', height: '95vh', width: '98vw', position: 'absolute'}}>
@@ -45,7 +54,7 @@ return (
       </Box>
       <Box sx={{boxSizing: 'border-box', height: 'calc(50vh - 8px)', width: '30vw', position: 'absolute', top: 'calc(50vh + 8px)', left: 'calc(30vw + 8px)', border: '10px white solid'}}>
       </Box>
-      <Box sx={{boxSizing: 'border-box', height: 'calc(50vh - 8px)', width: 'calc(40vw - 8px)', position: 'absolute', top: 'calc(50vh + 8px)', left: 'calc(60vw + 8px)', border: '10px white solid', borderRadius: '30px'}}>
+      <Box sx={{boxSizing: 'border-box', height: 'calc(50vh - 8px)', width: 'calc(40vw - 8px)', position: 'absolute', top: 'calc(50vh + 8px)', left: 'calc(60vw + 8px)', border: '10Gpx white solid', borderRadius: '30px'}}>
       </Box>
       <Box sx={{boxSizing: 'border-box', height: 'calc(50vh - 8px)', width: 'calc(40vw - 8px)', position: 'absolute', top: 'calc(50vh + 8px)', left: 'calc(60vw + 8px)', border: '10px white solid'}}>
       </Box>
