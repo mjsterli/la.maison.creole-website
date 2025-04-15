@@ -1,0 +1,219 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+@layer base {
+  :root {
+    --clr-white: hsl(0, 0%, 100%);
+    --clr-gray-100: hsl(0, 0%, 72%);
+    --clr-gray-blue-100: rgba(70, 75, 117, 0.5);
+
+    --clr-green-300: hsl(79, 99%, 25%);
+    --clr-green-400: hsl(79, 97%, 22%);
+    --clr-green-500: hsl(79, 96%, 18%);
+    --clr-green-600: hsl(79, 95%, 12%);
+    --clr-green-700: hsl(79, 93%, 8%);
+
+    --clr-yellow-300: hsl(39, 96%, 68%);
+    --clr-yellow-400: hsl(39, 94%, 62%);
+    --clr-yellow-500: hsl(39, 91%, 50%);
+    --clr-yellow-600: hsl(39, 88%, 44%);
+    --clr-yellow-700: hsl(39, 80%, 38%);
+
+    --clr-beige-300: hsl(22, 56%, 88%);
+    --clr-beige-400: hsl(22, 48%, 79%);
+    --clr-beige-500: hsl(22, 43%, 74%);
+    --clr-beige-600: hsl(22, 38%, 68%);
+    --clr-beige-700: hsl(22, 30%, 60%);
+
+    --clr-brown-300: hsl(11, 68%, 36%);
+    --clr-brown-400: hsl(11, 60%, 28%);
+    --clr-brown-500: hsl(11, 56%, 22%);
+    --clr-brown-600: hsl(11, 50%, 18%);
+    --clr-brown-700: hsl(11, 48%, 16%);
+
+    --clr-red-300: hsl(0, 98%, 40%);
+    --clr-red-400: hsl(0, 97%, 34%);
+    --clr-red-500: hsl(0, 96%, 28%);
+    --clr-red-600: hsl(0, 95%, 20%);
+    --clr-red-700: hsl(0, 94%, 16%);
+
+    --fs-300: 0.875rem;
+    --fs-400: 1rem;
+    --fs-500: 1.125rem;
+    --fs-600: 1.25rem;
+    --fs-700: 1.5rem;
+    --fs-800: 2rem;
+    --fs-900: 3.75rem;
+    --fs-1000: 4.5rem;
+    --fs-1100: 6rem;
+
+    --ff-brand-text: "Victor Mono", serif;
+    --ff-brand-name: "Tangerine", serif;
+    --ff-body: "Roboto", serif;
+  }
+
+  :root {
+    --clr-creole-red-300: hsl(0, 82%, 57%);
+    --clr-creole-red-400: hsl(0, 81%, 52%);
+    --clr-creole-red-500: hsl(0, 80%, 47%);
+    --clr-creole-red-600: hsl(0, 79%, 42%);
+    --clr-creole-red-700: hsl(0, 78%, 37%);
+
+    --clr-creole-dark-red-300: hsl(11, 98%, 43%);
+    --clr-creole-dark-red-400: hsl(11, 97%, 38%);
+    --clr-creole-dark-red-500: hsl(11, 96%, 33%);
+    --clr-creole-dark-red-600: hsl(11, 95%, 28%);
+    --clr-creole-dark-red-700: hsl(11, 94%, 23%);
+
+    --clr-creole-green-500: hsl(152, 87%, 40%);
+    --clr-creole-green-500: hsl(152, 86%, 35%);
+    --clr-creole-green-500: hsl(152, 85%, 30%);
+    --clr-creole-green-500: hsl(152, 84%, 25%);
+    --clr-creole-green-500: hsl(152, 83%, 20%);
+
+    --clr-creole-blue-300: hsl(220, 98%, 38%);
+    --clr-creole-blue-400: hsl(220, 97%, 33%);
+    --clr-creole-blue-500: hsl(220, 96%, 28%);
+    --clr-creole-blue-600: hsl(220, 95%, 23%);
+    --clr-creole-blue-700: hsl(220, 94%, 18%);
+
+    --clr-creole-yellow-300: hsl(45, 91%, 63%);
+    --clr-creole-yellow-400: hsl(45, 90%, 58%);
+    --clr-creole-yellow-500: hsl(45, 89%, 53%);
+    --clr-creole-yellow-600: hsl(45, 88%, 48%);
+    --clr-creole-yellow-700: hsl(45, 87%, 43%);
+  }
+
+  :root {
+    --text-main: var(--clr-gray-100);
+    --text-high-contrast: var(--clr-white);
+    --text-brand-dark: var(--clr-red-600) --text-brand: var(--clr-red-500);
+    --text-brand-light: var(--clr-red-400);
+
+    --background-accent-extra-light: var(--clr-green-300);
+    --background-accent-light: var(--clr-green-400);
+    --background-accent-main: var(--clr-green-500);
+    --background-accent-dark: var(--clr-green-600);
+    --background-accent-extra-dark: var(--clr-green-700);
+    --background-overlay: var(--clr-gray-blue-100);
+
+    --accent1-extra-light: var(--clr-creole-yellow-300);
+    --accent1-light: var(--clr-creole-yellow-400);
+    --accent1-main: var(--clr-creole-yellow-500);
+    --accent1-dark: var(--clr-creole-yellow-600);
+    --accent1-extra-dark: var(--clr-creole-yellow-700);
+
+    --accent2-extra-light: var(--clr-creole-blue-300);
+    --accent2-light: var(--clr-creole-blue-400);
+    --accent2-main: var(--clr-creole-blue-500);
+    --accent2-dark: var(--clr-creole-blue-600);
+    --accent2-extra-dark: var(--clr-creole-blue-700);
+
+    --accent3-extra-light: var(--clr-creole-green-300);
+    --accent3-light: var(--clr-creole-green-400);
+    --accent3-main: var(--clr-creole-green-500);
+    --accent3-dark: var(--clr-creole-green-600);
+    --accent3-extra-dark: var(--clr-creole-green-700);
+
+    --background-extra-light: var(--clr-creole-dark-red-300);
+    --background-light: var(--clr-creole-dark-red-400);
+    --background-main: var(--clr-creole-dark-red-500);
+    --background-dark: var(--clr-creole-dark-red-600);
+    --background-extra-dark: var(--clr-creole-dark-red-700);
+
+    --font-size-heading-sm: var(--fs-700);
+    --font-size-heading-regular: var(--fs-800);
+    --font-size-heading-lg: var(--fs-900);
+    --font-size-heading-xl: var(--fs-1000);
+
+    --font-size-sm: var(--fs-300);
+    --font-size-regular: var(--fs-400);
+    --font-size-md: var(--fs-500);
+    --font-size-lg: var(--fs-600);
+
+    --border-radius-1: 0.25rem;
+    --border-radius-2: 0.5rem;
+    --border-radius-3: 0.75rem;
+  }
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.button {
+  display: inline flex;
+  cursor: pointer;
+  font-family: var(--ff-heading);
+  font-weight: 700;
+  font-size: var(--font-size-md);
+  text-decoration: none;
+  color: var(--clr-creole-blue-500);
+  background-color: var(--clr-white);
+  padding: 0.5rem 1rem;
+  border-width: 0px;
+  border-radius: var(--border-radius-1);
+  position: absolute;
+  right: 3vw;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}

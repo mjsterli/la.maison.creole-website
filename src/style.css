@@ -26,7 +26,8 @@
   }
 
   /* https://www.scottohara.me/blog/2019/01/12/lists-and-safari.html */
-  [role="list"], ul {
+  [role="list"],
+  ul {
     list-style: none;
     margin: 0;
     padding: 0;
@@ -118,8 +119,8 @@
     --fs-1000: 4.5rem;
     --fs-1100: 6rem;
 
-    --ff-brand-text: 'Victor Mono', serif;
-    --ff-brand-name: 'Tangerine', serif;
+    --ff-brand-text: "Victor Mono", serif;
+    --ff-brand-name: "Tangerine", serif;
     --ff-body: "Roboto", serif;
   }
 
@@ -153,8 +154,6 @@
     --clr-creole-yellow-500: hsl(45, 89%, 53%);
     --clr-creole-yellow-600: hsl(45, 88%, 48%);
     --clr-creole-yellow-700: hsl(45, 87%, 43%);
-
-
   }
 
   :root {
@@ -268,8 +267,8 @@
     flex-direction: column;
     /* justify-content: center; */
     background-image:
-      linear-gradient(var(--background-overlay), var(--background-overlay)), 
-      url('assets/la-maison-creole.living-area.jpg');
+      linear-gradient(var(--background-overlay), var(--background-overlay)),
+      url("assets/la-maison-creole.living-area.jpg");
     background-size: cover;
 
     section {
@@ -338,7 +337,7 @@
     max-width: 240px;
   }
 
-  .main-brand-text{
+  .main-brand-text {
     font-family: var(--ff-brand-text);
     font-size: xx-large;
   }
@@ -358,7 +357,7 @@
     display: flex;
     flex-wrap: wrap;
   }
-  
+
   .photo-column {
     flex: 1 0 25%; /* Grow, shrink, basis: 25% */
     box-sizing: border-box;
