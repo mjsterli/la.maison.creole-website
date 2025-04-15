@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "format": "prettier -w ./*",
-    "start": "prettier -w src/*; parcel src/index.html --open",
+    "start": "parcel src/index.html --open",
     "watch": "prettier -w src/*; parcel watch src/index.html --open",
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "parcel build"

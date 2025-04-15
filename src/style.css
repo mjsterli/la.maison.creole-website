@@ -26,7 +26,7 @@
   }
 
   /* https://www.scottohara.me/blog/2019/01/12/lists-and-safari.html */
-  [role="list"] {
+  [role="list"], ul {
     list-style: none;
     margin: 0;
     padding: 0;
@@ -76,6 +76,7 @@
   :root {
     --clr-white: hsl(0, 0%, 100%);
     --clr-gray-100: hsl(0, 0%, 72%);
+    --clr-gray-blue-100: rgba(70, 75, 117, 0.5);
 
     --clr-green-300: hsl(79, 99%, 25%);
     --clr-green-400: hsl(79, 97%, 22%);
@@ -114,7 +115,11 @@
     --fs-700: 1.5rem;
     --fs-800: 2rem;
     --fs-900: 3.75rem;
+    --fs-1000: 4.5rem;
+    --fs-1100: 6rem;
 
+    --ff-brand-text: 'Victor Mono', serif;
+    --ff-brand-name: 'Tangerine', serif;
     --ff-body: "Roboto", serif;
   }
 
@@ -148,6 +153,8 @@
     --clr-creole-yellow-500: hsl(45, 89%, 53%);
     --clr-creole-yellow-600: hsl(45, 88%, 48%);
     --clr-creole-yellow-700: hsl(45, 87%, 43%);
+
+
   }
 
   :root {
@@ -161,6 +168,7 @@
     --background-accent-main: var(--clr-green-500);
     --background-accent-dark: var(--clr-green-600);
     --background-accent-extra-dark: var(--clr-green-700);
+    --background-overlay: var(--clr-gray-blue-100);
 
     --accent1-extra-light: var(--clr-creole-yellow-300);
     --accent1-light: var(--clr-creole-yellow-400);
@@ -209,18 +217,14 @@
     padding-inline: 2rem;
     border-bottom: 1px;
     border-color: grey;
-    height: 10vh;
-    background-color: var(--accent1-extra-dark);
+    background-color: var(--accent2-main);
+    height: 7.5vh;
     width: 100vw;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     top: 0px;
     z-index: 9999;
-
-    div:first-child {
-      height: 100%;
-    }
 
     img {
       height: 100%;
@@ -236,6 +240,8 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem 1rem;
+      width: 36vw;
+      justify-content: space-between;
     }
 
     a {
@@ -247,17 +253,24 @@
   body {
     font-family: var(--ff-body);
     color: var(--text-high-contrast);
+    /* height: 110vh; */
+    /* background-color: var(--background-main); */
   }
+
   .main {
-    padding-top: 80px;
-    margin-block: 1rem;
+    /* padding-top: 80px; */
+    /* margin-block: 1rem; */
     position: relative;
-    top: 10vh;
+    top: 7.5vh;
     width: auto;
+    height: 100vh;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    background-color: var(--background-main);
+    /* justify-content: center; */
+    background-image:
+      linear-gradient(var(--background-overlay), var(--background-overlay)), 
+      url('assets/la-maison-creole.living-area.jpg');
+    background-size: cover;
 
     section {
       padding-block: 1rem;
@@ -297,11 +310,6 @@
     }
   }
 
-  body {
-    height: 110vh;
-    background-color: var(--background-main);
-  }
-
   .button {
     display: inline flex;
     cursor: pointer;
@@ -309,8 +317,8 @@
     font-weight: 700;
     font-size: var(--font-size-md);
     text-decoration: none;
-    color: var(--text-high-contrast);
-    background-color: var(--accent2-main);
+    color: var(--clr-creole-blue-500);
+    background-color: var(--clr-white);
     padding: 0.5rem 1rem;
     border-width: 0px;
     border-radius: var(--border-radius-1);
@@ -328,5 +336,32 @@
     align-content: start;
     justify-items: start;
     max-width: 240px;
+  }
+
+  .main-brand-text{
+    font-family: var(--ff-brand-text);
+    font-size: xx-large;
+  }
+
+  .main-brand-name {
+    font-family: var(--ff-brand-name);
+    font-size: var(--fs-1100);
+    font-weight: bold;
+  }
+
+  .book-stay {
+    position: absolute;
+    right: 3vw;
+  }
+
+  .photo-container {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .photo-column {
+    flex: 1 0 25%; /* Grow, shrink, basis: 25% */
+    box-sizing: border-box;
+    padding: 10px;
   }
 }
