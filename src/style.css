@@ -271,7 +271,7 @@
       linear-gradient(var(--background-overlay), var(--background-overlay)), 
       url('assets/la-maison-creole.living-area.jpg');
     background-size: cover;
-
+    
     section {
       padding-block: 1rem;
       display: flex;
@@ -286,10 +286,6 @@
       }
     }
 
-    section #photo-section {
-      top: 100vh;
-      position: relative;
-    }
     section.story {
       flex-direction: row;
       justify-content: space-around;
@@ -363,6 +359,8 @@
     flex-flow: row wrap !important;
     gap: 16px;
     justify-content: space-evenly;
+    top: 75vh;
+    position: relative;
   }
   
   .photo-container img {
