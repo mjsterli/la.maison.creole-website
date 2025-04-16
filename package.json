@@ -1,6 +1,7 @@
 {
   "name": "la.maison.creole-website",
   "version": "1.0.0",
+  "type": "module",
   "scripts": {
     "format": "prettier -w ./*",
     "start": "parcel src/index.html --open",
