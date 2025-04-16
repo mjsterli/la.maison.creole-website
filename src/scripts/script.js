@@ -1,8 +1,11 @@
-import { readdirSync } from "fs";
-
 const generatePictureColumns = () => {
-  let pics = readdirSync((path = "assets/photos"));
   let secPics = document.getElementById("photo-section");
 
-  pics.forEach((pic) => {});
+  for (let i = 1; i < 36; i++) {
+    let img = document.createElement("img");
+    img.src = `photos/${`${i}`.padStart(3, "0")}.jpg`;
+    img.alt = `Image ${i}`;
+    // img.classList.add("img-fluid", "col-4", "col-md-3", "col-lg-2");
+    secPics.appendChild(img);
+  }
 };

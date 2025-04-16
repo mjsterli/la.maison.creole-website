@@ -356,12 +356,15 @@
 
   .photo-container {
     display: flex;
-    flex-wrap: wrap;
+    flex-flow: row wrap !important;
+    gap: 16px;
+    justify-content: space-evenly;
   }
   
-  .photo-column {
-    flex: 1 0 25%; /* Grow, shrink, basis: 25% */
+  .photo-container img {
+    flex: 1 0 21%; /* Grow, shrink, basis: 25% */
     box-sizing: border-box;
-    padding: 10px;
+    max-width: 23%;
+    border-radius: var(--border-radius-3);
   }
 }

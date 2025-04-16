@@ -4,11 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <script src="scripts/script.js"></script>
     <link rel="stylesheet" href="style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&family=Victor+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">  </head>
-  <body>
+  <body onload="generatePictureColumns();" >
     <nav class="nav-bar">
       <div class="list-menu">
         <ul>
@@ -29,12 +30,6 @@
         <p class="main-brand-name">La Maison Creole</p>
       </section>
       <section id="photo-section" class="photo-container">
-        <div class="photo-column">
-          <img src="assets/photos/001.jpg" />
-        </div>
-        <img src="assets/photos/002.jpg" />
-        <img src="assets/photos/003.jpg" />
-        <img src="assets/photos/004.jpg" />
       </section>
     </div>
   </body>
