@@ -286,6 +286,10 @@
       }
     }
 
+    section #photo-section {
+      top: 100vh;
+      position: relative;
+    }
     section.story {
       flex-direction: row;
       justify-content: space-around;
