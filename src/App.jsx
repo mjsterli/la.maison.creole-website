@@ -3,6 +3,8 @@ import "./App.css";
 import NavBar from "./components/NavBar";
 import StoryContainer from "./components/StoryContainer";
 import PhotoContainer from "./components/PhotoContainer";
+import VideoContainer from "./components/VideoContainer";
+
 import backgroundImage from "./assets/la-maison-creole.bg.jpg";
 import { Box } from "@mui/material";
 
@@ -19,7 +21,14 @@ function App() {
   }, []);
 
   return (
-    <Box sx={{ backgroundColor: "var(--mui-palette-primary-main)" }}>
+    <Box
+      sx={{
+        backgroundColor: "var(--mui-palette-primary-main)",
+        height: "100vh",
+        position: "relative",
+        zIndex: "-1"
+      }}
+    >
       <Box
         sx={{
           backgroundSize: "cover",
@@ -31,8 +40,10 @@ function App() {
         }}
       >
         <NavBar ref={navBarRef} />
-        <StoryContainer sx={{ top: `var(--navbar-height)` }} />
+        {/* <StoryContainer sx={{ top: `var(--navbar-height)` }} /> */}
+        <StoryContainer />
         <PhotoContainer />
+        <VideoContainer videoId="TLtEUHDpb8w" />
       </Box>
     </Box>
   );

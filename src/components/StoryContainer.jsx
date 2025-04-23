@@ -8,7 +8,8 @@ const StoryContainer = () => {
         sx={{
           display: "flex",
           flexDirection: "column",
-          alignItems: "center"
+          alignItems: "center",
+          height: "100vh"
         }}
       >
         <Grid>

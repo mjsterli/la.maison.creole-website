@@ -24,7 +24,6 @@ const PhotoContainer = () => {
   return (
     <Box
       sx={{
-        top: "93vh",
         position: "relative",
         backgroundColor: "var(--mui-palette-primary-main)",
         padding: "1rem"
