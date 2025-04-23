@@ -14,8 +14,7 @@ const PhotoContainer = () => {
     setImages(
       Array.from(
         { length: numOfPhotos },
-        (_, index) =>
-          `./src/assets/photos/${(index + 1 + "").padStart(3, "0")}.jpg`
+        (_, index) => `/assets/photos/${(index + 1 + "").padStart(3, "0")}.jpg`
       )
     );
     setLoading(true);
