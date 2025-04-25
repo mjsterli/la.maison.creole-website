@@ -1,9 +1,9 @@
 import { useEffect, useRef } from "react";
 import "./App.css";
-import NavBar from "./components/NavBar";
-import StoryContainer from "./components/StoryContainer";
-import PhotoContainer from "./components/PhotoContainer";
-import VideoContainer from "./components/VideoContainer";
+import NavBar from "./components/NavBar/NavBar";
+import StoryContainer from "./components/Story/StoryContainer";
+import PhotoContainer from "./components/Photo/PhotoContainer";
+import VideoContainer from "./components/Video/VideoContainer";
 
 import backgroundImage from "./assets/la-maison-creole.bg.jpg";
 import { Box } from "@mui/material";
