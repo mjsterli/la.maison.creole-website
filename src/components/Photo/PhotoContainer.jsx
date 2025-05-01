@@ -7,8 +7,8 @@ import imageInfo from './imageInfo.json';
 const PhotoContainer = () => {
   const [open, setOpen] = useState(false);
   const [image, setImage] = useState('');
-  const imagePath = "/assets/photos/";
-  
+  const path = "/assets/photos/";
+
   // function generateImageFiles() {
   //   const numOfPhotos = 36;
   //   setImages(
@@ -23,7 +23,7 @@ const PhotoContainer = () => {
   const openDialog = (image) => {
     setImage(image);
     setOpen(true);
-  }
+  };
 
   return (
     <Box
@@ -35,24 +35,29 @@ const PhotoContainer = () => {
     >
       <ImageList cols={4} gap={8}>
         {imageInfo.images.map((image) => (
-          <Button
-            key={nanoid()}
-            onClick={() => openDialog(image)}
-          >
+          <Button key={nanoid()} onClick={() => openDialog(image)}>
             <ImageListItem key={nanoid()}>
               <img
                 style={{ borderRadius: "0.75rem" }}
-                srcSet={`${imagePath}${image.filename}?w=161&fit=crop&auto=format&dpr=2 2x`}
-                src={`${imagePath}${image.filename}?w=161&fit=crop&auto=format`}
+                srcSet={`${path}${image.filename}?w=161&fit=crop&auto=format&dpr=2 2x`}
+                src={`${path}${image.filename}?w=161&fit=crop&auto=format`}
                 alt={`alt-${image.filename}`}
                 loading="lazy"
               />
-              <ImageListItemBar title={image.description} subtitle={image.location} />
+              <ImageListItemBar
+                title={image.description}
+                subtitle={image.location}
+              />
             </ImageListItem>
           </Button>
         ))}
       </ImageList>
-      <SimpleDialog open={open} image={image} imagePath={`${imagePath}${image.filename}`} />
+      <SimpleDialog
+        open={open}
+        image={image}
+        path={path}
+        images={imageInfo.images}
+      />
     </Box>
   );
 };

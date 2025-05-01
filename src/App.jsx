@@ -25,8 +25,7 @@ function App() {
       sx={{
         backgroundColor: "var(--mui-palette-primary-main)",
         height: "100vh",
-        position: "relative",
-        zIndex: "-1"
+        position: "relative"
       }}
     >
       <Box
