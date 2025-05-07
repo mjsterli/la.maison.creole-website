@@ -3,6 +3,7 @@ import PropTypes from "prop-types";
 import Button from "@mui/material/Button";
 import DialogTitle from "@mui/material/DialogTitle";
 import Dialog from "@mui/material/Dialog";
+import { Box } from "@mui/material";
 import Typography from "@mui/material/Typography";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGreaterThan, faLessThan } from "@fortawesome/free-solid-svg-icons";
@@ -12,57 +13,95 @@ export function SimpleDialog(props) {
   const [currentImage, setCurrentImage] = useState(image);
 
   const handleClose = () => {
-    onClose(imagePath);
+    onClose();
   };
 
   useEffect(() => {
     setCurrentImage(image);
   }, [image]);
 
-  const prevPic = () => {
+  const changePic = (forward) => {
     const index = images.findIndex(
       (image) => image.filename == currentImage.filename
     );
-    const prevIndex = index == 0 ? images.length - 1 : index - 1;
-    setCurrentImage(images[prevIndex]);
+
+    let nextIndex;
+    if (forward) {
+      nextIndex = index == images.length - 1 ? 0 : index + 1;
+    } else {
+      nextIndex = index == 0 ? images.length - 1 : index - 1;
+    }
+    setCurrentImage(images[nextIndex]);
+  };
+
+  const prevPic = () => {
+    changePic(false);
   };
 
   const nextPic = () => {
-    const index = images.findIndex(
-      (image) => image.filename == currentImage.filename
-    );
-    const nextIndex = index == images.length - 1 ? 0 : index + 1;
-    setCurrentImage(images[nextIndex]);
+    changePic(true);
   };
 
   return (
     <Dialog onClose={handleClose} open={open} maxWidth={true}>
-      <DialogTitle>{currentImage.description}</DialogTitle>
+      <DialogTitle
+        sx={{
+          backgroundColor: "var(--mui-palette-primary-main)",
+          color: "white",
+          textAlign: "center",
+          fontSize: "1.5rem",
+          padding: "1rem"
+        }}
+      >
+        {currentImage.description}
+      </DialogTitle>
       <img src={`${path}${currentImage.filename}`} />
-      <Button
-        onClick={prevPic}
+      <Box sx={{ position: "absolute", top: "50%" }}>
+        <Button
+          onClick={prevPic}
+          sx={{
+            display: "flex",
+            width: "6vw",
+            height: "6vw",
+            borderRadius: "50%",
+            position: "relative",
+            backgroundColor: "rgba(0, 0, 0, 0.15)",
+            left: "1vw",
+            alignContent: "center",
+            ":hover": {
+              backgroundColor: "rgba(0, 0, 0, 0.5)"
+            }
+          }}
+        >
+          <FontAwesomeIcon icon={faLessThan} size="2x" color="white" />
+        </Button>
+      </Box>
+      <Box
         sx={{
-          width: "7%",
-          height: "100%",
           position: "absolute",
-          backgroundColor: "rgba(0, 0, 0, 0.35)",
-          left: "0px"
+          top: "50%",
+          right: "0"
         }}
       >
-        <FontAwesomeIcon icon={faLessThan} size="2x" color="white" />
-      </Button>
-      <Button
-        onClick={nextPic}
-        sx={{
-          width: "7%",
-          height: "100%",
-          position: "absolute",
-          backgroundColor: "rgba(0, 0, 0, 0.35)",
-          right: "0px"
-        }}
-      >
-        <FontAwesomeIcon icon={faGreaterThan} size="2x" color="white" />
-      </Button>
+        <Button
+          onClick={nextPic}
+          sx={{
+            display: "flex",
+            width: "6vw",
+            height: "6vw",
+            borderRadius: "50%",
+            position: "relative",
+            backgroundColor: "rgba(0, 0, 0, 0.15)",
+            right: "1vw",
+            alignContent: "center",
+            ":hover": {
+              backgroundColor: "rgba(0, 0, 0, 0.5)"
+            }
+          }}
+        >
+          <FontAwesomeIcon icon={faGreaterThan} size="2x" color="white" />
+        </Button>
+      </Box>
     </Dialog>
   );
 }

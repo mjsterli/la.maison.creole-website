@@ -5,15 +5,18 @@ import StoryContainer from "./components/Story/StoryContainer";
 import PhotoContainer from "./components/Photo/PhotoContainer";
 import VideoContainer from "./components/Video/VideoContainer";
 
-import backgroundImage from "./assets/la-maison-creole.bg.jpg";
 import { Box } from "@mui/material";
 
 function App() {
   const navBarRef = useRef(null);
 
+  const setDocumentStyleProperty = (property, value) => {
+    document.documentElement.style.setProperty(property, value);
+  };
+
   useEffect(() => {
     if (navBarRef.current) {
-      document.documentElement.style.setProperty(
+      setDocumentStyleProperty(
         "--navbar-height",
         `${navBarRef.current.offsetHeight}px`
       );
@@ -24,26 +27,17 @@ function App() {
     <Box
       sx={{
         backgroundColor: "var(--mui-palette-primary-main)",
-        height: "100vh",
         position: "relative"
       }}
     >
-      <Box
-        sx={{
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          backgroundImage: `linear-gradient(var(--mui-palette-primary-custom-creole-blue), var(--mui-palette-primary-custom-creole-blue)), url(${backgroundImage})`,
-          height: "100vh",
-          width: "100%",
-          zIndex: "2"
-        }}
-      >
-        <NavBar ref={navBarRef} />
-        {/* <StoryContainer sx={{ top: `var(--navbar-height)` }} /> */}
-        <StoryContainer />
-        <PhotoContainer />
-        <VideoContainer videoId="TLtEUHDpb8w" />
-      </Box>
+      <NavBar ref={navBarRef} />
+      {/* <StoryContainer sx={{ top: `var(--navbar-height)` }} /> */}
+      <StoryContainer
+        navBar={navBarRef}
+        setDocumentStyleProperty={setDocumentStyleProperty}
+      />
+      <PhotoContainer />
+      <VideoContainer videoId="TLtEUHDpb8w" />
     </Box>
   );
 }
