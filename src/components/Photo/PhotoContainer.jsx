@@ -14,6 +14,7 @@ import imageInfo from "./imageInfo.json";
 const PhotoContainer = () => {
   const [open, setOpen] = useState(false);
   const [image, setImage] = useState("");
+  const [isLoaded, setIsLoaded] = useState(false);
   const path = "/assets/photos/";
 
   // function generateImageFiles() {
@@ -64,7 +65,12 @@ const PhotoContainer = () => {
             <Button key={nanoid()} onClick={() => openDialog(image)}>
               <ImageListItem key={nanoid()}>
                 <img
-                  style={{ borderRadius: "0.75rem" }}
+                  style={{
+                    borderRadius: "0.75rem",
+                    filter: isLoaded ? "blur(0)" : "blur(5px)",
+                    transition: "filter 0.3s ease-out"
+                  }}
+                  onLoad={() => setIsLoaded(true)}
                   srcSet={`${path}${image.filename}?w=161&fit=crop&auto=format&dpr=2 2x`}
                   src={`${path}${image.filename}?w=161&fit=crop&auto=format`}
                   alt={`alt-${image.filename}`}
