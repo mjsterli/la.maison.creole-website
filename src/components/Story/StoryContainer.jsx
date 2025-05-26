@@ -1,5 +1,6 @@
 import { Box, Container, Grid, Typography } from "@mui/material";
 import backgroundImage from "../../assets/la-maison-creole.bg.jpg";
+import "./StoryContainer.css";
 
 const StoryContainer = () => {
   return (
@@ -10,9 +11,8 @@ const StoryContainer = () => {
         backgroundImage: `linear-gradient(var(--mui-palette-primary-custom-creole-blue), var(--mui-palette-primary-custom-creole-blue)), url(${backgroundImage})`,
         height: "100vh",
         width: "100%",
-        zIndex: "2"
-      }}
-    >
+        zIndex: "2",
+      }}>
       <Container>
         <Grid
           container="true"
@@ -22,18 +22,13 @@ const StoryContainer = () => {
             justifyContent: "center",
             flexDirection: "row",
             alignItems: "center",
-            height: `calc(100vh - 64px)`
-          }}
-        >
+            height: `calc(100vh - 64px)`,
+          }}>
           <Grid>
-            <Typography className="imperial-script-regular">
-              Welcome to
-            </Typography>
+            <Typography className="imperial-script-regular">Welcome to</Typography>
           </Grid>
           <Grid>
-            <Typography className="imperial-script-regular">
-              La Maison Creole
-            </Typography>
+            <Typography className="imperial-script-regular">La Maison Creole</Typography>
           </Grid>
         </Grid>
       </Container>

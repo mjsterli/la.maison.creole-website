@@ -1,0 +1,14 @@
+#photos {
+  position: relative;
+  background-color: var(--mui-palette-primary-main);
+  padding: 1rem;
+}
+
+img {
+  border-radius: 0.75rem;
+}
+
+img ~ div {
+  border-bottom-left-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+}

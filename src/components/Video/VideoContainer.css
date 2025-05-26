@@ -1,0 +1,10 @@
+#video {
+  display: flex;
+  justify-content: center;
+  margin: 0px;
+  width: 100%;
+  aspect-ratio: 16/9;
+  min-height: 0px;
+  background-color: var(--mui-palette-primary-main);
+  padding: 60px 0px 20px 0px;
+}

@@ -1,0 +1,7 @@
+{
+  "semi": true,
+  "singleQuote": false,
+  "printWidth": 2000,
+  "bracketSameLine": true,
+  "singleAttributePerLine": false
+}

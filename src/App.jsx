@@ -4,6 +4,7 @@ import NavBar from "./components/NavBar/NavBar";
 import StoryContainer from "./components/Story/StoryContainer";
 import PhotoContainer from "./components/Photo/PhotoContainer";
 import VideoContainer from "./components/Video/VideoContainer";
+import FloorPlanContainer from "./components/FloorPlan/FloorPlanContainer";
 
 import { Box } from "@mui/material";
 
@@ -16,10 +17,7 @@ function App() {
 
   useEffect(() => {
     if (navBarRef.current) {
-      setDocumentStyleProperty(
-        "--navbar-height",
-        `${navBarRef.current.offsetHeight}px`
-      );
+      setDocumentStyleProperty("--navbar-height", `${navBarRef.current.offsetHeight}px`);
     }
   }, []);
 
@@ -27,17 +25,14 @@ function App() {
     <Box
       sx={{
         backgroundColor: "var(--mui-palette-primary-main)",
-        position: "relative"
-      }}
-    >
+        position: "relative",
+      }}>
       <NavBar ref={navBarRef} />
       {/* <StoryContainer sx={{ top: `var(--navbar-height)` }} /> */}
-      <StoryContainer
-        navBar={navBarRef}
-        setDocumentStyleProperty={setDocumentStyleProperty}
-      />
+      <StoryContainer navBar={navBarRef} setDocumentStyleProperty={setDocumentStyleProperty} />
       <PhotoContainer />
       <VideoContainer videoId="TLtEUHDpb8w" />
+      <FloorPlanContainer />
     </Box>
   );
 }

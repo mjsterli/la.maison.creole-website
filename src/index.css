@@ -1,23 +1,6 @@
 :root {
   scroll-behavior: smooth;
-  
-  #btnBookStay {
-    background-color: var(--mui-palette-creole-main);
-    color: var(--mui-palette-creole-contrastText);
-    font-weight: bold;
-    position: absolute;
-    right: 2vw;
-    
-  }
 
-  .toolbar{
-    justify-content: center;
-
-    a {
-      color: var(--mui-palette-creole-main);
-
-    }
-  }
 
   .imperial-script-regular {
     font-family: "Imperial Script", cursive;
@@ -27,13 +10,7 @@
     color: var(--mui-palette-creole-main);
   }
 
-  .montserrat-regular {
-    font-family: "Montserrat", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 100;
-    font-style: normal;
-  }
-    body {
+  body {
     margin: 0px;
   }
 }
