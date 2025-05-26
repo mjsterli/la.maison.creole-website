@@ -29,10 +29,9 @@ function App() {
         position: "relative",
       }}>
       <NavBar ref={navBarRef} />
-      {/* <StoryContainer sx={{ top: `var(--navbar-height)` }} /> */}
       <StoryContainer navBar={navBarRef} setDocumentStyleProperty={setDocumentStyleProperty} />
-      <PhotoContainer />
       <VideoContainer videoId="TLtEUHDpb8w" />
+      <PhotoContainer />
       <FloorPlanContainer />
       <ThingsToDoContainer />
       <ReviewsContainer />

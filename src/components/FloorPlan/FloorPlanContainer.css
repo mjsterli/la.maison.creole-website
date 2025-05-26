@@ -1,3 +1,7 @@
+#floor-plan {
+  background-color: var(--mui-palette-creole-green);
+}
+
 img {
   object-fit: scale-down;
   height: 100%;

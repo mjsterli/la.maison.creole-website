@@ -5,6 +5,6 @@
   width: 100%;
   aspect-ratio: 16/9;
   min-height: 0px;
-  background-color: var(--mui-palette-primary-main);
+  background-color: var(--mui-palette-creole-blue);
   padding: 60px 0px 20px 0px;
 }

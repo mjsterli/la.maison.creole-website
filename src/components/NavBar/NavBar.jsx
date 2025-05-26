@@ -29,14 +29,14 @@ const NavBar = () => {
   });
 
   return (
-    <AppBar position="sticky">
+    <AppBar position="sticky" sx={{ backgroundColor: "var(--mui-palette-creole-yellow)" }}>
       <Container maxWidth="lg">
         <Toolbar className="toolbar" disableGutters>
-          <Link variant="h6" href="#photos">
-            Photos
-          </Link>
           <Link variant="h6" href="#video">
             Video
+          </Link>
+          <Link variant="h6" href="#photos">
+            Photos
           </Link>
           <Link variant="h6" href="#floor-plan">
             Floorplan

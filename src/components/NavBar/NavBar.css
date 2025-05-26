@@ -35,18 +35,18 @@ section {
     font-style: normal;
     padding-inline: 8px;
     padding-block: 6px;
+    text-decoration: none;
   }
 
   a:hover, a.active{
-    text-decoration: none;
-    background-color: var(--mui-palette-grey-600);
+    background-color: var(--mui-palette-creole-red);
     border-radius: 0.5rem;
   }
 }
 
 #btnBookStay {
-  background-color: var(--mui-palette-creole-main);
-  color: var(--mui-palette-creole-contrastText);
+  background-color: var(--mui-palette-creole-blue);
+  color: var(--mui-palette-creole-white);
   font-weight: bold;
   position: absolute;
   right: 0.25rem;

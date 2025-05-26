@@ -46,13 +46,12 @@ export function SimpleDialog(props) {
     <Dialog onClose={handleClose} open={open} maxWidth={true}>
       <DialogTitle
         sx={{
-          backgroundColor: "var(--mui-palette-primary-main)",
+          backgroundColor: "var(--mui-palette-creole-red)",
           color: "white",
           textAlign: "center",
           fontSize: "1.5rem",
-          padding: "1rem"
-        }}
-      >
+          padding: "1rem",
+        }}>
         {currentImage.description}
       </DialogTitle>
       <img src={`${path}${currentImage.filename}`} />
@@ -69,10 +68,9 @@ export function SimpleDialog(props) {
             left: "1vw",
             alignContent: "center",
             ":hover": {
-              backgroundColor: "rgba(0, 0, 0, 0.5)"
-            }
-          }}
-        >
+              backgroundColor: "rgba(0, 0, 0, 0.5)",
+            },
+          }}>
           <FontAwesomeIcon icon={faLessThan} size="2x" color="white" />
         </Button>
       </Box>
@@ -80,9 +78,8 @@ export function SimpleDialog(props) {
         sx={{
           position: "absolute",
           top: "50%",
-          right: "0"
-        }}
-      >
+          right: "0",
+        }}>
         <Button
           onClick={nextPic}
           sx={{
@@ -95,10 +92,9 @@ export function SimpleDialog(props) {
             right: "1vw",
             alignContent: "center",
             ":hover": {
-              backgroundColor: "rgba(0, 0, 0, 0.5)"
-            }
-          }}
-        >
+              backgroundColor: "rgba(0, 0, 0, 0.5)",
+            },
+          }}>
           <FontAwesomeIcon icon={faGreaterThan} size="2x" color="white" />
         </Button>
       </Box>
