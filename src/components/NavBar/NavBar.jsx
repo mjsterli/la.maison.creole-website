@@ -41,8 +41,11 @@ const NavBar = () => {
           <Link variant="h6" href="#floor-plan">
             Floorplan
           </Link>
-          <Link variant="h6" href="#thingstodo">
+          <Link variant="h6" href="#things-to-do">
             Things to do
+          </Link>
+          <Link variant="h6" href="#reviews">
+            Reviews
           </Link>
           <Link variant="h6" href="#contactus">
             Contact us

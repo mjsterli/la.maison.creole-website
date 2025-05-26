@@ -1,12 +1,13 @@
-import { useEffect, useRef } from "react";
 import "./App.css";
+import { useEffect, useRef } from "react";
+import { Box } from "@mui/material";
 import NavBar from "./components/NavBar/NavBar";
 import StoryContainer from "./components/Story/StoryContainer";
 import PhotoContainer from "./components/Photo/PhotoContainer";
 import VideoContainer from "./components/Video/VideoContainer";
 import FloorPlanContainer from "./components/FloorPlan/FloorPlanContainer";
-
-import { Box } from "@mui/material";
+import ThingsToDoContainer from "./components/ThingsToDo/ThingsToDoContainer";
+import ReviewsContainer from "./components/Reviews/ReviewsContainer";
 
 function App() {
   const navBarRef = useRef(null);
@@ -33,6 +34,8 @@ function App() {
       <PhotoContainer />
       <VideoContainer videoId="TLtEUHDpb8w" />
       <FloorPlanContainer />
+      <ThingsToDoContainer />
+      <ReviewsContainer />
     </Box>
   );
 }

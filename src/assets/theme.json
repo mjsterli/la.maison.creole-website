@@ -6,7 +6,10 @@
       "main": "#ffffff",
       "light": "",
       "dark": "",
-      "contrastText": "hsl(220, 96%, 28%)"
+      "contrastText": "hsl(220, 96%, 28%)",
+      "yellow": "hsl(45, 100%, 33%, 1)",
+      "red": "hsl(7, 100%, 26%, 1)",
+      "green": "hsl(150, 100%, 14%, 1)"
     },
     "primary": {
       "main": "hsl(220, 96%, 28%)",

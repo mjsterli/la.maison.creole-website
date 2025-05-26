@@ -1,11 +1,13 @@
 import { Box, Container, Grid, Typography } from "@mui/material";
 import backgroundImage from "../../assets/la-maison-creole.bg.jpg";
+import logo from "../../assets/la.maison.creole.white.border.logo.svg";
 import "./StoryContainer.css";
 
 const StoryContainer = () => {
   return (
     <Box
       sx={{
+        position: "relative",
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundImage: `linear-gradient(var(--mui-palette-primary-custom-creole-blue), var(--mui-palette-primary-custom-creole-blue)), url(${backgroundImage})`,
@@ -13,6 +15,9 @@ const StoryContainer = () => {
         width: "100%",
         zIndex: "2",
       }}>
+      <Box sx={{ position: "absolute", bottom: "5rem", left: "2rem" }}>
+        <img src={`${logo}`} style={{ width: "150px", height: "auto" }} />
+      </Box>
       <Container>
         <Grid
           container="true"
