@@ -6,11 +6,13 @@ import { useEffect } from "react";
 const ThingsToDoContainer = () => {
   useEffect(() => {
     const panels = document.querySelectorAll(".panel");
+    const panelOverlays = document.querySelectorAll(".panel-overlay");
 
     function startPanelCarousel() {
       let index = 0;
       if (panels) {
         panels[index].classList.add("active");
+        panelOverlays[index].classList.add("active");
       }
 
       function selectNextPanel() {
@@ -30,11 +32,15 @@ const ThingsToDoContainer = () => {
         removeActiveAttribute();
 
         panel.classList.add("active");
+        panel.querySelector("div").classList.add("active");
       }),
     );
 
     function removeActiveAttribute() {
-      panels.forEach((panel) => panel.classList.remove("active"));
+      panels.forEach((panel) => {
+        panel.classList.remove("active");
+        panel.querySelector("div").classList.remove("active");
+      });
     }
 
     startPanelCarousel();
@@ -45,8 +51,10 @@ const ThingsToDoContainer = () => {
       <Container sx={{ display: "flex", width: "90vw", justifyContent: "center" }}>
         {attractionCollection.attractions.map((attraction) => (
           <div className="panel" style={{ backgroundImage: `url(../../assets/attractions/${attraction.filename})` }}>
-            <h1>{`${attraction.description}`}</h1>
-            <h3>{`${attraction.title}`}</h3>
+            <div className="panel-overlay">
+              <h1>{`${attraction.description}`}</h1>
+              <h3>{`${attraction.title}`}</h3>
+            </div>
           </div>
         ))}
       </Container>

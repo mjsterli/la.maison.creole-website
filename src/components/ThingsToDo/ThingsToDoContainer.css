@@ -20,7 +20,10 @@
   transition: flex 0.7s ease-in;
 }
 
-.panel::before {
+.panel-overlay {
+  width: 100%;
+  height: 100%;
+  border-radius: 50px;
   background: linear-gradient(hsl(0, 0%, 0%, 0), hsl(0, 0%, 0%, 0));
   transition: background 0.5 ease;
 }
@@ -44,7 +47,7 @@
   flex: 5;
 }
 
-.panel.active::before {
+.panel-overlay.active {
   background: linear-gradient(var(--mui-palette-creole-gradient-black), var(--mui-palette-creole-gradient-black));
 }
 
