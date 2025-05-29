@@ -1,8 +1,57 @@
 import "./ThingsToDoContainer.css";
-import { Box } from "@mui/material";
+import attractionCollection from "./attractions.json";
+import { Box, Card, Grid, Container, CardMedia } from "@mui/material";
+import { useEffect } from "react";
 
 const ThingsToDoContainer = () => {
-  return <Box id="things-to-do" component="section"></Box>;
+  useEffect(() => {
+    const panels = document.querySelectorAll(".panel");
+
+    function startPanelCarousel() {
+      let index = 0;
+      if (panels) {
+        panels[index].classList.add("active");
+      }
+
+      function selectNextPanel() {
+        index = (index + 1) % panels.length;
+        console.info(`index: ${index}`);
+        removeActiveAttribute();
+
+        panels[index].classList.add("active");
+        setTimeout(selectNextPanel, 5000);
+      }
+
+      // setTimeout(selectNextPanel, 5000);
+    }
+
+    panels.forEach((panel) =>
+      panel.addEventListener("click", () => {
+        removeActiveAttribute();
+
+        panel.classList.add("active");
+      }),
+    );
+
+    function removeActiveAttribute() {
+      panels.forEach((panel) => panel.classList.remove("active"));
+    }
+
+    startPanelCarousel();
+  });
+
+  return (
+    <Box id="things-to-do" component="section">
+      <Container sx={{ display: "flex", width: "90vw", justifyContent: "center" }}>
+        {attractionCollection.attractions.map((attraction) => (
+          <div className="panel" style={{ backgroundImage: `url(../../assets/attractions/${attraction.filename})` }}>
+            <h1>{`${attraction.description}`}</h1>
+            <h3>{`${attraction.title}`}</h3>
+          </div>
+        ))}
+      </Container>
+    </Box>
+  );
 };
 
 export default ThingsToDoContainer;

@@ -1,3 +1,60 @@
 #things-to-do {
   background-color: var(--mui-palette-creole-yellow);
 }
+
+* {
+  box-sizing: border-box;
+}
+
+.panel {
+  background-size: auto 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 80vh;
+  border-radius: 50px;
+  color: var(--mui-palette-creole-white);
+  cursor: pointer;
+  flex: 0.5;
+  margin: 10px;
+  position: relative;
+  transition: flex 0.7s ease-in;
+}
+
+.panel::before {
+  background: linear-gradient(hsl(0, 0%, 0%, 0), hsl(0, 0%, 0%, 0));
+  transition: background 0.5 ease;
+}
+
+.panel h1 {
+  padding: 1.25rem;
+  display: none;
+  opacity: 0;
+}
+
+.panel h3 {
+  font-size: 24px;
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  margin: 0px;
+  opacity: 0;
+}
+
+.panel.active {
+  flex: 5;
+}
+
+.panel.active::before {
+  background: linear-gradient(var(--mui-palette-creole-gradient-black), var(--mui-palette-creole-gradient-black));
+}
+
+.panel.active h1 {
+  display: inline-block;
+  opacity: 1;
+  transition: opacity 0.3s ease-in 0.4s, display 0.3s ease-in 0.4s;
+}
+
+.panel.active h3 {
+  opacity: 1;
+  transition: opacity 0.3s ease-in 0.4s;
+}

@@ -11,7 +11,9 @@
       "red": "hsl(7, 100%, 26%, 1)",
       "green": "hsl(150, 100%, 14%, 1)",
       "blue": "hsl(220, 96%, 28%)",
-      "white": "hsl(0, 0%, 100%)"
+      "white": "hsl(0, 0%, 100%)",
+      "gradient-blue": "rgba(70, 75, 117, 0.5)",
+      "gradient-black": "hsl(0, 0%, 0%, 0.75)"
     },
     "primary": {
       "main": "hsl(220, 96%, 28%)",

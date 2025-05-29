@@ -50,4 +50,9 @@ section {
   font-weight: bold;
   position: absolute;
   right: 0.25rem;
+  border-radius: 0.25rem;
+}
+
+#btnBookStay:hover {
+  background-color: var(--mui-palette-creole-red);
 }
