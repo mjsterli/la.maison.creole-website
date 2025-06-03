@@ -60,6 +60,7 @@ const ThingsToDoContainer = () => {
 
             if (activePanel) {
               const removeHandler = () => {
+                activePanel.classList.add("clickable");
                 activePanel.classList.remove("active");
                 activePanel.querySelector("div").classList.remove("active");
                 activePanel.removeEventListener("transitionend", removeHandler);
@@ -69,6 +70,7 @@ const ThingsToDoContainer = () => {
               activePanel.classList.remove("display");
             }
           };
+
           removeActivePanel();
 
           setTimeout(() => {
@@ -78,6 +80,7 @@ const ThingsToDoContainer = () => {
             };
 
             panel.addEventListener("transitionend", addHandler);
+            panel.classList.remove("clickable");
             panel.classList.add("active");
             panel.querySelector("div").classList.add("active");
           }, 1300);
@@ -94,7 +97,11 @@ const ThingsToDoContainer = () => {
         {attractionCollection.attractions.map((attraction, index) => (
           <div className={`panel ${index == 0 ? "active display" : ""}`} style={{ backgroundImage: `url(../../assets/attractions/${attraction.filename})` }}>
             <div className={`panel-overlay ${index == 0 ? "active display" : ""}`}>
-              <h1>{`${attraction.title}`}</h1>
+              <h1>
+                <a href="https://www.tabasco.com/visit-avery-island/" target="_blank">
+                  {`${attraction.title}`}{" "}
+                </a>
+              </h1>
               <h3>{`${attraction.description}`}</h3>
             </div>
           </div>
