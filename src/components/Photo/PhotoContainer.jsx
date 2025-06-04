@@ -9,7 +9,7 @@ const PhotoContainer = () => {
   const [open, setOpen] = useState(false);
   const [image, setImage] = useState("");
   const [isLoaded, setIsLoaded] = useState(false);
-  const isPhone = useMediaQuery("(max-width: 430px");
+  const isPhone = useMediaQuery("(max-width: 500px");
 
   const path = "/assets/photos/";
 
