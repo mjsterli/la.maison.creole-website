@@ -10,6 +10,14 @@
     color: var(--mui-palette-creole-main);
   }
 
+  .imperial-script-mobile {
+    font-family: "Imperial Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: var(--mui-palette-creole-main);
+  }
+
   body {
     margin: 0px;
   }

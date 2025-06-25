@@ -18,8 +18,8 @@
 }
 
 section {
-  min-height: 100vh;
-  padding: 60px 20px 20px; /* Account for fixed navbar */
+  /* min-height: 100vh; */
+  /* padding: 60px 20px 20px; Account for fixed navbar */
 }
 
 .toolbar {
@@ -38,9 +38,17 @@ section {
     text-decoration: none;
   }
 
-  a:hover, a.active{
+  a:hover,
+  a.active {
     background-color: var(--mui-palette-creole-red);
     border-radius: 0.5rem;
+  }
+}
+
+.mobile {
+
+  a {
+    font-size: 1rem;
   }
 }
 

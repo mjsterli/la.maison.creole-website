@@ -90,6 +90,10 @@
     padding: 0.5rem 1rem;
     border-radius: var(--border-radius-1);
   }
+
+  section {
+    padding: 20px;
+  }
 }
 /* #root {
   max-width: 1280px;

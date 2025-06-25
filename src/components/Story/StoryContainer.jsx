@@ -1,9 +1,11 @@
-import { Box, Container, Grid, Typography } from "@mui/material";
+import { Box, Container, Grid, Typography, useMediaQuery } from "@mui/material";
 import backgroundImage from "../../assets/la-maison-creole.bg.jpg";
-import logo from "../../assets/la.maison.creole.white.border.logo.svg";
+import logo from "../../assets/maison-creole-house-logo.svg";
 import "./StoryContainer.css";
 
-const StoryContainer = () => {
+function StoryContainer() {
+  const isPhone = useMediaQuery("(max-width: 500px)");
+
   return (
     <Box
       sx={{
@@ -15,9 +17,7 @@ const StoryContainer = () => {
         width: "100%",
         zIndex: "2",
       }}>
-      <Box sx={{ position: "absolute", bottom: "5rem", left: "2rem" }}>
-        <img src={`${logo}`} style={{ width: "150px", height: "auto" }} />
-      </Box>
+      <Box sx={{ position: "absolute", bottom: "5rem", left: "2rem" }}>{isPhone ? <img src={`${logo}`} style={{ width: "70px", height: "auto" }} /> : <img src={`${logo}`} style={{ width: "150px", height: "auto" }} />}</Box>
       <Container>
         <Grid
           container="true"
@@ -30,15 +30,15 @@ const StoryContainer = () => {
             height: `calc(100vh - 64px)`,
           }}>
           <Grid>
-            <Typography className="imperial-script-regular">Welcome to</Typography>
+            <Typography className={isPhone ? "imperial-script-mobile" : "imperial-script-regular"}>Welcome to</Typography>
           </Grid>
           <Grid>
-            <Typography className="imperial-script-regular">La Maison Creole</Typography>
+            <Typography className={isPhone ? "imperial-script-mobile" : "imperial-script-regular"}>La Maison Creole</Typography>
           </Grid>
         </Grid>
       </Container>
     </Box>
   );
-};
+}
 
 export default StoryContainer;
