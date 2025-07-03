@@ -1,12 +1,18 @@
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import "./NavBar.css";
-import { AppBar, Toolbar, Button, Container, Link, useMediaQuery } from "@mui/material";
+import { AppBar, Toolbar, Button, Container, Link, useMediaQuery, Drawer, List, ListItem, ListItemButton, Box } from "@mui/material";
 import MoreHorizIcon from "@mui/icons-material/MoreHoriz";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars } from "@fortawesome/free-solid-svg-icons";
 
 const NavBar = () => {
   const isPhone = useMediaQuery("(max-width: 500px)");
+  const [mobileMenuVisible, setMobileMenuVisible] = useState(false);
+  const toolbar = useRef(null);
+
+  function toggleDrawerMenu(isOpen) {
+    setMobileMenuVisible(isOpen);
+  }
 
   useEffect(() => {
     const sections = document.querySelectorAll("section");
@@ -34,58 +40,87 @@ const NavBar = () => {
 
   function renderPhone() {
     return (
-      <Container maxWidth="sm">
-        <Toolbar className="toolbar mobile" disableGutters>
-          <Link href="#video">Video</Link>
-          <Link href="#photos">Photos</Link>
-          <Link href="#floor-plan">Floorplan</Link>
-          <Link href="#things-to-do">Things to do</Link>
-          <Button
-            sx={{
-              display: "flex",
-              width: "6vw",
-              height: "6vw",
-              borderRadius: "50%",
-              position: "relative",
-              backgroundColor: "rgba(0, 0, 0, 0)",
-              left: "1vw",
-              alignContent: "center",
-              ":hover": {
-                backgroundColor: "rgba(0, 0, 0, 0.5)",
-              },
-            }}>
-            <FontAwesomeIcon icon={faBars} size="2x" color="white" />
-          </Button>
-          {/* <Link href="#reviews">Reviews</Link>
+      <AppBar position="sticky" sx={{ backgroundColor: "var(--mui-palette-creole-yellow)", bottom: "0px" }}>
+        <Container maxWidth="sm">
+          <Toolbar ref={toolbar} className="toolbar mobile" disableGutters sx={{ justifyContent: "space-between" }}>
+            <Link href="#video">Video</Link>
+            <Link href="#photos">Photos</Link>
+            <Link href="#floor-plan">Floorplan</Link>
+            {/* <Link href="#things-to-do">Things to do</Link> */}
+            <Button
+              onClick={openDrawer}
+              sx={{
+                display: "flex",
+                width: "6vw",
+                height: "6vw",
+                borderRadius: "50%",
+                position: "relative",
+                backgroundColor: "rgba(0, 0, 0, 0)",
+                left: "1vw",
+                alignContent: "center",
+                ":hover": {
+                  backgroundColor: "rgba(0, 0, 0, 0.5)",
+                },
+              }}>
+              <FontAwesomeIcon icon={faBars} size="2x" color="white" />
+            </Button>
+            {/* <Link href="#reviews">Reviews</Link>
           <Link href="#contactus">Contact us</Link> */}
-        </Toolbar>
-      </Container>
+          </Toolbar>
+          <Drawer anchor="top" open={mobileMenuVisible} onClose={closeDrawer} disableScrollLock={true} className="toolbar" sx={{ width: "100vw" }}>
+            <Box sx={{ backgroundColor: "var(--mui-palette-creole-yellow)" }}>
+              <List>
+                <ListItem key="video">
+                  <ListItemButton href="#video">Video</ListItemButton>
+                </ListItem>
+                <ListItem key="photo">
+                  <ListItemButton href="#photos">Photos</ListItemButton>
+                </ListItem>
+                <ListItem key="floor-plan">
+                  <ListItemButton href="#floor-plan">Floorplan</ListItemButton>
+                </ListItem>
+                <ListItem key="things-to-do">
+                  <ListItemButton href="#things-to-do">Things to do</ListItemButton>
+                </ListItem>
+              </List>
+            </Box>
+          </Drawer>
+        </Container>
+      </AppBar>
     );
   }
+
+  function openDrawer() {
+    console.info("open");
+    if (!mobileMenuVisible) toggleDrawerMenu(true);
+  }
+
+  const closeDrawer = () => {
+    console.info("close");
+    if (mobileMenuVisible) toggleDrawerMenu(false);
+  };
 
   function renderDesktop() {
     return (
-      <Container maxWidth="lg">
-        <Toolbar className="toolbar" disableGutters>
-          <Link href="#video">Video</Link>
-          <Link href="#photos">Photos</Link>
-          <Link href="#floor-plan">Floorplan</Link>
-          <Link href="#things-to-do">Things to do</Link>
-          <Link href="#reviews">Reviews</Link>
-          <Link href="#contactus">Contact us</Link>
-          <Button id="btnBookStay" href="https://www.airbnb.com/rooms/1190666446396677771?check_in=2025-06-23&check_out=2025-06-25&guests=1&adults=1&s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
-            Book Your Stay
-          </Button>
-        </Toolbar>
-      </Container>
+      <AppBar position="sticky" sx={{ backgroundColor: "var(--mui-palette-creole-yellow)" }}>
+        <Container maxWidth="lg">
+          <Toolbar className="toolbar" disableGutters>
+            <Link href="#video">Video</Link>
+            <Link href="#photos">Photos</Link>
+            <Link href="#floor-plan">Floorplan</Link>
+            <Link href="#things-to-do">Things to do</Link>
+            <Link href="#reviews">Reviews</Link>
+            <Link href="#contactus">Contact us</Link>
+            <Button id="btnBookStay" href="https://www.airbnb.com/rooms/1190666446396677771?check_in=2025-06-23&check_out=2025-06-25&guests=1&adults=1&s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
+              Book Your Stay
+            </Button>
+          </Toolbar>
+        </Container>
+      </AppBar>
     );
   }
 
-  return (
-    <AppBar position="sticky" sx={{ backgroundColor: "var(--mui-palette-creole-yellow)" }}>
-      {isPhone ? renderPhone() : renderDesktop()}
-    </AppBar>
-  );
+  return isPhone ? renderPhone() : renderDesktop();
 };
 
 export default NavBar;
