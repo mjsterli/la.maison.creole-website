@@ -21,6 +21,10 @@
   background: linear-gradient(var(--mui-palette-creole-gradient-black), var(--mui-palette-creole-gradient-black));
 }
 
+.panel-overlay.active.mobile {
+  color: var(--mui-palette-creole-main)
+}
+
 .panel {
   background-size: auto 100%;
   background-position: center;

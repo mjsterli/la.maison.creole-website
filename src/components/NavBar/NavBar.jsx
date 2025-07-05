@@ -40,9 +40,9 @@ const NavBar = () => {
 
   function renderPhone() {
     return (
-      <AppBar position="sticky" sx={{ backgroundColor: "var(--mui-palette-creole-yellow)", bottom: "0px" }}>
+      <AppBar position="sticky" sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)', bottom: '0px' }}>
         <Container maxWidth="sm">
-          <Toolbar ref={toolbar} className="toolbar mobile" disableGutters sx={{ justifyContent: "space-between" }}>
+          <Toolbar ref={toolbar} className="toolbar mobile" disableGutters sx={{ justifyContent: 'space-between' }}>
             <Link href="#video">Video</Link>
             <Link href="#photos">Photos</Link>
             <Link href="#floor-plan">Floorplan</Link>
@@ -50,16 +50,16 @@ const NavBar = () => {
             <Button
               onClick={openDrawer}
               sx={{
-                display: "flex",
-                width: "6vw",
-                height: "6vw",
-                borderRadius: "50%",
-                position: "relative",
-                backgroundColor: "rgba(0, 0, 0, 0)",
-                left: "1vw",
-                alignContent: "center",
-                ":hover": {
-                  backgroundColor: "rgba(0, 0, 0, 0.5)",
+                display: 'flex',
+                width: '6vw',
+                height: '6vw',
+                borderRadius: '50%',
+                position: 'relative',
+                backgroundColor: 'rgba(0, 0, 0, 0)',
+                left: '1vw',
+                alignContent: 'center',
+                ':hover': {
+                  backgroundColor: 'rgba(0, 0, 0, 0.5)',
                 },
               }}>
               <FontAwesomeIcon icon={faBars} size="2x" color="white" />
@@ -67,20 +67,28 @@ const NavBar = () => {
             {/* <Link href="#reviews">Reviews</Link>
           <Link href="#contactus">Contact us</Link> */}
           </Toolbar>
-          <Drawer anchor="top" open={mobileMenuVisible} onClose={closeDrawer} disableScrollLock={true} className="toolbar" sx={{ width: "100vw" }}>
-            <Box sx={{ backgroundColor: "var(--mui-palette-creole-yellow)" }}>
+          <Drawer anchor="top" open={mobileMenuVisible} onClose={closeDrawer} disableScrollLock={true} className="toolbar" sx={{ width: '100vw' }}>
+            <Box sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)' }}>
               <List>
                 <ListItem key="video">
-                  <ListItemButton href="#video">Video</ListItemButton>
+                  <ListItemButton href="#video" onClick={closeDrawer}>
+                    Video
+                  </ListItemButton>
                 </ListItem>
                 <ListItem key="photo">
-                  <ListItemButton href="#photos">Photos</ListItemButton>
+                  <ListItemButton href="#photos" onClick={closeDrawer}>
+                    Photos
+                  </ListItemButton>
                 </ListItem>
                 <ListItem key="floor-plan">
-                  <ListItemButton href="#floor-plan">Floorplan</ListItemButton>
+                  <ListItemButton href="#floor-plan" onClick={closeDrawer}>
+                    Floorplan
+                  </ListItemButton>
                 </ListItem>
                 <ListItem key="things-to-do">
-                  <ListItemButton href="#things-to-do">Things to do</ListItemButton>
+                  <ListItemButton href="#things-to-do" onClick={closeDrawer}>
+                    Things to do
+                  </ListItemButton>
                 </ListItem>
               </List>
             </Box>
