@@ -60,6 +60,16 @@ section {
   border-radius: 0.25rem;
 }
 
+#btnBookStayMobile {
+  background-color: var(--mui-palette-creole-blue);
+  color: var(--mui-palette-creole-white);
+  font-size: small;
+  font-weight: bold;
+  position: absolute;
+  right: 0.25rem;
+  border-radius: 0.25rem;
+}
+
 #btnBookStay:hover {
   background-color: var(--mui-palette-creole-red);
 }

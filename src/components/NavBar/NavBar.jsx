@@ -42,11 +42,7 @@ const NavBar = () => {
     return (
       <AppBar position="sticky" sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)', bottom: '0px' }}>
         <Container maxWidth="sm">
-          <Toolbar ref={toolbar} className="toolbar mobile" disableGutters sx={{ justifyContent: 'space-between' }}>
-            <Link href="#video">Video</Link>
-            <Link href="#photos">Photos</Link>
-            <Link href="#floor-plan">Floorplan</Link>
-            {/* <Link href="#things-to-do">Things to do</Link> */}
+          <Toolbar ref={toolbar} className="toolbar mobile" disableGutters sx={{ justifyContent: 'flex-start' }}>
             <Button
               onClick={openDrawer}
               sx={{
@@ -63,6 +59,11 @@ const NavBar = () => {
                 },
               }}>
               <FontAwesomeIcon icon={faBars} size="2x" color="white" />
+            </Button>
+            <Link href="#video">Video</Link>
+            <Link href="#photos">Photos</Link>
+            <Button id="btnBookStayMobile" href="https://www.airbnb.com/rooms/1190666446396677771?check_in=2025-06-23&check_out=2025-06-25&guests=1&adults=1&s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
+              Book Your Stay
             </Button>
             {/* <Link href="#reviews">Reviews</Link>
           <Link href="#contactus">Contact us</Link> */}

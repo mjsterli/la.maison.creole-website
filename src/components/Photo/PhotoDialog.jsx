@@ -46,29 +46,30 @@ export function SimpleDialog(props) {
     <Dialog onClose={handleClose} open={open} maxWidth={true}>
       <DialogTitle
         sx={{
-          backgroundColor: "var(--mui-palette-creole-red)",
-          color: "white",
-          textAlign: "center",
-          fontSize: "1.5rem",
-          padding: "1rem",
+          backgroundColor: 'var(--mui-palette-creole-red)',
+          color: 'white',
+          textAlign: 'center',
+          fontSize: '1.5rem',
+          padding: '1rem',
         }}>
         {currentImage.description}
       </DialogTitle>
-      <img src={`${path}${currentImage.filename}`} />
-      <Box sx={{ position: "absolute", top: "50%" }}>
+      <img src={`${path}${currentImage.filename}`} style={{ borderRadius: '0px' }} />
+      <Box sx={{ position: 'absolute', top: '50%' }}>
         <Button
           onClick={prevPic}
           sx={{
-            display: "flex",
-            width: "6vw",
-            height: "6vw",
-            borderRadius: "50%",
-            position: "relative",
-            backgroundColor: "rgba(0, 0, 0, 0.15)",
-            left: "1vw",
-            alignContent: "center",
-            ":hover": {
-              backgroundColor: "rgba(0, 0, 0, 0.5)",
+            display: 'flex',
+            width: '6vw',
+            height: '6vw',
+            minHeight: '57px',
+            borderRadius: '50%',
+            position: 'relative',
+            backgroundColor: 'rgba(0, 0, 0, 0.15)',
+            left: '1vw',
+            alignContent: 'center',
+            ':hover': {
+              backgroundColor: 'rgba(0, 0, 0, 0.5)',
             },
           }}>
           <FontAwesomeIcon icon={faLessThan} size="2x" color="white" />
@@ -76,23 +77,24 @@ export function SimpleDialog(props) {
       </Box>
       <Box
         sx={{
-          position: "absolute",
-          top: "50%",
-          right: "0",
+          position: 'absolute',
+          top: '50%',
+          right: '0',
         }}>
         <Button
           onClick={nextPic}
           sx={{
-            display: "flex",
-            width: "6vw",
-            height: "6vw",
-            borderRadius: "50%",
-            position: "relative",
-            backgroundColor: "rgba(0, 0, 0, 0.15)",
-            right: "1vw",
-            alignContent: "center",
-            ":hover": {
-              backgroundColor: "rgba(0, 0, 0, 0.5)",
+            display: 'flex',
+            width: '6vw',
+            height: '6vw',
+            minHeight: '57px',
+            borderRadius: '50%',
+            position: 'relative',
+            backgroundColor: 'rgba(0, 0, 0, 0.15)',
+            right: '1vw',
+            alignContent: 'center',
+            ':hover': {
+              backgroundColor: 'rgba(0, 0, 0, 0.5)',
             },
           }}>
           <FontAwesomeIcon icon={faGreaterThan} size="2x" color="white" />
