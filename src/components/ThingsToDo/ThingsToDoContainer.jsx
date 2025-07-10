@@ -5,6 +5,8 @@ import { useEffect } from 'react';
 
 const ThingsToDoContainer = () => {
   const isPhone = useMediaQuery('(max-width: 500px)');
+  const mobileMax431 = useMediaQuery('(max-width: 431px)');
+  const mobileMax764 = useMediaQuery('(max-width: 764px)');
 
   useEffect(() => {
     if (!isPhone) {
@@ -95,10 +97,28 @@ const ThingsToDoContainer = () => {
     }
   });
 
-  return isPhone ? renderPhone() : renderDesktop();
+  return mobileMax431 ? renderMobileMax431() : mobileMax764 ? renderMobileMax764() : renderDesktop();
 };
 
-function renderPhone() {
+function renderMobileMax431() {
+  return (
+    <Box id="things-to-do" component="section">
+      <Grid container spacing={2} sx={{ justifyContent: 'center' }}>
+        {attractionCollection.attractions.map((attraction) => (
+          <Container key={attraction.filename} sx={{ padding: '0px', display: 'flex', flexDirection: 'column', width: '90vw', justifyContent: 'center', position: 'relative' }}>
+            <img src={`../../assets/attractions/${attraction.filename}?w=161&fit=crop&auto=format`} style={{ borderRadius: '50px' }} />
+            <div className="panel-overlay active mobile" style={{ paddingInline: '10px', paddingTop: '5px', position: 'absolute' }}>
+              <Button sx={{ height: '100%', width: '100%', position: 'absolute', borderRadius: '50px', padding: '0px' }}></Button>
+              <h1>{`${attraction.title}`} </h1>
+            </div>
+          </Container>
+        ))}
+      </Grid>
+    </Box>
+  );
+}
+
+function renderMobileMax764() {
   return (
     <Box id="things-to-do" component="section">
       <Grid container spacing={2} sx={{ justifyContent: 'center' }}>
