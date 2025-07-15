@@ -7,8 +7,8 @@ import logo from '../../assets/maison-creole-house-logo.svg';
 
 const ThingsToDoContainer = () => {
   const isPhone = useMediaQuery('(max-width: 500px)');
-  const mobileMax431 = useMediaQuery('(max-width: 431px)');
-  const mobileMax764 = useMediaQuery('(max-width: 764px)');
+  const mobileMax432 = useMediaQuery('(max-width: 432px)');
+  const mobileMax768 = useMediaQuery('(max-width: 768px)');
 
   useEffect(() => {
     if (!isPhone) {
@@ -99,7 +99,7 @@ const ThingsToDoContainer = () => {
     }
   });
 
-  return mobileMax431 ? renderMobileMax432() : mobileMax764 ? renderMobileMax764() : renderDesktop();
+  return mobileMax768 ? renderMobileMax432() : renderDesktop();
 };
 
 function renderMobileMax432() {
@@ -123,15 +123,16 @@ function renderMobileMax432() {
   );
 }
 
-function renderMobileMax764() {
+function renderMobileMax768() {
   return (
     <Box id="things-to-do" component="section">
       <Grid container spacing={2} sx={{ justifyContent: 'center' }}>
         {attractionCollection.attractions.map((attraction) => (
           <Container key={attraction.filename} sx={{ padding: '0px', display: 'flex', flexDirection: 'column', width: '90vw', justifyContent: 'center', position: 'relative' }}>
+            {/* <Button component={Link} href={`${attraction.link}`} sx={{ height: '100%', width: '100%', position: 'absolute', borderRadius: '50px', padding: '0px' }}> */}
             <img src={`../../assets/attractions/${attraction.filename}?w=161&fit=crop&auto=format`} style={{ borderRadius: '50px' }} />
+            {/* </Button> */}
             <div className="panel-overlay active mobile" style={{ paddingInline: '10px', paddingTop: '5px', position: 'absolute' }}>
-              <Button sx={{ height: '100%', width: '100%', position: 'absolute', borderRadius: '50px', padding: '0px' }}></Button>
               <h1>{`${attraction.title}`} </h1>
               <p style={{ position: 'absolute', bottom: '10px' }}>{`${attraction.description}`}</p>
             </div>
