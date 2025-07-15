@@ -1,7 +1,9 @@
 import "./ThingsToDoContainer.css";
 import attractionCollection from "./attractions.json";
-import { Box, Grid, Container, useMediaQuery, Button } from '@mui/material';
+import { Box, Grid, Container, useMediaQuery, Button, ImageListItem, ImageListItemBar, ImageList, Link, Typography } from '@mui/material';
 import { useEffect } from 'react';
+import { nanoid } from 'nanoid';
+import logo from '../../assets/maison-creole-house-logo.svg';
 
 const ThingsToDoContainer = () => {
   const isPhone = useMediaQuery('(max-width: 500px)');
@@ -97,23 +99,26 @@ const ThingsToDoContainer = () => {
     }
   });
 
-  return mobileMax431 ? renderMobileMax431() : mobileMax764 ? renderMobileMax764() : renderDesktop();
+  return mobileMax431 ? renderMobileMax432() : mobileMax764 ? renderMobileMax764() : renderDesktop();
 };
 
-function renderMobileMax431() {
+function renderMobileMax432() {
   return (
-    <Box id="things-to-do" component="section">
-      <Grid container spacing={2} sx={{ justifyContent: 'center' }}>
+    <Box component="section">
+      {/* <Box component="header" sx={{ display: 'flex', alignContent: 'center' }}>
+        <img src={`${logo}`} style={{ width: '50px', height: 'auto' }} />
+        <Typography>Things to do</Typography>
+      </Box> */}
+      <ImageList cols={1} gap={8}>
         {attractionCollection.attractions.map((attraction) => (
-          <Container key={attraction.filename} sx={{ padding: '0px', display: 'flex', flexDirection: 'column', width: '90vw', justifyContent: 'center', position: 'relative' }}>
-            <img src={`../../assets/attractions/${attraction.filename}?w=161&fit=crop&auto=format`} style={{ borderRadius: '50px' }} />
-            <div className="panel-overlay active mobile" style={{ paddingInline: '10px', paddingTop: '5px', position: 'absolute' }}>
-              <Button sx={{ height: '100%', width: '100%', position: 'absolute', borderRadius: '50px', padding: '0px' }}></Button>
-              <h1>{`${attraction.title}`} </h1>
-            </div>
-          </Container>
+          <Button key={nanoid()} component={Link} href={`${attraction.link}`} target="_blank">
+            <ImageListItem key={nanoid()}>
+              <img srcSet={`../../assets/attractions/${attraction.filename}?w=161&fit=crop&auto=format&dpr=2 2x`} src={`../../assets/attractions/${attraction.filename}?w=161&fit=crop&auto=format`} alt={`alt-${attraction.filename}`} loading="lazy" />
+              <ImageListItemBar title={attraction.title} />
+            </ImageListItem>
+          </Button>
         ))}
-      </Grid>
+      </ImageList>
     </Box>
   );
 }

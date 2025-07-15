@@ -3,27 +3,32 @@
     {
       "title": "Avery Island",
       "filename": "tabasco.avery.island.webp",
-      "description": "Nestled in the heart of Cajun Country, Avery Island is more than just an island—it’s a legendary destination where nature, history, and flavor collide. Famous as the birthplace of Tabasco® hot sauce, this salt dome island offers a unique blend of fiery factory tours, lush botanical gardens, and serene wildlife encounters. Whether you're a foodie, a nature lover, or a history buff, Avery Island promises an unforgettable Louisiana adventure."
+      "description": "Nestled in the heart of Cajun Country, Avery Island is more than just an island—it’s a legendary destination where nature, history, and flavor collide. Famous as the birthplace of Tabasco® hot sauce, this salt dome island offers a unique blend of fiery factory tours, lush botanical gardens, and serene wildlife encounters. Whether you're a foodie, a nature lover, or a history buff, Avery Island promises an unforgettable Louisiana adventure.",
+      "link": "https://www.tabasco.com/visit-avery-island/"
     },
     {
       "title": "Bayou Teche Museum",
       "filename": "bayou.teche.museum.jpg",
-      "description": "Discover the soul of Louisiana in charming New Iberia at the Bayou Teche Museum! Dive into the captivating history and vibrant culture of the Bayou Teche region. From fascinating artifacts to compelling stories of its people, this museum is your perfect gateway to understanding the unique spirit of Cajun and Creole country. It's an unforgettable journey into the heart of Louisiana – don't miss it!"
+      "description": "Discover the soul of Louisiana in charming New Iberia at the Bayou Teche Museum! Dive into the captivating history and vibrant culture of the Bayou Teche region. From fascinating artifacts to compelling stories of its people, this museum is your perfect gateway to understanding the unique spirit of Cajun and Creole country. It's an unforgettable journey into the heart of Louisiana – don't miss it!",
+      "link": "https://bayoutechemuseum.org/"
     },
     {
       "title": "Konriko Rice Mill",
       "filename": "conrad.rice.mill.jpg",
-      "description": "Step back in time at the Conrad Rice Mill in New Iberia, America's oldest continuously operating rice mill! Discover the fascinating journey of rice from field to plate, explore historic machinery, and sample famous KONRIKO® products. It's a unique taste of Louisiana's rich agricultural heritage!"
+      "description": "Step back in time at the Conrad Rice Mill in New Iberia, America's oldest continuously operating rice mill! Discover the fascinating journey of rice from field to plate, explore historic machinery, and sample famous KONRIKO® products. It's a unique taste of Louisiana's rich agricultural heritage!",
+      "link": "https://www.conradrice.com/"
     },
     {
       "title": "Rip Van Winkle",
       "filename": "rip.van.winkle.jpg",
-      "description": "Escape to the enchanting Rip Van Winkle Gardens in New Iberia! Explore 15 acres of stunning semi-tropical gardens, tour the historic Joseph Jefferson Mansion (built by the famed actor who brought Rip Van Winkle to life!), and perhaps even spot some of the hundreds of bird species in Rip's Rookery. It's a truly magical and memorable escape!"
+      "description": "Escape to the enchanting Rip Van Winkle Gardens in New Iberia! Explore 15 acres of stunning semi-tropical gardens, tour the historic Joseph Jefferson Mansion (built by the famed actor who brought Rip Van Winkle to life!), and perhaps even spot some of the hundreds of bird species in Rip's Rookery. It's a truly magical and memorable escape!",
+      "link": "https://ripvanwinklegardens.com/"
     },
     {
       "title": "Shadows on the Tech",
       "filename": "shadows.on.the.teche.jpg",
-      "description": "Experience the grandeur and complex history of Louisiana at Shadows-on-the-Teche in New Iberia. This magnificent 1834 plantation home, surrounded by ancient oaks and stunning gardens, reveals the intertwining lives of a prominent family and the enslaved people who shaped its legacy. It's an essential stop for anyone seeking to understand the deep roots of the South."
+      "description": "Experience the grandeur and complex history of Louisiana at Shadows-on-the-Teche in New Iberia. This magnificent 1834 plantation home, surrounded by ancient oaks and stunning gardens, reveals the intertwining lives of a prominent family and the enslaved people who shaped its legacy. It's an essential stop for anyone seeking to understand the deep roots of the South.",
+      "link": "https://www.shadowsontheteche.org/"
     }
   ] 
 }

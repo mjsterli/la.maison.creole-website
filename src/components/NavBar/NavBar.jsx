@@ -6,8 +6,9 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars } from "@fortawesome/free-solid-svg-icons";
 
 const NavBar = () => {
-  const mobileMax431 = useMediaQuery('(max-width: 431px)');
-  const mobileMax764 = useMediaQuery('(max-width: 764px)');
+  const mobileMax432 = useMediaQuery('(max-width: 432px)');
+  // const mobileMax768 = useMediaQuery('(max-width: 768px)');
+  const mobileMax975 = useMediaQuery('(max-width: 975px)');
   const [mobileMenuVisible, setMobileMenuVisible] = useState(false);
   const toolbar = useRef(null);
 
@@ -49,7 +50,7 @@ const NavBar = () => {
     if (mobileMenuVisible) toggleDrawerMenu(false);
   };
 
-  function renderMobileMax431() {
+  function renderMobileMax432() {
     return (
       <AppBar position="sticky" sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)', bottom: '0px' }}>
         <Container maxWidth="sm">
@@ -103,7 +104,7 @@ const NavBar = () => {
                   </ListItemButton>
                 </ListItem>
                 <ListItem key="book-your-stay">
-                  <ListItemButton href="https://www.airbnb.com/rooms/1190666446396677771?check_in=2025-06-23&check_out=2025-06-25&guests=1&adults=1&s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t" onClick={closeDrawer}>
+                  <ListItemButton href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t" onClick={closeDrawer}>
                     Book Your Stay
                   </ListItemButton>
                 </ListItem>
@@ -115,7 +116,7 @@ const NavBar = () => {
     );
   }
 
-  function renderMobileMax764() {
+  function renderMobileMax975() {
     return (
       <AppBar position="sticky" sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)', bottom: '0px' }}>
         <Container maxWidth="sm">
@@ -141,7 +142,7 @@ const NavBar = () => {
             <Link href="#photos">Photos</Link>
             <Link href="#floor-plan">Floorplan</Link>
             <Link href="#things-to-do">Things to do</Link>
-            <Button id="btnBookStayMobile" href="https://www.airbnb.com/rooms/1190666446396677771?check_in=2025-06-23&check_out=2025-06-25&guests=1&adults=1&s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
+            <Button id="btnBookStayMobile" href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
               Book Your Stay
             </Button>
             {/* <Link href="#reviews">Reviews</Link>
@@ -193,8 +194,7 @@ const NavBar = () => {
             <Link href="#floor-plan">Floorplan</Link>
             <Link href="#things-to-do">Things to do</Link>
             <Link href="#reviews">Reviews</Link>
-            <Link href="#contactus">Contact us</Link>
-            <Button id="btnBookStay" href="https://www.airbnb.com/rooms/1190666446396677771?check_in=2025-06-23&check_out=2025-06-25&guests=1&adults=1&s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
+            <Button id="btnBookStay" href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
               Book Your Stay
             </Button>
           </Toolbar>
@@ -203,7 +203,7 @@ const NavBar = () => {
     );
   }
 
-  return mobileMax431 ? renderMobileMax431() : mobileMax764 ? renderMobileMax764() : renderDesktop();
+  return mobileMax432 ? renderMobileMax432() : mobileMax975 ? renderMobileMax975() : renderDesktop();
 };
 
 export default NavBar;
