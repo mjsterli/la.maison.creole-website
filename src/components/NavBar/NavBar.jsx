@@ -97,6 +97,11 @@ const NavBar = () => {
                     Things to do
                   </ListItemButton>
                 </ListItem>
+                <ListItem key="reviews">
+                  <ListItemButton href="#reviews" onClick={closeDrawer}>
+                    Reviews
+                  </ListItemButton>
+                </ListItem>
                 <ListItem key="book-your-stay">
                   <ListItemButton href="https://www.airbnb.com/rooms/1190666446396677771?check_in=2025-06-23&check_out=2025-06-25&guests=1&adults=1&s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t" onClick={closeDrawer}>
                     Book Your Stay
@@ -114,7 +119,7 @@ const NavBar = () => {
     return (
       <AppBar position="sticky" sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)', bottom: '0px' }}>
         <Container maxWidth="sm">
-          <Toolbar ref={toolbar} className="toolbar mobile" disableGutters sx={{ justifyContent: 'flex-start' }}>
+          <Toolbar ref={toolbar} className="toolbar mobile" disableGutters sx={{ justifyContent: 'space-evenly' }}>
             <Button
               onClick={openDrawer}
               sx={{
@@ -134,6 +139,8 @@ const NavBar = () => {
             </Button>
             <Link href="#video">Video</Link>
             <Link href="#photos">Photos</Link>
+            <Link href="#floor-plan">Floorplan</Link>
+            <Link href="#things-to-do">Things to do</Link>
             <Button id="btnBookStayMobile" href="https://www.airbnb.com/rooms/1190666446396677771?check_in=2025-06-23&check_out=2025-06-25&guests=1&adults=1&s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
               Book Your Stay
             </Button>
@@ -161,6 +168,11 @@ const NavBar = () => {
                 <ListItem key="things-to-do">
                   <ListItemButton href="#things-to-do" onClick={closeDrawer}>
                     Things to do
+                  </ListItemButton>
+                </ListItem>
+                <ListItem key="reviews">
+                  <ListItemButton href="#reviews" onClick={closeDrawer}>
+                    Reviews
                   </ListItemButton>
                 </ListItem>
               </List>

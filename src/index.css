@@ -10,11 +10,27 @@
     color: var(--mui-palette-creole-main);
   }
 
-  .imperial-script-mobile {
+  .imperial-script-432 {
     font-family: "Imperial Script", cursive;
     font-weight: 400;
     font-style: normal;
     font-size: 50px;
+    color: var(--mui-palette-creole-main);
+  }
+
+  .imperial-script-768 {
+    font-family: "Imperial Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 90px;
+    color: var(--mui-palette-creole-main);
+  }
+
+  .imperial-script-1024 {
+    font-family: "Imperial Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 110px;
     color: var(--mui-palette-creole-main);
   }
 
