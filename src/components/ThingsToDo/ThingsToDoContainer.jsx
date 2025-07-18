@@ -3,12 +3,14 @@ import attractionCollection from "./attractions.json";
 import { Box, Grid, Container, useMediaQuery, Button, ImageListItem, ImageListItemBar, ImageList, Link, Typography } from '@mui/material';
 import { useEffect } from 'react';
 import { nanoid } from 'nanoid';
-import logo from '../../assets/maison-creole-house-logo.svg';
+import navbarSections from '../NavBar/navbar.sections.json';
+import logo from '../../assets/la.maison.creole.logo-v1.svg';
 
 const ThingsToDoContainer = () => {
   const isPhone = useMediaQuery('(max-width: 500px)');
   const mobileMax432 = useMediaQuery('(max-width: 432px)');
   const mobileMax768 = useMediaQuery('(max-width: 768px)');
+  const thingsSectionDetails = navbarSections.sections.find((section) => section.key == 'thingstodo');
 
   useEffect(() => {
     if (!isPhone) {
@@ -99,29 +101,53 @@ const ThingsToDoContainer = () => {
     }
   });
 
+  function renderMobileMax432() {
+    return (
+      <Box component="section">
+        <Box component="header" sx={{ display: 'flex', gap: '1rem', alignItems: 'center', alignContent: 'center' }}>
+          <img src={`${logo}`} style={{ width: '50px', height: 'auto' }} />
+          <Box>
+            <Typography className="section-header">{`${thingsSectionDetails.name}`}</Typography>
+            <Typography className="section-subheader">{`${thingsSectionDetails.subsection}`}</Typography>
+          </Box>
+        </Box>
+        <ImageList cols={1} gap={8}>
+          {attractionCollection.attractions.map((attraction) => (
+            <Button key={nanoid()} component={Link} href={`${attraction.link}`} target="_blank">
+              <ImageListItem key={nanoid()}>
+                <img srcSet={`../../assets/attractions/${attraction.filename}?w=161&fit=crop&auto=format&dpr=2 2x`} src={`../../assets/attractions/${attraction.filename}?w=161&fit=crop&auto=format`} alt={`alt-${attraction.filename}`} loading="lazy" />
+                <ImageListItemBar title={attraction.title} />
+              </ImageListItem>
+            </Button>
+          ))}
+        </ImageList>
+      </Box>
+    );
+  }
+
+  function renderDesktop() {
+    return (
+      <Box id="things-to-do" component="section">
+        <Container sx={{ display: 'flex', width: '90vw', justifyContent: 'center' }}>
+          {attractionCollection.attractions.map((attraction, index) => (
+            <div className={`panel ${index == 0 ? 'active display' : ''}`} style={{ backgroundImage: `url(../../assets/attractions/${attraction.filename})` }}>
+              <div className={`panel-overlay ${index == 0 ? 'active display' : ''}`}>
+                <h1>
+                  <a href={`${attraction.link}`} target="_blank">
+                    {`${attraction.title}`}{' '}
+                  </a>
+                </h1>
+                <h3>{`${attraction.description}`}</h3>
+              </div>
+            </div>
+          ))}
+        </Container>
+      </Box>
+    );
+  }
+
   return mobileMax768 ? renderMobileMax432() : renderDesktop();
 };
-
-function renderMobileMax432() {
-  return (
-    <Box component="section">
-      {/* <Box component="header" sx={{ display: 'flex', alignContent: 'center' }}>
-        <img src={`${logo}`} style={{ width: '50px', height: 'auto' }} />
-        <Typography>Things to do</Typography>
-      </Box> */}
-      <ImageList cols={1} gap={8}>
-        {attractionCollection.attractions.map((attraction) => (
-          <Button key={nanoid()} component={Link} href={`${attraction.link}`} target="_blank">
-            <ImageListItem key={nanoid()}>
-              <img srcSet={`../../assets/attractions/${attraction.filename}?w=161&fit=crop&auto=format&dpr=2 2x`} src={`../../assets/attractions/${attraction.filename}?w=161&fit=crop&auto=format`} alt={`alt-${attraction.filename}`} loading="lazy" />
-              <ImageListItemBar title={attraction.title} />
-            </ImageListItem>
-          </Button>
-        ))}
-      </ImageList>
-    </Box>
-  );
-}
 
 function renderMobileMax768() {
   return (
@@ -143,25 +169,5 @@ function renderMobileMax768() {
   );
 }
 
-function renderDesktop() {
-  return (
-    <Box id="things-to-do" component="section">
-      <Container sx={{ display: 'flex', width: '90vw', justifyContent: 'center' }}>
-        {attractionCollection.attractions.map((attraction, index) => (
-          <div className={`panel ${index == 0 ? 'active display' : ''}`} style={{ backgroundImage: `url(../../assets/attractions/${attraction.filename})` }}>
-            <div className={`panel-overlay ${index == 0 ? 'active display' : ''}`}>
-              <h1>
-                <a href="https://www.tabasco.com/visit-avery-island/" target="_blank">
-                  {`${attraction.title}`}{' '}
-                </a>
-              </h1>
-              <h3>{`${attraction.description}`}</h3>
-            </div>
-          </div>
-        ))}
-      </Container>
-    </Box>
-  );
-}
 
 export default ThingsToDoContainer;

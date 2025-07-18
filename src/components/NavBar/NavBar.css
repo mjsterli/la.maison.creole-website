@@ -55,8 +55,8 @@ section {
   background-color: var(--mui-palette-creole-blue);
   color: var(--mui-palette-creole-white);
   font-weight: bold;
-  position: absolute;
-  right: 0.25rem;
+  /* position: absolute;
+  right: 0.25rem; */
   border-radius: 0.25rem;
 }
 
@@ -65,8 +65,8 @@ section {
   color: var(--mui-palette-creole-white);
   font-size: small;
   font-weight: bold;
-  position: absolute;
-  right: 0.005rem;
+  /* position: absolute;
+  right: 0.005rem; */
   border-radius: 0.25rem;
 }
 

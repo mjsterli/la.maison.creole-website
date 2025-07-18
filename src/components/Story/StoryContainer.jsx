@@ -4,11 +4,12 @@ import logo from "../../assets/maison-creole-house-logo.svg";
 import "./StoryContainer.css";
 
 function StoryContainer() {
+  const mobileMax330 = useMediaQuery('(max-width: 330px)');
   const mobileMax432 = useMediaQuery('(max-width: 432px)');
   const mobileMax768 = useMediaQuery('(max-width: 768px)');
   const mobileMax1024 = useMediaQuery('(max-width: 1024px)');
 
-  const className = mobileMax432 ? 'imperial-script-432' : mobileMax768 ? 'imperial-script-768' : mobileMax1024 ? 'imperial-script-1024' : 'imperial-script-regular';
+  const className = mobileMax330 ? 'imperial-script-330' : mobileMax432 ? 'imperial-script-432' : mobileMax768 ? 'imperial-script-768' : mobileMax1024 ? 'imperial-script-1024' : 'imperial-script-regular';
 
   function renderMax768() {
     return (
@@ -65,7 +66,7 @@ function StoryContainer() {
         width: '100%',
         zIndex: '2',
       }}>
-      <Box sx={{ position: 'absolute', bottom: '5rem', left: '2rem' }}>{mobileMax432 ? <img src={`${logo}`} style={{ width: '70px', height: 'auto' }} /> : <img src={`${logo}`} style={{ width: '150px', height: 'auto' }} />}</Box>
+      <Box sx={{ position: 'absolute', bottom: '5rem', left: '2rem' }}>{!mobileMax432 ? <img src={`${logo}`} style={{ width: '150px', height: 'auto' }} /> : ''}</Box>
       <Container>{mobileMax768 ? renderMax768() : renderDesktop()}</Container>
     </Box>
   );

@@ -25,8 +25,8 @@ function App() {
   return (
     <Box
       sx={{
-        backgroundColor: "var(--mui-palette-primary-main)",
-        position: "relative",
+        backgroundColor: 'var(--mui-palette-primary-main)',
+        position: 'relative',
       }}>
       <NavBar ref={navBarRef} />
       <StoryContainer navBar={navBarRef} setDocumentStyleProperty={setDocumentStyleProperty} />

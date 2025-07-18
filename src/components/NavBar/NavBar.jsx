@@ -4,11 +4,14 @@ import { AppBar, Toolbar, Button, Container, Link, useMediaQuery, Drawer, List, 
 import MoreHorizIcon from "@mui/icons-material/MoreHoriz";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars } from "@fortawesome/free-solid-svg-icons";
+import navbarSections from './navbar.sections.json';
 
 const NavBar = () => {
-  const mobileMax432 = useMediaQuery('(max-width: 432px)');
-  // const mobileMax768 = useMediaQuery('(max-width: 768px)');
+  const mobileMax391 = useMediaQuery('(max-width: 391px)');
+  const mobileMax484 = useMediaQuery('(max-width: 484px)');
+  const mobileMax665 = useMediaQuery('(max-width: 665px)');
   const mobileMax975 = useMediaQuery('(max-width: 975px)');
+
   const [mobileMenuVisible, setMobileMenuVisible] = useState(false);
   const toolbar = useRef(null);
 
@@ -45,81 +48,15 @@ const NavBar = () => {
     if (!mobileMenuVisible) toggleDrawerMenu(true);
   }
 
-  const closeDrawer = () => {
+  function closeDrawer() {
     console.info('close');
     if (mobileMenuVisible) toggleDrawerMenu(false);
-  };
-
-  function renderMobileMax432() {
-    return (
-      <AppBar position="sticky" sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)', bottom: '0px' }}>
-        <Container maxWidth="sm">
-          <Toolbar ref={toolbar} className="toolbar mobile" disableGutters sx={{ justifyContent: 'space-evenly' }}>
-            <Button
-              onClick={openDrawer}
-              sx={{
-                display: 'flex',
-                width: '6vw',
-                height: '6vw',
-                borderRadius: '50%',
-                position: 'relative',
-                backgroundColor: 'rgba(0, 0, 0, 0)',
-                left: '1vw',
-                alignContent: 'center',
-                ':hover': {
-                  backgroundColor: 'rgba(0, 0, 0, 0.5)',
-                },
-              }}>
-              <FontAwesomeIcon icon={faBars} size="2x" color="white" />
-            </Button>
-            <Link href="#video">Video</Link>
-            <Link href="#photos">Photos</Link>
-          </Toolbar>
-          <Drawer anchor="top" open={mobileMenuVisible} onClose={closeDrawer} disableScrollLock={true} className="toolbar" sx={{ width: '100vw' }}>
-            <Box sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)' }}>
-              <List>
-                <ListItem key="video">
-                  <ListItemButton href="#video" onClick={closeDrawer}>
-                    Video
-                  </ListItemButton>
-                </ListItem>
-                <ListItem key="photo">
-                  <ListItemButton href="#photos" onClick={closeDrawer}>
-                    Photos
-                  </ListItemButton>
-                </ListItem>
-                <ListItem key="floor-plan">
-                  <ListItemButton href="#floor-plan" onClick={closeDrawer}>
-                    Floorplan
-                  </ListItemButton>
-                </ListItem>
-                <ListItem key="things-to-do">
-                  <ListItemButton href="#things-to-do" onClick={closeDrawer}>
-                    Things to do
-                  </ListItemButton>
-                </ListItem>
-                <ListItem key="reviews">
-                  <ListItemButton href="#reviews" onClick={closeDrawer}>
-                    Reviews
-                  </ListItemButton>
-                </ListItem>
-                <ListItem key="book-your-stay">
-                  <ListItemButton href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t" onClick={closeDrawer}>
-                    Book Your Stay
-                  </ListItemButton>
-                </ListItem>
-              </List>
-            </Box>
-          </Drawer>
-        </Container>
-      </AppBar>
-    );
   }
 
-  function renderMobileMax975() {
+  function renderMobileMax(numOfMenuItemsToShow) {
     return (
       <AppBar position="sticky" sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)', bottom: '0px' }}>
-        <Container maxWidth="sm">
+        <Container maxWidth="lg">
           <Toolbar ref={toolbar} className="toolbar mobile" disableGutters sx={{ justifyContent: 'space-evenly' }}>
             <Button
               onClick={openDrawer}
@@ -138,48 +75,17 @@ const NavBar = () => {
               }}>
               <FontAwesomeIcon icon={faBars} size="2x" color="white" />
             </Button>
-            <Link href="#video">Video</Link>
-            <Link href="#photos">Photos</Link>
-            <Link href="#floor-plan">Floorplan</Link>
-            <Link href="#things-to-do">Things to do</Link>
+            {navbarSections.sections
+              .filter((_, index) => index < numOfMenuItemsToShow)
+              .map((section) => (
+                <Link href={`${section.href}`}>{`${section.name}`}</Link>
+              ))}
             <Button id="btnBookStayMobile" href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
               Book Your Stay
             </Button>
-            {/* <Link href="#reviews">Reviews</Link>
-          <Link href="#contactus">Contact us</Link> */}
           </Toolbar>
-          <Drawer anchor="top" open={mobileMenuVisible} onClose={closeDrawer} disableScrollLock={true} className="toolbar" sx={{ width: '100vw' }}>
-            <Box sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)' }}>
-              <List>
-                <ListItem key="video">
-                  <ListItemButton href="#video" onClick={closeDrawer}>
-                    Video
-                  </ListItemButton>
-                </ListItem>
-                <ListItem key="photo">
-                  <ListItemButton href="#photos" onClick={closeDrawer}>
-                    Photos
-                  </ListItemButton>
-                </ListItem>
-                <ListItem key="floor-plan">
-                  <ListItemButton href="#floor-plan" onClick={closeDrawer}>
-                    Floorplan
-                  </ListItemButton>
-                </ListItem>
-                <ListItem key="things-to-do">
-                  <ListItemButton href="#things-to-do" onClick={closeDrawer}>
-                    Things to do
-                  </ListItemButton>
-                </ListItem>
-                <ListItem key="reviews">
-                  <ListItemButton href="#reviews" onClick={closeDrawer}>
-                    Reviews
-                  </ListItemButton>
-                </ListItem>
-              </List>
-            </Box>
-          </Drawer>
         </Container>
+        {renderDrawer()}
       </AppBar>
     );
   }
@@ -203,7 +109,29 @@ const NavBar = () => {
     );
   }
 
-  return mobileMax432 ? renderMobileMax432() : mobileMax975 ? renderMobileMax975() : renderDesktop();
+  function renderDrawer() {
+    return (
+      <Drawer anchor="top" open={mobileMenuVisible} onClose={closeDrawer} disableScrollLock={true} className="toolbar" sx={{ width: '100vw' }}>
+        <Box sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)' }}>
+          <List>
+            {navbarSections.sections.map((section) => (
+              <ListItem key={`${section.key}`}>
+                <ListItemButton href={`${section.href}`} onClick={closeDrawer}>
+                  {`${section.name}`}
+                </ListItemButton>
+              </ListItem>
+            ))}
+          </List>
+        </Box>
+      </Drawer>
+    );
+  }
+
+  let numMenuItemsToShow = mobileMax391 ? 0 : mobileMax484 ? 1 : mobileMax665 ? 2 : mobileMax975 ? 3 : -1;
+
+  return numMenuItemsToShow != -1 ? renderMobileMax(numMenuItemsToShow) : renderDesktop();
 };
+
+
 
 export default NavBar;
