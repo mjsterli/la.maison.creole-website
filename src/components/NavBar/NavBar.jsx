@@ -78,7 +78,7 @@ const NavBar = () => {
             {navbarSections.sections
               .filter((_, index) => index < numOfMenuItemsToShow)
               .map((section) => (
-                <Link href={`${section.href}`}>{`${section.name}`}</Link>
+                <Link key={`${section.key}`} href={`${section.href}`}>{`${section.name}`}</Link>
               ))}
             <Button id="btnBookStayMobile" href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
               Book Your Stay

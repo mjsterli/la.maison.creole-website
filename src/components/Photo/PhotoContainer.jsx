@@ -21,17 +21,13 @@ const PhotoContainer = () => {
 
   return (
     <Box component="section" sx={{ backgroundColor: 'var(--mui-palette-creole-red)' }}>
-      {numOfPicsToShow < 4 ? (
-        <Box component="header" sx={{ display: 'flex', gap: '1rem', alignItems: 'center', alignContent: 'center' }}>
-          <img src={`${logo}`} style={{ width: '50px', height: 'auto' }} />
-          <Box>
-            <Typography className="section-header">{`${photoSectionDetails.name}`}</Typography>
-            <Typography className="section-subheader">{`${photoSectionDetails.subsection}`}</Typography>
-          </Box>
+      <Box component="header" sx={{ display: 'flex', gap: '1rem', alignItems: 'center', alignContent: 'center' }}>
+        <img src={`${logo}`} style={{ width: '50px', height: 'auto' }} />
+        <Box>
+          <Typography className="section-header">{`${photoSectionDetails.name}`}</Typography>
+          <Typography className="section-subheader">{`${photoSectionDetails.subsection}`}</Typography>
         </Box>
-      ) : (
-        ''
-      )}
+      </Box>
       <ImageList cols={numOfPicsToShow} gap={8}>
         {imageInfo.images.map((image) => (
           <Button key={nanoid()} onClick={() => openDialog(image)}>

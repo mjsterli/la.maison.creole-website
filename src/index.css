@@ -49,11 +49,28 @@
     color: var(--mui-palette-creole-yellow);
   }
 
+  .section-header-thingstodo {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--mui-palette-creole-blue);
+  }
+
   .section-subheader {
     font-family: "Montserrat", sans-serif;
     font-size: 11px;
     font-weight: 200;
   }
+
+  .see-more {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--mui-palette-creole-blue);
+    right: 2rem;
+    text-decoration: none;
+  }
+
   body {
     margin: 0px;
   }
