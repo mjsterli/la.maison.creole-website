@@ -2,6 +2,8 @@ import { Box, Container, Grid, Typography, useMediaQuery } from "@mui/material";
 import backgroundImage from "../../assets/la-maison-creole.bg.jpg";
 import logo from "../../assets/maison-creole-house-logo.svg";
 import "./StoryContainer.css";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faFacebook, faInstagram, faXTwitter, faAirbnb } from '@fortawesome/free-brands-svg-icons';
 
 function StoryContainer() {
   const mobileMax330 = useMediaQuery('(max-width: 330px)');
@@ -29,6 +31,14 @@ function StoryContainer() {
         <Grid>
           <Typography className={`${className}`}>La Maison Creole</Typography>
         </Grid>
+        <Box component="footer" sx={{ position: 'absolute', bottom: '5rem', right: '2rem', display: 'flex', columnGap: '15px' }}>
+          <FontAwesomeIcon icon={faFacebook} size="3x" color="var(--mui-palette-creole-main)" />
+          <FontAwesomeIcon icon={faInstagram} size="3x" color="var(--mui-palette-creole-main)" />
+          <FontAwesomeIcon icon={faXTwitter} size="3x" color="var(--mui-palette-creole-main)" />
+          <a href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t" target="_blank">
+            <FontAwesomeIcon icon={faAirbnb} size="3x" color="var(--mui-palette-creole-main)" />
+          </a>
+        </Box>
       </Grid>
     );
   }
@@ -66,7 +76,6 @@ function StoryContainer() {
         width: '100%',
         zIndex: '2',
       }}>
-      <Box sx={{ position: 'absolute', bottom: '5rem', left: '2rem' }}>{!mobileMax432 ? <img src={`${logo}`} style={{ width: '150px', height: 'auto' }} /> : ''}</Box>
       <Container>{mobileMax768 ? renderMax768() : renderDesktop()}</Container>
     </Box>
   );
