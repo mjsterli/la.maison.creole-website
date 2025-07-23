@@ -20,7 +20,7 @@ const PhotoContainer = () => {
   const photoSectionDetails = navbarSections.sections.find((section) => section.key == 'gallery');
 
   return (
-    <Box component="section" sx={{ backgroundColor: 'var(--mui-palette-creole-red)' }}>
+    <Box id="photos" component="section" sx={{ backgroundColor: 'var(--mui-palette-creole-red)' }}>
       <Box component="header" sx={{ display: 'flex', gap: '1rem', alignItems: 'center', alignContent: 'center' }}>
         <img src={`${logo}`} style={{ width: '50px', height: 'auto' }} />
         <Box>

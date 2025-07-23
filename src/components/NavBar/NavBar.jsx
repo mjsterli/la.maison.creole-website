@@ -95,11 +95,11 @@ const NavBar = () => {
       <AppBar position="sticky" sx={{ backgroundColor: 'var(--mui-palette-creole-yellow)' }}>
         <Container maxWidth="lg">
           <Toolbar className="toolbar" disableGutters>
-            <Link href="#video">Video</Link>
-            <Link href="#photos">Photos</Link>
-            <Link href="#floor-plan">Floorplan</Link>
-            <Link href="#things-to-do">Things to do</Link>
-            <Link href="#reviews">Reviews</Link>
+            {navbarSections.sections
+              .filter((_, index) => index < 5)
+              .map((section) => (
+                <Link key={`${section.key}`} href={`${section.href}`}>{`${section.name}`}</Link>
+              ))}
             <Button id="btnBookStay" href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t">
               Book Your Stay
             </Button>

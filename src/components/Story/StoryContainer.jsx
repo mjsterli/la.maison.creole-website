@@ -5,13 +5,15 @@ import "./StoryContainer.css";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faFacebook, faInstagram, faXTwitter, faAirbnb } from '@fortawesome/free-brands-svg-icons';
 
-function StoryContainer() {
+function StoryContainer({ navBarHeight }) {
   const mobileMax330 = useMediaQuery('(max-width: 330px)');
   const mobileMax432 = useMediaQuery('(max-width: 432px)');
   const mobileMax768 = useMediaQuery('(max-width: 768px)');
-  const mobileMax1024 = useMediaQuery('(max-width: 1024px)');
+  const mobileMax1083 = useMediaQuery('(max-width: 1083px)');
+  const mobileMax1102 = useMediaQuery('(max-width: 1102px)');
 
-  const className = mobileMax330 ? 'imperial-script-330' : mobileMax432 ? 'imperial-script-432' : mobileMax768 ? 'imperial-script-768' : mobileMax1024 ? 'imperial-script-1024' : 'imperial-script-regular';
+  const className = mobileMax330 ? 'imperial-script-330' : mobileMax432 ? 'imperial-script-432' : mobileMax768 ? 'imperial-script-768' : mobileMax1083 ? 'imperial-script-1083' : mobileMax1102 ? 'imperial-script-1102' : 'imperial-script-regular';
+  console.info(`navBarHeight: ${JSON.stringify(navBarHeight)}`);
 
   function renderMax768() {
     return (
@@ -45,7 +47,7 @@ function StoryContainer() {
           justifyContent: 'center',
           flexDirection: 'row',
           alignItems: 'center',
-          height: `calc(100vh - 64px)`,
+          height: `calc(100vh - ${navBarHeight}px)`,
         }}>
         <Grid>
           <Typography className={`${className}`}>Welcome to</Typography>

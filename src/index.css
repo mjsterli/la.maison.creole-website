@@ -33,12 +33,19 @@
     font-size: 90px;
     color: var(--mui-palette-creole-main);
   }
-
-  .imperial-script-1024 {
+  .imperial-script-1083 {
     font-family: "Imperial Script", cursive;
     font-weight: 400;
     font-style: normal;
     font-size: 110px;
+    color: var(--mui-palette-creole-main);
+  }
+
+  .imperial-script-1102 {
+    font-family: "Imperial Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 112px;
     color: var(--mui-palette-creole-main);
   }
 
