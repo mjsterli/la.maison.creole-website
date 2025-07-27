@@ -23,7 +23,7 @@ jobs:
         run: npm run build
 
       - name: Deploy via SFTP
-        uses: appleboy/scp-action@v0.1.7
+        uses: wangyucode/sftp-upload-action@v2.0.4
         with:
           host: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
