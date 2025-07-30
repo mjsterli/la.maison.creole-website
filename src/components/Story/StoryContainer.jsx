@@ -73,8 +73,12 @@ function StoryContainer({ navBarHeight }) {
       <Container>
         {mobileMax768 ? renderMax768() : renderDesktop()}{' '}
         <Box component="footer" sx={{ position: 'absolute', bottom: '5rem', right: '2rem', display: 'flex', columnGap: '15px' }}>
-          <FontAwesomeIcon icon={faFacebook} size="3x" color="var(--mui-palette-creole-main)" />
-          <FontAwesomeIcon icon={faInstagram} size="3x" color="var(--mui-palette-creole-main)" />
+          <a href="https://www.facebook.com/profile.php?id=61578734768093">
+            <FontAwesomeIcon icon={faFacebook} size="3x" color="var(--mui-palette-creole-main)" />
+          </a>
+          <a href="https://www.instagram.com/lamaison_creole/">
+            <FontAwesomeIcon icon={faInstagram} size="3x" color="var(--mui-palette-creole-main)" />
+          </a>
           <FontAwesomeIcon icon={faXTwitter} size="3x" color="var(--mui-palette-creole-main)" />
           <a href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t" target="_blank">
             <FontAwesomeIcon icon={faAirbnb} size="3x" color="var(--mui-palette-creole-main)" />
