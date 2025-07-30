@@ -73,10 +73,10 @@ function StoryContainer({ navBarHeight }) {
       <Container>
         {mobileMax768 ? renderMax768() : renderDesktop()}{' '}
         <Box component="footer" sx={{ position: 'absolute', bottom: '5rem', right: '2rem', display: 'flex', columnGap: '15px' }}>
-          <a href="https://www.facebook.com/profile.php?id=61578734768093">
+          <a href="https://www.facebook.com/profile.php?id=61578734768093" target="_blank">
             <FontAwesomeIcon icon={faFacebook} size="3x" color="var(--mui-palette-creole-main)" />
           </a>
-          <a href="https://www.instagram.com/lamaison_creole/">
+          <a href="https://www.instagram.com/lamaison_creole/" target="_blank">
             <FontAwesomeIcon icon={faInstagram} size="3x" color="var(--mui-palette-creole-main)" />
           </a>
           <FontAwesomeIcon icon={faXTwitter} size="3x" color="var(--mui-palette-creole-main)" />
