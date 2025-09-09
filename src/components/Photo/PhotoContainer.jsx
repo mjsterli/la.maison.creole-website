@@ -1,4 +1,4 @@
-import "./PhotoContainer.css";
+import './PhotoContainer.css';
 import { Box, ImageList, ImageListItem, ImageListItemBar, Button, useMediaQuery, Typography } from '@mui/material';
 import { useState } from 'react';
 import { SimpleDialog } from './PhotoDialog';
@@ -48,6 +48,7 @@ const PhotoContainer = () => {
           </Button>
         ))}
       </ImageList>
+      <SimpleDialog onClose={() => setOpen(false)} open={open} image={image} path={path} images={imageInfo.images} />
     </Box>
   );
 

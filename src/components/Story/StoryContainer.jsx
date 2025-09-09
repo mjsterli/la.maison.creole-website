@@ -1,7 +1,7 @@
-import { Box, Container, Grid, Typography, useMediaQuery } from "@mui/material";
-import backgroundImage from "../../assets/la-maison-creole.bg.jpg";
-import logo from "../../assets/maison-creole-house-logo.svg";
-import "./StoryContainer.css";
+import { Box, Container, Grid, Typography, useMediaQuery } from '@mui/material';
+import backgroundImage from '../../assets/la-maison-creole.bg.jpg';
+import logo from '../../assets/maison-creole-house-logo.svg';
+import './StoryContainer.css';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faFacebook, faInstagram, faXTwitter, faAirbnb } from '@fortawesome/free-brands-svg-icons';
 
@@ -76,10 +76,12 @@ function StoryContainer({ navBarHeight }) {
           <a href="https://www.facebook.com/profile.php?id=61578734768093" target="_blank">
             <FontAwesomeIcon icon={faFacebook} size="3x" color="var(--mui-palette-creole-main)" />
           </a>
-          <a href="https://www.instagram.com/lamaison_creole/" target="_blank">
+          <a href="https://www.instagram.com/lamaisoncreole_newiberia/" target="_blank">
             <FontAwesomeIcon icon={faInstagram} size="3x" color="var(--mui-palette-creole-main)" />
           </a>
-          <FontAwesomeIcon icon={faXTwitter} size="3x" color="var(--mui-palette-creole-main)" />
+          <a href="https://x.com/maisoncreole_ni" target="_blank">
+            <FontAwesomeIcon icon={faXTwitter} size="3x" color="var(--mui-palette-creole-main)" />
+          </a>
           <a href="https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t" target="_blank">
             <FontAwesomeIcon icon={faAirbnb} size="3x" color="var(--mui-palette-creole-main)" />
           </a>
