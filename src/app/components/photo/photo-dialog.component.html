@@ -1,0 +1,29 @@
+<div class="gallery-dialog-backdrop" (click)="close()">
+  <div class="gallery-dialog" (click)="$event.stopPropagation()">
+    <div class="gallery-dialog-title">
+      {{ displayImage.description }}
+    </div>
+
+    <img [src]="path + displayImage.filename"
+         [alt]="displayImage.description"
+         class="gallery-dialog-image" />
+
+    <button type="button" (click)="navigate(false)" class="gallery-dialog-arrow gallery-dialog-arrow-left">
+      <svg class="gallery-dialog-arrow-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+    </button>
+
+    <button type="button" (click)="navigate(true)" class="gallery-dialog-arrow gallery-dialog-arrow-right">
+      <svg class="gallery-dialog-arrow-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+      </svg>
+    </button>
+
+    <button type="button" (click)="close()" class="gallery-dialog-close" aria-label="Close dialog">
+      <svg class="gallery-dialog-close-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+</div>

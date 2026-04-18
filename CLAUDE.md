@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-La Maison Creole is a single-page React vacation rental website built with Vite, Material-UI (MUI), and styled-components. The site showcases a rental property with video tours, photo galleries, floor plans, local experiences, and guest reviews.
+La Maison Creole is a single-page Angular vacation rental website built with the Angular CLI, TailwindCSS v4, and standalone components. The site showcases a rental property with video tours, photo galleries, floor plans, local experiences, and guest reviews.
 
 ## Development Commands
 
@@ -12,7 +12,7 @@ La Maison Creole is a single-page React vacation rental website built with Vite,
 ```bash
 npm run dev
 ```
-Starts Vite dev server with hot module replacement
+Starts Angular dev server (ng serve) on http://localhost:4200
 
 ### Building for Production
 ```bash
@@ -20,83 +20,73 @@ npm run build
 ```
 Creates optimized production build in `dist/`
 
-### Linting
+### Watching for Changes
 ```bash
-npm run lint
+npm run watch
 ```
-Runs ESLint on the codebase
-
-### Preview Production Build
-```bash
-npm run preview
-```
-Preview the production build locally
+Rebuilds on file changes in development mode
 
 ## Architecture
 
 ### Component Structure
 
-The application follows a container-based component architecture:
+The application uses standalone Angular components:
 
-- **App.jsx** - Root component that orchestrates all section containers
-- **main.jsx** - Entry point that sets up MUI theme from `src/assets/theme.json`
-- **Components** - Each major section has its own container:
-  - `NavBar/` - Sticky navigation with responsive menu and drawer
-  - `Story/` - Landing/hero section
-  - `Photo/` - Photo gallery with dialog viewer
-  - `Video/` - Embedded YouTube video
-  - `FloorPlan/` - Property layout display
-  - `ThingsToDo/` - Local attractions/experiences
-  - `Reviews/` - Guest testimonials
+- **app.ts / app.html** - Root component that orchestrates all sections
+- **src/app/components/** - Each major section has its own component:
+  - `nav-bar/` - Sticky responsive navigation with mobile drawer
+  - `story/` - Landing/hero section with background image and social icons
+  - `video/` - Embedded YouTube video
+  - `photo/` - Photo gallery with dialog viewer
+  - `floor-plan/` - Property floor plan display
+  - `things-to-do/` - Local attractions with accordion panel carousel
+  - `reviews/` - Guest testimonials via Elfsight widget
+- **src/app/safe.pipe.ts** - DomSanitizer pipe for YouTube iframe src
+
+### Data Files
+
+All component data lives in `src/app/data/`:
+- `navbar-sections.json` - Navigation section definitions (key, name, subsection, href)
+- `image-info.json` - Photo gallery image metadata (31 images)
+- `attractions.json` - ThingsToDo attraction data (5 attractions)
 
 ### Responsive Design Pattern
 
-Components use MUI's `useMediaQuery` hook extensively for responsive behavior. Common breakpoints:
-- 391px, 432px, 484px, 665px, 764px, 975px, 1080px
-
-Example pattern:
-```javascript
-const mobileMax665 = useMediaQuery('(max-width: 665px)');
-const numOfItems = mobileMax665 ? 2 : 4;
-```
+Components use `@HostListener('window:resize')` and `window.innerWidth` for responsive breakpoints:
+- 391px, 432px, 484px, 570px, 665px, 764px, 768px, 975px, 1080px
 
 ### Navigation System
 
-The navbar is configured via `src/components/NavBar/navbar.sections.json`, which defines:
-- Section keys (video, gallery, floorplan, thingstodo, reviews)
-- Display names and subheaders
-- Anchor href targets
-
-This JSON file is also used by other components to retrieve section metadata (e.g., PhotoContainer uses it to get the gallery section header).
-
-The NavBar implements scroll-based active link highlighting using vanilla DOM manipulation in a useEffect hook.
+NavBar reads from `navbar-sections.json`. At ≤975px it shows a hamburger + partial links; at >975px it shows all 5 links inline. Scroll-based active link highlighting uses vanilla DOM in `ngOnInit`.
 
 ### Theming
 
-Theme is centralized in `src/assets/theme.json` and loaded into MUI's ThemeProvider. Custom color palette includes:
-- Custom "creole" palette with yellow, red, green, blue variants
-- CSS custom properties accessible via `var(--mui-palette-*)`
+CSS custom properties defined in `src/styles.css`:
+- `--creole-yellow`: `hsl(45, 100%, 33%)`
+- `--creole-red`: `hsl(7, 100%, 26%)`
+- `--creole-green`: `hsl(150, 100%, 14%)`
+- `--creole-blue`: `hsl(220, 96%, 28%)`
+- `--creole-white`: `hsl(0, 0%, 100%)`
+- `--creole-gradient-blue`: `rgba(70, 75, 117, 0.5)`
+- `--creole-gradient-black`: `hsla(0, 0%, 0%, 0.5)`
 
-### Data Management
-
-Component data is stored in JSON files:
-- `navbar.sections.json` - Navigation menu items
-- `imageInfo.json` - Photo gallery image metadata (filename, location, description)
+Tailwind v4 is imported via `@import "tailwindcss"` in styles.css.
 
 ### Assets Organization
 
-Static assets live in:
-- `src/assets/` - Logos, SVGs, background images, theme.json
-- `public/assets/photos/` - Photo gallery images (referenced in PhotoContainer)
+- `src/assets/` - SVG logos, background images (build-time)
+- `public/assets/` - Served at root: photos/, attractions/, favicon, logo SVG, background JPG
+- `public/assets/photos/` - 31 property photos + floor-plan.jpg
+- `public/assets/attractions/` - 5 attraction images
 
 ### Styling Approach
 
-Mixed styling strategy:
-- MUI `sx` prop for component-level styles
-- CSS files for each component (e.g., `NavBar.css`, `PhotoContainer.css`)
-- Global styles in `index.css` and `App.css`
-- CSS custom properties for theme values
+- TailwindCSS utility classes on all templates
+- Global component classes (`.section-header`, `.panel`, etc.) in `src/styles.css`
+- CSS custom properties for brand colors
 
 ### External Links
 
-The site links to an Airbnb listing (hardcoded URLs in NavBar for "Book Your Stay" button)
+- Airbnb booking URL hardcoded in NavBar and StoryContainer
+- Elfsight widget (app ID: `99b1f2d7-854a-4cb0-96c3-35b2415d2806`) loaded in ReviewsComponent.ngAfterViewInit
+- TripAdvisor link in ThingsToDo

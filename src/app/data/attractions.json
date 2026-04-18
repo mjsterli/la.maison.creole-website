@@ -1,0 +1,34 @@
+{
+  "attractions": [
+    {
+      "title": "Avery Island",
+      "filename": "tabasco.avery.island.webp",
+      "description": "Nestled in the heart of Cajun Country, Avery Island is home to the world-famous TABASCO® brand pepper sauce. Tour the historic factory and explore Jungle Gardens.",
+      "link": "https://www.tabasco.com/visit-avery-island/"
+    },
+    {
+      "title": "Bayou Teche Museum",
+      "filename": "bayou.teche.museum.jpg",
+      "description": "Discover the soul of Louisiana in charming New Iberia at the Bayou Teche Museum, celebrating the rich culture and history of the Teche region.",
+      "link": "https://bayoutechemuseum.org/"
+    },
+    {
+      "title": "Konriko Rice Mill",
+      "filename": "conrad.rice.mill.jpg",
+      "description": "Step back in time at the Conrad Rice Mill, America's oldest rice mill still in operation, offering tours and a glimpse into Cajun heritage.",
+      "link": "https://www.conradrice.com/"
+    },
+    {
+      "title": "Rip Van Winkle",
+      "filename": "rip.van.winkle.jpg",
+      "description": "Escape to the enchanting Rip Van Winkle Gardens on Jefferson Island, featuring lush subtropical gardens and a historic Victorian mansion.",
+      "link": "https://ripvanwinklegardens.com/"
+    },
+    {
+      "title": "Shadows on the Teche",
+      "filename": "shadows.on.the.teche.jpg",
+      "description": "Experience the grandeur and complex history of Louisiana at this National Trust Historic Site, a stunning antebellum plantation home.",
+      "link": "https://www.shadowsontheteche.org/"
+    }
+  ]
+}

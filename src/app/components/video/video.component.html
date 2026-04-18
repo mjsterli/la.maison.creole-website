@@ -1,0 +1,20 @@
+<section id="video" class="section-shell section-blue">
+  <header class="section-header-wrap">
+    <img [src]="logoSrc" class="section-logo" alt="La Maison Creole logo" />
+    <div>
+      <p class="section-header">{{ section.name }}</p>
+      <p class="section-subheader">{{ section.subsection }}</p>
+    </div>
+  </header>
+
+  <div class="video-frame">
+    <iframe
+      class="video-embed"
+      [src]="'https://www.youtube.com/embed/' + videoId | safe"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    >
+    </iframe>
+  </div>
+</section>

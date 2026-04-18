@@ -1,0 +1,37 @@
+<section id="photos" class="section-shell section-red">
+  <header class="section-header-wrap">
+    <img [src]="logoSrc" class="section-logo" alt="logo" />
+    <div>
+      <p class="section-header">{{ section.name }}</p>
+      <p class="section-subheader">{{ section.subsection }}</p>
+    </div>
+  </header>
+
+  <div [class]="gridClass">
+    <button
+      *ngFor="let image of images"
+      type="button"
+      (click)="openDialog(image)"
+      class="gallery-card"
+    >
+      <img [src]="path + image.filename"
+           [alt]="image.description"
+           (load)="imageLoaded(image.filename)"
+           loading="lazy"
+           class="gallery-image"
+           [class.loaded]="isLoaded(image.filename)" />
+      <div class="gallery-caption">
+        <div>{{ image.description }}</div>
+        <div class="gallery-caption-location">{{ image.location }}</div>
+      </div>
+    </button>
+  </div>
+
+  <app-photo-dialog
+    *ngIf="dialogOpen"
+    [images]="images"
+    [currentImage]="selectedImage"
+    [path]="path"
+    (closed)="closeDialog()">
+  </app-photo-dialog>
+</section>

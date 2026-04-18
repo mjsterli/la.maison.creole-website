@@ -1,0 +1,53 @@
+<header *ngIf="!isMobile" class="site-nav">
+  <div class="site-nav-inner">
+    <nav class="site-toolbar">
+      <a
+        *ngFor="let section of sections"
+        [href]="section.href"
+        class="nav-link"
+      >
+        {{ section.name }}
+      </a>
+      <a [href]="airbnbUrl" id="btnBookStay" class="book-stay-button">
+        Book Your Stay
+      </a>
+    </nav>
+  </div>
+</header>
+
+<header *ngIf="isMobile" class="site-nav">
+  <div class="site-nav-inner">
+    <nav class="site-toolbar site-toolbar-mobile">
+      <button type="button" (click)="toggleMenu()" class="menu-toggle" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="menu-toggle-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <a
+        *ngFor="let section of visibleSections"
+        [href]="section.href"
+        (click)="closeMenu()"
+        class="nav-link"
+      >
+        {{ section.name }}
+      </a>
+
+      <a [href]="airbnbUrl" id="btnBookStayMobile" class="book-stay-button book-stay-button-mobile">
+        Book Your Stay
+      </a>
+    </nav>
+  </div>
+
+  <div *ngIf="mobileMenuOpen" class="mobile-drawer-overlay" (click)="closeMenu()"></div>
+
+  <div *ngIf="mobileMenuOpen" class="mobile-drawer">
+    <ul class="mobile-drawer-list">
+      <li *ngFor="let section of sections">
+        <a [href]="section.href" (click)="closeMenu()" class="mobile-drawer-link">
+          {{ section.name }}
+        </a>
+      </li>
+    </ul>
+  </div>
+</header>

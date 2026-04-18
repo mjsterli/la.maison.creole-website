@@ -1,0 +1,9 @@
+{
+  "sections": [
+    { "key": "video",      "name": "Take a Tour",      "subsection": "See it in Motion",  "href": "#video" },
+    { "key": "gallery",    "name": "Gallery",           "subsection": "Inside Look",        "href": "#photos" },
+    { "key": "floorplan",  "name": "Layout & Spaces",   "subsection": "Home map",           "href": "#floor-plan" },
+    { "key": "thingstodo", "name": "Local Experiences", "subsection": "Explore the Area",   "href": "#things-to-do" },
+    { "key": "reviews",    "name": "Guest Stories",     "subsection": "Verified Reviews",   "href": "#reviews" }
+  ]
+}
