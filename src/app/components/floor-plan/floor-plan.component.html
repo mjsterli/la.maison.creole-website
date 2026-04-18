@@ -1,13 +1,24 @@
 <section id="floor-plan" class="section-shell section-green">
-  <header class="section-header-wrap">
-    <img [src]="logoSrc" class="section-logo" alt="logo" />
-    <div>
-      <p class="section-header">{{ section.name }}</p>
-      <p class="section-subheader">{{ section.subsection }}</p>
+  <div class="section-card section-card-sage floor-plan-layout">
+    <div class="section-copy-block floor-plan-copy">
+      <header class="section-header-wrap">
+        <img [src]="logoSrc" class="section-logo" alt="logo" />
+        <div>
+          <p class="section-header">{{ section.name }}</p>
+          <p class="section-subheader">{{ section.subsection }}</p>
+        </div>
+      </header>
+      <h2 class="section-title">Plan the stay before you pack.</h2>
+      <p class="section-body">
+        The floor plan makes it easier for families, friend groups, and longer-stay guests to understand the flow of the home before they arrive.
+      </p>
+      <p class="section-body section-body-soft">
+        Bedrooms, shared spaces, and circulation are all easy to read at a glance, which helps guests choose the home with confidence.
+      </p>
     </div>
-  </header>
 
-  <div class="floor-plan-frame">
-    <img [src]="floorPlanSrc" alt="Floor plan" class="floor-plan-image" />
+    <div class="floor-plan-frame">
+      <img [src]="floorPlanSrc" alt="Floor plan" class="floor-plan-image" />
+    </div>
   </div>
 </section>

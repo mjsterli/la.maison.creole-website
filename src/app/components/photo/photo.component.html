@@ -1,30 +1,40 @@
 <section id="photos" class="section-shell section-red">
-  <header class="section-header-wrap">
-    <img [src]="logoSrc" class="section-logo" alt="logo" />
-    <div>
-      <p class="section-header">{{ section.name }}</p>
-      <p class="section-subheader">{{ section.subsection }}</p>
-    </div>
-  </header>
-
-  <div [class]="gridClass">
-    <button
-      *ngFor="let image of images"
-      type="button"
-      (click)="openDialog(image)"
-      class="gallery-card"
-    >
-      <img [src]="path + image.filename"
-           [alt]="image.description"
-           (load)="imageLoaded(image.filename)"
-           loading="lazy"
-           class="gallery-image"
-           [class.loaded]="isLoaded(image.filename)" />
-      <div class="gallery-caption">
-        <div>{{ image.description }}</div>
-        <div class="gallery-caption-location">{{ image.location }}</div>
+  <div class="section-card section-card-cream">
+    <div class="section-lead section-lead-gallery">
+      <header class="section-header-wrap">
+        <img [src]="logoSrc" class="section-logo" alt="logo" />
+        <div>
+          <p class="section-header">{{ section.name }}</p>
+          <p class="section-subheader section-subheader-dark">{{ section.subsection }}</p>
+        </div>
+      </header>
+      <div class="section-copy-block">
+        <h2 class="section-title section-title-dark">Every room is part of the welcome.</h2>
+        <p class="section-body section-body-dark">
+          Browse the interiors, bedrooms, kitchen, outdoor areas, and details that shape the stay. Tap any image for a full-screen view.
+        </p>
       </div>
-    </button>
+    </div>
+
+    <div [class]="gridClass">
+      <button
+        *ngFor="let image of images"
+        type="button"
+        (click)="openDialog(image)"
+        class="gallery-card"
+      >
+        <img [src]="path + image.filename"
+             [alt]="image.description"
+             (load)="imageLoaded(image.filename)"
+             loading="lazy"
+             class="gallery-image"
+             [class.loaded]="isLoaded(image.filename)" />
+        <div class="gallery-caption">
+          <div>{{ image.description }}</div>
+          <div class="gallery-caption-location">{{ image.location }}</div>
+        </div>
+      </button>
+    </div>
   </div>
 
   <app-photo-dialog

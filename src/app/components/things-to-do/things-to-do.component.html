@@ -1,53 +1,63 @@
 <section id="things-to-do" class="section-shell section-yellow">
-  <header class="section-header-wrap">
-    <img [src]="logoSrc" class="section-logo" alt="logo" />
-    <div>
-      <p class="section-header-thingstodo">{{ section.name }}</p>
-      <p class="section-subheader section-subheader-blue">{{ section.subsection }}</p>
+  <div class="section-card section-card-gold">
+    <div class="section-lead">
+      <header class="section-header-wrap">
+        <img [src]="logoSrc" class="section-logo" alt="logo" />
+        <div>
+          <p class="section-header-thingstodo">{{ section.name }}</p>
+          <p class="section-subheader section-subheader-blue">{{ section.subsection }}</p>
+        </div>
+      </header>
+      <div class="section-copy-block">
+        <h2 class="section-title section-title-blue">Make the stay feel like South Louisiana.</h2>
+        <p class="section-body section-body-blue">
+          From TABASCO and Jungle Gardens to local history and bayou landmarks, these nearby stops help guests turn an overnight stay into a real trip.
+        </p>
+      </div>
     </div>
-  </header>
 
-  <div *ngIf="isMobile" class="things-mobile-list">
-    <a
-      *ngFor="let attraction of attractions"
-      [href]="attraction.link"
-      target="_blank"
-      rel="noreferrer"
-      class="things-mobile-link"
-    >
-      <div class="things-mobile-card">
-        <img [src]="'/assets/attractions/' + attraction.filename"
-             [alt]="attraction.title"
-             loading="lazy"
-             class="things-mobile-image" />
-        <div class="things-mobile-caption">
-          {{ attraction.title }}
+    <div *ngIf="isMobile" class="things-mobile-list">
+      <a
+        *ngFor="let attraction of attractions"
+        [href]="attraction.link"
+        target="_blank"
+        rel="noreferrer"
+        class="things-mobile-link"
+      >
+        <div class="things-mobile-card">
+          <img [src]="'/assets/attractions/' + attraction.filename"
+               [alt]="attraction.title"
+               loading="lazy"
+               class="things-mobile-image" />
+          <div class="things-mobile-caption">
+            {{ attraction.title }}
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <div *ngIf="!isMobile" class="things-carousel">
+      <div
+        #desktopPanel
+        *ngFor="let attraction of visibleAttractions; let i = index"
+        class="panel"
+        [class.active]="i === 0"
+        [class.display]="i === 0"
+        [style.background-image]="'url(/assets/attractions/' + attraction.filename + ')'"
+      >
+        <div class="panel-overlay" [class.active]="i === 0">
+          <h1>
+            <a [href]="attraction.link" target="_blank" rel="noreferrer">{{ attraction.title }}</a>
+          </h1>
+          <h3>{{ attraction.description }}</h3>
         </div>
       </div>
-    </a>
-  </div>
-
-  <div *ngIf="!isMobile" class="things-carousel">
-    <div
-      #desktopPanel
-      *ngFor="let attraction of visibleAttractions; let i = index"
-      class="panel"
-      [class.active]="i === 0"
-      [class.display]="i === 0"
-      [style.background-image]="'url(/assets/attractions/' + attraction.filename + ')'"
-    >
-      <div class="panel-overlay" [class.active]="i === 0">
-        <h1>
-          <a [href]="attraction.link" target="_blank" rel="noreferrer">{{ attraction.title }}</a>
-        </h1>
-        <h3>{{ attraction.description }}</h3>
-      </div>
     </div>
-  </div>
 
-  <div class="discover-more-wrap">
-    <a [href]="tripAdvisorUrl" target="_blank" rel="noreferrer" class="see-more">
-      Discover More &rarr;
-    </a>
+    <div class="discover-more-wrap">
+      <a [href]="tripAdvisorUrl" target="_blank" rel="noreferrer" class="see-more">
+        Discover More &rarr;
+      </a>
+    </div>
   </div>
 </section>

@@ -1,26 +1,34 @@
 <section id="reviews" class="section-shell section-blue">
-  <header class="section-header-wrap">
-    <img [src]="logoSrc" class="section-logo" alt="logo" />
-    <div>
-      <p class="section-header">{{ section.name }}</p>
-      <p class="section-subheader">{{ section.subsection }}</p>
+  <div class="section-card section-card-dark reviews-layout">
+    <div class="section-copy-block reviews-copy">
+      <header class="section-header-wrap">
+        <img [src]="logoSrc" class="section-logo" alt="logo" />
+        <div>
+          <p class="section-header">{{ section.name }}</p>
+          <p class="section-subheader">{{ section.subsection }}</p>
+        </div>
+      </header>
+      <h2 class="section-title">Guest feedback should feel like reassurance, not filler.</h2>
+      <p class="section-body">
+        Social proof matters for short-term rentals. This section keeps the live Airbnb reviews front and center so new guests can evaluate the stay quickly.
+      </p>
+
+      <div class="reviews-fallback" *ngIf="!widgetReady">
+        <p class="reviews-fallback-title">Airbnb guest reviews are loading.</p>
+        <p class="reviews-fallback-copy">
+          If the embedded review widget does not appear, you can read the latest guest feedback directly on Airbnb.
+        </p>
+        <a [href]="airbnbUrl" target="_blank" rel="noreferrer" class="reviews-fallback-link">
+          Read Reviews on Airbnb
+        </a>
+      </div>
     </div>
-  </header>
 
-  <div class="reviews-fallback" *ngIf="!widgetReady">
-    <p class="reviews-fallback-title">Airbnb guest reviews are loading.</p>
-    <p class="reviews-fallback-copy">
-      If the embedded review widget does not appear, you can read the latest guest feedback directly on Airbnb.
-    </p>
-    <a [href]="airbnbUrl" target="_blank" rel="noreferrer" class="reviews-fallback-link">
-      Read Reviews on Airbnb
-    </a>
+    <div
+      #widgetHost
+      class="reviews-widget elfsight-app-99b1f2d7-854a-4cb0-96c3-35b2415d2806"
+      [class.reviews-widget-ready]="widgetReady"
+      data-elfsight-app-lazy
+    ></div>
   </div>
-
-  <div
-    #widgetHost
-    class="reviews-widget elfsight-app-99b1f2d7-854a-4cb0-96c3-35b2415d2806"
-    [class.reviews-widget-ready]="widgetReady"
-    data-elfsight-app-lazy
-  ></div>
 </section>
