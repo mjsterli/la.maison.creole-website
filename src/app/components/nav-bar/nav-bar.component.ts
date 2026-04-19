@@ -12,6 +12,7 @@ export class NavBarComponent implements OnInit {
   sections = navbarSections.sections;
   mobileMenuOpen = false;
   viewportWidth = window.innerWidth;
+  activeSection = '';
   logoSrc = 'assets/maison-creole-house-logo.svg';
 
   airbnbUrl = 'https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t';
@@ -53,7 +54,6 @@ export class NavBarComponent implements OnInit {
 
   updateActiveLink() {
     const sections = document.querySelectorAll('section');
-    const links = document.querySelectorAll('.nav-link');
     let currentSection = '';
 
     sections.forEach((section) => {
@@ -64,12 +64,7 @@ export class NavBarComponent implements OnInit {
       }
     });
 
-    links.forEach((link) => {
-      link.classList.remove('active');
-      if (link.getAttribute('href') === `#${currentSection}`) {
-        link.classList.add('active');
-      }
-    });
+    this.activeSection = `#${currentSection}`;
   }
 
   toggleMenu() {
