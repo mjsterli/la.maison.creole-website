@@ -1,37 +1,37 @@
-<section id="photos" class="section-shell section-red">
-  <div class="section-card section-card-cream">
-    <div class="section-lead section-lead-gallery">
-      <header class="section-header-wrap">
-        <img [src]="logoSrc" class="section-logo" alt="logo" />
+<section id="photos" class="relative z-[1] px-4 py-6">
+  <div class="mx-auto w-[min(1240px,100%)] rounded-[2rem] bg-[linear-gradient(180deg,hsl(37_44%_95%),hsl(34_33%_90%))] p-[clamp(1.5rem,4vw,3rem)] text-[var(--ink)] shadow-[var(--shadow-soft)]">
+    <div class="mb-7 grid grid-cols-[minmax(0,0.95fr)_minmax(0,1.2fr)] items-end gap-7 max-[1080px]:grid-cols-1">
+      <header class="flex items-center gap-[0.95rem]">
+        <img [src]="logoSrc" class="h-12 w-12 rounded-[0.9rem] bg-white/15 p-2" alt="logo" />
         <div>
-          <p class="section-header">{{ section.name }}</p>
-          <p class="section-subheader section-subheader-dark">{{ section.subsection }}</p>
+          <p class="m-0 text-[0.76rem] font-bold uppercase tracking-[0.17em] text-[rgba(255,223,176,0.86)]">{{ section.name }}</p>
+          <p class="m-0 mt-[0.22rem] text-[0.92rem] font-medium text-[rgba(24,42,54,0.68)]">{{ section.subsection }}</p>
         </div>
       </header>
-      <div class="section-copy-block">
-        <h2 class="section-title section-title-dark">Every room is part of the welcome.</h2>
-        <p class="section-body section-body-dark">
+      <div class="grid gap-[0.85rem]">
+        <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em] text-[rgba(23,43,56,0.82)]">Every room is part of the welcome.</h2>
+        <p class="m-0 text-base leading-[1.8] text-[rgba(23,43,56,0.82)]">
           Browse the interiors, bedrooms, kitchen, outdoor areas, and details that shape the stay. Tap any image for a full-screen view.
         </p>
       </div>
     </div>
 
-    <div [class]="gridClass">
+    <div class="grid gap-4" [style.grid-template-columns]="'repeat(' + gridCols + ', minmax(0, 1fr))'">
       <button
         *ngFor="let image of images"
         type="button"
         (click)="openDialog(image)"
-        class="gallery-card"
+        class="group relative aspect-[0.95] cursor-pointer overflow-hidden rounded-[1.35rem] border-0 bg-[rgba(12,26,37,0.06)] p-0"
       >
         <img [src]="path + image.filename"
              [alt]="image.description"
              (load)="imageLoaded(image.filename)"
              loading="lazy"
-             class="gallery-image"
-             [class.loaded]="isLoaded(image.filename)" />
-        <div class="gallery-caption">
+             class="h-full w-full rounded-[1.35rem] object-cover transition-[filter,transform] duration-200 ease-in group-hover:scale-[1.03]"
+             [ngClass]="isLoaded(image.filename) ? 'blur-0 saturate-100' : 'blur-[5px] saturate-[0.95]'" />
+        <div class="absolute inset-x-0 bottom-0 bg-[linear-gradient(180deg,transparent,rgba(4,11,16,0.78))] p-[0.95rem] text-white">
           <div>{{ image.description }}</div>
-          <div class="gallery-caption-location">{{ image.location }}</div>
+          <div class="mt-1 text-[0.76rem] font-medium uppercase tracking-[0.08em] text-white/70">{{ image.location }}</div>
         </div>
       </button>
     </div>

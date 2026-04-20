@@ -98,7 +98,7 @@ export class ThingsToDoComponent implements AfterViewInit, OnDestroy {
     if (activePanel) {
       const removeHandler = () => {
         activePanel.classList.remove('active');
-        activePanel.querySelector('.panel-overlay')?.classList.remove('active');
+        activePanel.querySelector('[data-panel-overlay]')?.classList.remove('active');
         activePanel.removeEventListener('transitionend', removeHandler);
       };
 
@@ -121,7 +121,7 @@ export class ThingsToDoComponent implements AfterViewInit, OnDestroy {
 
         nextPanel.classList.remove('clickable');
         nextPanel.classList.add('active');
-        nextPanel.querySelector('.panel-overlay')?.classList.add('active');
+        nextPanel.querySelector('[data-panel-overlay]')?.classList.add('active');
       }, 1300),
     );
   }
@@ -138,7 +138,7 @@ export class ThingsToDoComponent implements AfterViewInit, OnDestroy {
 
   private resetPanels(panels: HTMLElement[]) {
     panels.forEach((panel, index) => {
-      const overlay = panel.querySelector('.panel-overlay');
+      const overlay = panel.querySelector('[data-panel-overlay]');
       panel.classList.remove('active', 'display', 'clickable');
       overlay?.classList.remove('active');
 

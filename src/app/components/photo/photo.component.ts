@@ -33,14 +33,10 @@ export class PhotoComponent {
   }
 
   get gridCols(): number {
-    if (this.viewportWidth <= 432) return 1;
+    if (this.viewportWidth <= 599) return 1;
     if (this.viewportWidth <= 764) return 2;
     if (this.viewportWidth <= 1080) return 3;
     return 4;
-  }
-
-  get gridClass(): string {
-    return `photo-grid photo-grid-${this.gridCols}`;
   }
 
   openDialog(image: ImageInfo) {

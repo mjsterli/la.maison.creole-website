@@ -1,24 +1,24 @@
-<section id="reviews" class="section-shell section-blue">
-  <div class="section-card section-card-dark reviews-layout">
-    <div class="section-copy-block reviews-copy">
-      <header class="section-header-wrap">
-        <img [src]="logoSrc" class="section-logo" alt="logo" />
+<section id="reviews" class="relative z-[1] px-4 py-6">
+  <div class="mx-auto grid w-[min(1240px,100%)] grid-cols-[minmax(280px,0.75fr)_minmax(0,1.25fr)] items-start gap-6 rounded-[2rem] bg-[linear-gradient(145deg,hsl(210_47%_18%),hsl(214_41%_13%))] p-[clamp(1.5rem,4vw,3rem)] text-white shadow-[var(--shadow-soft)] max-[1080px]:grid-cols-1">
+    <div class="grid gap-[0.85rem]">
+      <header class="flex items-center gap-[0.95rem]">
+        <img [src]="logoSrc" class="h-12 w-12 rounded-[0.9rem] bg-white/15 p-2" alt="logo" />
         <div>
-          <p class="section-header">{{ section.name }}</p>
-          <p class="section-subheader">{{ section.subsection }}</p>
+          <p class="m-0 text-[0.76rem] font-bold uppercase tracking-[0.17em] text-[rgba(255,223,176,0.86)]">{{ section.name }}</p>
+          <p class="m-0 mt-[0.22rem] text-[0.92rem] font-medium text-white/70">{{ section.subsection }}</p>
         </div>
       </header>
-      <h2 class="section-title">Guest feedback should feel like reassurance, not filler.</h2>
-      <p class="section-body">
+      <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em]">Guest feedback should feel like reassurance, not filler.</h2>
+      <p class="m-0 text-base leading-[1.8]">
         Social proof matters for short-term rentals. This section keeps the live Airbnb reviews front and center so new guests can evaluate the stay quickly.
       </p>
 
-      <div class="reviews-fallback" *ngIf="!widgetReady">
-        <p class="reviews-fallback-title">Airbnb guest reviews are loading.</p>
-        <p class="reviews-fallback-copy">
+      <div class="mt-3 grid gap-[0.8rem] rounded-[1.35rem] border border-white/10 bg-white/5 p-[1.2rem]" *ngIf="!widgetReady">
+        <p class="m-0 text-base font-bold text-white">Airbnb guest reviews are loading.</p>
+        <p class="m-0 leading-[1.7] text-white/75">
           If the embedded review widget does not appear, you can read the latest guest feedback directly on Airbnb.
         </p>
-        <a [href]="airbnbUrl" target="_blank" rel="noreferrer" class="reviews-fallback-link">
+        <a [href]="airbnbUrl" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center rounded-full bg-[linear-gradient(135deg,var(--gold),var(--gold-deep))] px-[1.15rem] py-[0.88rem] font-bold text-white no-underline">
           Read Reviews on Airbnb
         </a>
       </div>
@@ -26,8 +26,8 @@
 
     <div
       #widgetHost
-      class="reviews-widget elfsight-app-99b1f2d7-854a-4cb0-96c3-35b2415d2806"
-      [class.reviews-widget-ready]="widgetReady"
+      class="elfsight-app-99b1f2d7-854a-4cb0-96c3-35b2415d2806 rounded-[1.7rem] border border-white/10 bg-white/[0.04] p-1"
+      [ngClass]="widgetReady ? 'min-h-0' : 'min-h-[360px]'"
       data-elfsight-app-lazy
     ></div>
   </div>

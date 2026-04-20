@@ -23,12 +23,15 @@ export class StoryComponent {
   }
 
   get imperialClass(): string {
-    if (this.viewportWidth <= 330) return 'imperial-xs';
-    if (this.viewportWidth <= 432) return 'imperial-sm';
-    if (this.viewportWidth <= 768) return 'imperial-md';
-    if (this.viewportWidth <= 1083) return 'imperial-lg';
-    if (this.viewportWidth <= 1102) return 'imperial-xl';
-    return 'imperial-2xl';
+    const baseClass =
+      "block font-['Imperial_Script',cursive] font-normal leading-[0.84] text-white [text-shadow:0_10px_30px_rgba(0,0,0,0.2)] [text-wrap:balance]";
+
+    if (this.viewportWidth <= 330) return `${baseClass} text-[3rem]`;
+    if (this.viewportWidth <= 432) return `${baseClass} text-[3.7rem]`;
+    if (this.viewportWidth <= 768) return `${baseClass} text-[5.6rem]`;
+    if (this.viewportWidth <= 1083) return `${baseClass} text-[7rem]`;
+    if (this.viewportWidth <= 1102) return `${baseClass} text-[7.3rem]`;
+    return `${baseClass} text-[9.4rem]`;
   }
 
   get isMobile(): boolean {

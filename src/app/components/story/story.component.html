@@ -1,62 +1,64 @@
-<section class="hero-section">
-  <div class="hero-backdrop"></div>
-  <div class="hero-inner" [class.hero-inner-mobile]="isMobile" [class.hero-inner-desktop]="!isMobile">
-    <div class="hero-copy-card">
-      <p class="hero-eyebrow">Historic stay in New Iberia</p>
-      <div class="hero-script-lockup">
+<section class="relative z-[1] -mt-[5.5rem] min-h-[calc(100vh-1rem)] overflow-clip px-4 pb-8 pt-[7.5rem] max-[768px]:-mt-20 max-[768px]:min-h-[auto] max-[768px]:pt-[6.4rem]">
+  <div class="absolute inset-4 rounded-[2.5rem] bg-cover bg-center shadow-[var(--shadow-strong)] [background-image:var(--hero-overlay),url('/assets/la-maison-creole.bg.jpg')] max-[768px]:inset-3 max-[768px]:rounded-[2rem]"></div>
+  <div class="relative z-[1] mx-auto grid min-h-[calc(100vh-11rem)] w-[min(1240px,100%)] grid-cols-[minmax(0,1.5fr)_minmax(280px,0.76fr)] items-end gap-6 p-[clamp(1.5rem,4vw,3rem)] max-[1080px]:grid-cols-1 max-[768px]:min-h-[auto] max-[768px]:p-5">
+    <div class="rounded-[2.2rem] border border-white/20 bg-[rgba(7,18,26,0.42)] p-[clamp(1.6rem,4vw,3rem)] text-white shadow-[0_24px_60px_rgba(8,20,28,0.2)] backdrop-blur-[14px]">
+      <p class="m-0 text-[0.76rem] font-bold uppercase tracking-[0.17em] text-[rgba(255,223,176,0.86)]">Historic stay in New Iberia</p>
+      <div class="my-[0.8rem] mb-4 grid">
         <span [class]="imperialClass">Welcome to</span>
         <span [class]="imperialClass">La Maison Creole</span>
       </div>
-      <p class="hero-description">
-        A warm, design-forward Airbnb rooted in South Louisiana character, with room to gather, unwind, and explore the culture of Bayou Teche.
-      </p>
-      <div class="hero-actions">
-        <a [href]="airbnbUrl" target="_blank" rel="noreferrer" class="hero-primary-action">Check Availability</a>
-        <a href="#photos" class="hero-secondary-action">View the Gallery</a>
+      <p class="m-0 w-[min(52ch,100%)] text-base leading-[1.8] text-[rgba(255,248,240,0.86)]">A warm, design-forward Airbnb rooted in South Louisiana character, with room to gather, unwind, and explore the culture of Bayou Teche.</p>
+      <div class="mt-[1.6rem] flex flex-wrap gap-[0.9rem] max-[599px]:flex-col max-[599px]:items-stretch">
+        <a [href]="airbnbUrl" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center rounded-full bg-[linear-gradient(135deg,var(--gold),var(--gold-deep))] px-[1.15rem] py-[0.88rem] font-bold text-white no-underline max-[599px]:w-full"> Check Availability </a>
+        <a href="#photos" class="inline-flex items-center justify-center rounded-full border border-white/35 bg-white/10 px-[1.15rem] py-[0.88rem] font-bold text-white no-underline max-[599px]:w-full"> View the Gallery </a>
       </div>
-      <div class="hero-meta-grid">
-        <div class="hero-meta-item">
-          <span class="hero-meta-label">Setting</span>
-          <span class="hero-meta-value">Classic New Iberia neighborhood</span>
+      <div class="mt-[1.7rem] grid grid-cols-3 gap-[0.9rem] max-[1080px]:grid-cols-1">
+        <div class="grid gap-[0.35rem] rounded-[1.2rem] border border-white/10 bg-white/5 p-4">
+          <span class="text-[0.72rem] font-bold uppercase tracking-[0.15em] text-[rgba(255,243,224,0.75)]">Setting</span>
+          <span class="text-[0.92rem] leading-[1.55] text-white">Classic New Iberia neighborhood</span>
         </div>
-        <div class="hero-meta-item">
-          <span class="hero-meta-label">Mood</span>
-          <span class="hero-meta-value">Modern comfort with Creole charm</span>
+        <div class="grid gap-[0.35rem] rounded-[1.2rem] border border-white/10 bg-white/5 p-4">
+          <span class="text-[0.72rem] font-bold uppercase tracking-[0.15em] text-[rgba(255,243,224,0.75)]">Mood</span>
+          <span class="text-[0.92rem] leading-[1.55] text-white">Modern comfort with Creole charm</span>
         </div>
-        <div class="hero-meta-item">
-          <span class="hero-meta-label">Best For</span>
-          <span class="hero-meta-value">Weekends, family stays, festival trips</span>
+        <div class="grid gap-[0.35rem] rounded-[1.2rem] border border-white/10 bg-white/5 p-4">
+          <span class="text-[0.72rem] font-bold uppercase tracking-[0.15em] text-[rgba(255,243,224,0.75)]">Best For</span>
+          <span class="text-[0.92rem] leading-[1.55] text-white">Weekends, family stays, festival trips</span>
         </div>
       </div>
     </div>
 
-    <aside class="hero-aside-card">
-      <img [src]="heroLogoSrc" alt="La Maison Creole logo" class="hero-badge-logo" />
-      <img [src]="houseLogoSrc" alt="La Maison Creole house emblem" class="hero-house-mark" />
-      <p class="hero-aside-title">Stay close to Avery Island, Shadows on the Teche, and the heart of Cajun country.</p>
-      <p class="hero-aside-copy">
-        The home is set up for guests who want a polished stay without losing the feeling of place.
-      </p>
-      <div class="hero-social">
+    <aside class="grid content-start gap-4 rounded-[1.8rem] border border-white/20 bg-[rgba(7,18,26,0.42)] p-6 text-white shadow-[0_24px_60px_rgba(8,20,28,0.2)] backdrop-blur-[14px]">
+      <img [src]="heroLogoSrc" alt="La Maison Creole logo" class="w-40 rounded-none" />
+      <img [src]="houseLogoSrc" alt="La Maison Creole house emblem" class="w-20 rounded-[1.3rem] bg-white/10 p-[0.8rem]" />
+      <p class="m-0 text-xl font-bold leading-[1.35]">Stay close to Avery Island, Shadows on the Teche, and the heart of Cajun country.</p>
+      <p class="m-0 leading-[1.7] text-[rgba(255,248,240,0.82)]">The home is set up for guests who want a polished stay without losing the feeling of place.</p>
+      <div class="flex flex-wrap gap-[0.65rem] [&_a]:inline-flex [&_a]:h-12 [&_a]:w-12 [&_a]:items-center [&_a]:justify-center [&_a]:rounded-full [&_a]:bg-white/10">
         <a [href]="facebookUrl" target="_blank" rel="noreferrer" aria-label="Facebook">
-      <svg xmlns="http://www.w3.org/2000/svg" class="hero-social-icon" viewBox="0 0 24 24">
-        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-      </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-[1.15rem] w-[1.15rem] fill-white" viewBox="0 0 24 24">
+            <path
+              d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+            />
+          </svg>
         </a>
         <a [href]="instagramUrl" target="_blank" rel="noreferrer" aria-label="Instagram">
-      <svg xmlns="http://www.w3.org/2000/svg" class="hero-social-icon" viewBox="0 0 24 24">
-        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-      </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-[1.15rem] w-[1.15rem] fill-white" viewBox="0 0 24 24">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+            />
+          </svg>
         </a>
         <a [href]="twitterUrl" target="_blank" rel="noreferrer" aria-label="X / Twitter">
-      <svg xmlns="http://www.w3.org/2000/svg" class="hero-social-icon" viewBox="0 0 24 24">
-        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.74l7.73-8.835L1.254 2.25H8.08l4.213 5.567zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-      </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-[1.15rem] w-[1.15rem] fill-white" viewBox="0 0 24 24">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.74l7.73-8.835L1.254 2.25H8.08l4.213 5.567zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
         </a>
         <a [href]="airbnbUrl" target="_blank" rel="noreferrer" aria-label="Airbnb">
-      <svg xmlns="http://www.w3.org/2000/svg" class="hero-social-icon" viewBox="0 0 24 24">
-        <path d="M12.003 0C5.374 0 0 5.373 0 12.003 0 18.63 5.374 24 12.003 24c6.63 0 11.997-5.37 11.997-12.003C24.003 5.37 18.634 0 12.003 0zm-.53 18.056c-1.458 0-2.826-.637-3.816-1.676-.16-.164-.313-.338-.455-.52-.52.523-1.043.968-1.43 1.138-.572.245-1.096.195-1.447-.13-.368-.343-.452-.927-.225-1.563.344-.963 1.358-2.137 3.006-3.48-.42-1.015-.694-2.12-.694-3.218 0-2.252 1.327-3.747 3.38-3.747 1.906 0 3.044 1.278 3.044 3.42 0 1.285-.53 2.606-1.582 3.957.413.452.868.892 1.371 1.306.486-.654.87-1.34 1.126-2.034.107-.29.37-.472.67-.472.41 0 .74.33.74.74 0 .078-.014.156-.038.228-.324.9-.824 1.75-1.482 2.543.545.378 1.128.7 1.753.96a.74.74 0 01.442.68.74.74 0 01-.74.74.73.73 0 01-.282-.056c-.828-.346-1.6-.806-2.296-1.374-.797.724-1.752 1.118-2.745 1.118zm-1.174-8.608c-1.076 0-1.896.822-1.896 2.245 0 .796.197 1.638.532 2.433.977-.896 1.52-1.845 1.52-2.723 0-1.148-.5-1.955-1.156-1.955zm1.174 7.133c.746 0 1.484-.33 2.13-.944a14.59 14.59 0 01-1.217-1.17c-.842 1.073-1.835 1.88-2.73 2.29.522.523 1.152.824 1.817.824zm3.97-1.3c-.452-.205-.887-.45-1.298-.73-.283.354-.58.692-.893 1.007.682.49 1.41.876 2.173 1.153a.24.24 0 00.018-.09.24.24 0 00-.143-.219 14.6 14.6 0 01-1.956-1.14l.099-.08z"/>
-      </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-[1.15rem] w-[1.15rem] fill-white" viewBox="0 0 24 24">
+            <path
+              d="M12.003 0C5.374 0 0 5.373 0 12.003 0 18.63 5.374 24 12.003 24c6.63 0 11.997-5.37 11.997-12.003C24.003 5.37 18.634 0 12.003 0zm-.53 18.056c-1.458 0-2.826-.637-3.816-1.676-.16-.164-.313-.338-.455-.52-.52.523-1.043.968-1.43 1.138-.572.245-1.096.195-1.447-.13-.368-.343-.452-.927-.225-1.563.344-.963 1.358-2.137 3.006-3.48-.42-1.015-.694-2.12-.694-3.218 0-2.252 1.327-3.747 3.38-3.747 1.906 0 3.044 1.278 3.044 3.42 0 1.285-.53 2.606-1.582 3.957.413.452.868.892 1.371 1.306.486-.654.87-1.34 1.126-2.034.107-.29.37-.472.67-.472.41 0 .74.33.74.74 0 .078-.014.156-.038.228-.324.9-.824 1.75-1.482 2.543.545.378 1.128.7 1.753.96a.74.74 0 01.442.68.74.74 0 01-.74.74.73.73 0 01-.282-.056c-.828-.346-1.6-.806-2.296-1.374-.797.724-1.752 1.118-2.745 1.118zm-1.174-8.608c-1.076 0-1.896.822-1.896 2.245 0 .796.197 1.638.532 2.433.977-.896 1.52-1.845 1.52-2.723 0-1.148-.5-1.955-1.156-1.955zm1.174 7.133c.746 0 1.484-.33 2.13-.944a14.59 14.59 0 01-1.217-1.17c-.842 1.073-1.835 1.88-2.73 2.29.522.523 1.152.824 1.817.824zm3.97-1.3c-.452-.205-.887-.45-1.298-.73-.283.354-.58.692-.893 1.007.682.49 1.41.876 2.173 1.153a.24.24 0 00.018-.09.24.24 0 00-.143-.219 14.6 14.6 0 01-1.956-1.14l.099-.08z"
+            />
+          </svg>
         </a>
       </div>
     </aside>
