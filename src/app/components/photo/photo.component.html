@@ -10,25 +10,20 @@
       </header>
       <div class="grid gap-[0.85rem]">
         <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em] text-[rgba(23,43,56,0.82)]">Every room is part of the welcome.</h2>
-        <p class="m-0 text-base leading-[1.8] text-[rgba(23,43,56,0.82)]">
-          Browse the interiors, bedrooms, kitchen, outdoor areas, and details that shape the stay. Tap any image for a full-screen view.
-        </p>
+        <p class="m-0 text-base leading-[1.8] text-[rgba(23,43,56,0.82)]">Browse the interiors, bedrooms, kitchen, outdoor areas, and details that shape the stay. Tap any image for a full-screen view.</p>
       </div>
     </div>
 
     <div class="grid gap-4" [style.grid-template-columns]="'repeat(' + gridCols + ', minmax(0, 1fr))'">
-      <button
-        *ngFor="let image of images"
-        type="button"
-        (click)="openDialog(image)"
-        class="group relative aspect-[0.95] cursor-pointer overflow-hidden rounded-[1.35rem] border-0 bg-[rgba(12,26,37,0.06)] p-0"
-      >
-        <img [src]="path + image.filename"
-             [alt]="image.description"
-             (load)="imageLoaded(image.filename)"
-             loading="lazy"
-             class="h-full w-full rounded-[1.35rem] object-cover transition-[filter,transform] duration-200 ease-in group-hover:scale-[1.03]"
-             [ngClass]="isLoaded(image.filename) ? 'blur-0 saturate-100' : 'blur-[5px] saturate-[0.95]'" />
+      <button *ngFor="let image of images" type="button" (click)="openDialog(image)" class="group relative aspect-[0.95] cursor-pointer overflow-hidden rounded-[1.35rem] border-0 bg-[rgba(12,26,37,0.06)] p-0">
+        <img
+          [src]="path + image.filename"
+          [alt]="image.description"
+          (load)="imageLoaded(image.filename)"
+          loading="lazy"
+          class="h-full w-full rounded-[1.35rem] object-cover transition-[filter,transform] duration-200 ease-in group-hover:scale-[1.03]"
+          [ngClass]="isLoaded(image.filename) ? 'blur-0 saturate-100' : 'blur-[5px] saturate-[0.95]'"
+        />
         <div class="absolute inset-x-0 bottom-0 bg-[linear-gradient(180deg,transparent,rgba(4,11,16,0.78))] p-[0.95rem] text-white">
           <div>{{ image.description }}</div>
           <div class="mt-1 text-[0.76rem] font-medium uppercase tracking-[0.08em] text-white/70">{{ image.location }}</div>
@@ -37,11 +32,7 @@
     </div>
   </div>
 
-  <app-photo-dialog
-    *ngIf="dialogOpen"
-    [images]="images"
-    [currentImage]="selectedImage"
-    [path]="path"
-    (closed)="closeDialog()">
-  </app-photo-dialog>
+  @if (dialogOpen) {
+    <app-photo-dialog [images]="images" [currentImage]="selectedImage" [path]="path" (closed)="closeDialog()"> </app-photo-dialog>
+  }
 </section>
