@@ -8,6 +8,7 @@ export interface ImageInfo {
   location: string;
   description: string;
   filename: string;
+  thumb: string;
 }
 
 @Component({
