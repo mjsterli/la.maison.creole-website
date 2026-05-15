@@ -2,7 +2,7 @@ name: Deploy LaMaisonCreole to IONOS
 
 on:
   push:
-    branches: [main-react-v4]  # or your deploy branch
+    branches: [main] # or your deploy branch
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
@@ -28,5 +28,5 @@ jobs:
           host: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          localDir: "dist/"
-          remoteDir: "/" 
+          localDir: 'dist/'
+          remoteDir: '/'
