@@ -13,7 +13,7 @@ export class NavBarComponent implements OnInit {
   mobileMenuOpen = false;
   viewportWidth = window.innerWidth;
   activeSection = '';
-  logoSrc = 'assets/maison-creole-house-logo.svg';
+  logoSrc = 'assets/la.maison.creole.logo-v1.svg';
 
   airbnbUrl = 'https://www.airbnb.com/rooms/1190666446396677771?s=67&unique_share_id=02c9b4b1-e143-40c4-a4e7-9e4a74d7a01e&source_impression_id=p3_1745289338_P3BAYmH4xU7sZb1t';
 
@@ -43,9 +43,7 @@ export class NavBarComponent implements OnInit {
   }
 
   get visibleSections() {
-    return this.numMenuItemsToShow === -1
-      ? this.sections
-      : this.sections.slice(0, this.numMenuItemsToShow);
+    return this.numMenuItemsToShow === -1 ? this.sections : this.sections.slice(0, this.numMenuItemsToShow);
   }
 
   ngOnInit() {
@@ -56,7 +54,7 @@ export class NavBarComponent implements OnInit {
     const sections = document.querySelectorAll('section');
     let currentSection = '';
 
-    sections.forEach((section) => {
+    sections.forEach(section => {
       const sectionTop = (section as HTMLElement).offsetTop;
       const sectionHeight = section.clientHeight;
       if (window.scrollY >= sectionTop - sectionHeight / 3) {

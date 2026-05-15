@@ -9,26 +9,15 @@
         </div>
       </header>
       <div class="grid gap-[0.85rem]">
-        <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em] text-[rgba(23,43,56,0.82)]">Make the stay feel like South Louisiana.</h2>
-        <p class="m-0 text-base leading-[1.8] text-[rgba(23,43,56,0.82)]">
-          From TABASCO and Jungle Gardens to local history and bayou landmarks, these nearby stops help guests turn an overnight stay into a real trip.
-        </p>
+        <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em] text-[rgba(23,43,56,0.82)]">Make your stay a true South Louisiana Experience!</h2>
+        <p class="m-0 text-base leading-[1.8] text-[rgba(23,43,56,0.82)]">From TABASCO and Jungle Gardens to local history and bayou landmarks, these nearby stops help guests turn an overnight stay into a real trip.</p>
       </div>
     </div>
 
     <div *ngIf="isMobile" class="grid gap-4">
-      <a
-        *ngFor="let attraction of attractions"
-        [href]="attraction.link"
-        target="_blank"
-        rel="noreferrer"
-        class="no-underline"
-      >
+      <a *ngFor="let attraction of attractions" [href]="attraction.link" target="_blank" rel="noreferrer" class="no-underline">
         <div class="relative overflow-hidden rounded-[1.4rem]">
-          <img [src]="'/assets/attractions/' + attraction.filename"
-               [alt]="attraction.title"
-               loading="lazy"
-               class="h-56 w-full rounded-[1.4rem] object-cover" />
+          <img [src]="'/assets/attractions/' + attraction.filename" [alt]="attraction.title" loading="lazy" class="h-56 w-full rounded-[1.4rem] object-cover" />
           <div class="absolute inset-x-0 bottom-0 bg-[linear-gradient(180deg,transparent,rgba(7,16,22,0.78))] p-4 font-bold text-white">
             {{ attraction.title }}
           </div>
@@ -59,9 +48,7 @@
     </div>
 
     <div class="mt-[1.1rem] flex justify-end">
-      <a [href]="tripAdvisorUrl" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center rounded-full bg-[rgba(18,45,60,0.08)] px-[1.15rem] py-[0.88rem] text-[0.88rem] font-bold text-[var(--ink)] no-underline">
-        Discover More &rarr;
-      </a>
+      <a [href]="tripAdvisorUrl" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center rounded-full bg-[rgba(18,45,60,0.08)] px-[1.15rem] py-[0.88rem] text-[0.88rem] font-bold text-[var(--ink)] no-underline"> Discover More &rarr; </a>
     </div>
   </div>
 </section>
