@@ -8,27 +8,16 @@
           <p class="m-0 mt-[0.22rem] text-[0.92rem] font-medium text-white/70">{{ section.subsection }}</p>
         </div>
       </header>
-      <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em]">Guest feedback should feel like reassurance, not filler.</h2>
-      <p class="m-0 text-base leading-[1.8]">
-        Social proof matters for short-term rentals. This section keeps the live Airbnb reviews front and center so new guests can evaluate the stay quickly.
-      </p>
+      <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em]">Guest favorite, Top 5% and One of the most loved homes on Airbnb, according to guests (screen shot from Airbnb).</h2>
+      <p class="m-0 text-base leading-[1.8]">Social proof matters for short-term rentals. This section keeps the live Airbnb reviews front and center so new guests can evaluate the stay quickly.</p>
 
       <div class="mt-3 grid gap-[0.8rem] rounded-[1.35rem] border border-white/10 bg-white/5 p-[1.2rem]" *ngIf="!widgetReady">
         <p class="m-0 text-base font-bold text-white">Airbnb guest reviews are loading.</p>
-        <p class="m-0 leading-[1.7] text-white/75">
-          If the embedded review widget does not appear, you can read the latest guest feedback directly on Airbnb.
-        </p>
-        <a [href]="airbnbUrl" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center rounded-full bg-[linear-gradient(135deg,var(--gold),var(--gold-deep))] px-[1.15rem] py-[0.88rem] font-bold text-white no-underline">
-          Read Reviews on Airbnb
-        </a>
+        <p class="m-0 leading-[1.7] text-white/75">If the embedded review widget does not appear, you can read the latest guest feedback directly on Airbnb.</p>
+        <a [href]="airbnbUrl" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center rounded-full bg-[linear-gradient(135deg,var(--gold),var(--gold-deep))] px-[1.15rem] py-[0.88rem] font-bold text-white no-underline"> Read Reviews on Airbnb </a>
       </div>
     </div>
 
-    <div
-      #widgetHost
-      class="elfsight-app-99b1f2d7-854a-4cb0-96c3-35b2415d2806 rounded-[1.7rem] border border-white/10 bg-white/[0.04] p-1"
-      [ngClass]="widgetReady ? 'min-h-0' : 'min-h-[360px]'"
-      data-elfsight-app-lazy
-    ></div>
+    <div #widgetHost class="elfsight-app-99b1f2d7-854a-4cb0-96c3-35b2415d2806 rounded-[1.7rem] border border-white/10 bg-white/[0.04] p-1" [ngClass]="widgetReady ? 'min-h-0' : 'min-h-[360px]'" data-elfsight-app-lazy></div>
   </div>
 </section>

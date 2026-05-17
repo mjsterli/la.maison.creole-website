@@ -10,7 +10,6 @@ import { CommonModule } from '@angular/common';
 export class StoryComponent {
   viewportWidth = window.innerWidth;
   heroLogoSrc = 'assets/la.maison.creole.logo-v1.svg';
-  houseLogoSrc = 'assets/maison-creole-house-logo.svg';
 
   facebookUrl = 'https://www.facebook.com/profile.php?id=61578734768093';
   instagramUrl = 'https://www.instagram.com/lamaisoncreole_newiberia/';
