@@ -1,0 +1,21 @@
+<section id="video" class="relative z-[1] px-4 py-6">
+  <div class="mx-auto w-[min(1240px,100%)] rounded-[2rem] bg-[linear-gradient(145deg,hsl(210_47%_18%),hsl(214_41%_13%))] p-[clamp(1.5rem,4vw,3rem)] text-white shadow-[var(--shadow-soft)]">
+    <div class="mb-7 grid grid-cols-[minmax(0,0.95fr)_minmax(0,1.2fr)] items-end gap-7 max-[1080px]:grid-cols-1">
+      <header class="flex items-center gap-[0.95rem]">
+        <img [src]="logoSrc" class="h-12 w-12 rounded-[0.9rem] bg-white/15 p-2" alt="La Maison Creole logo" />
+        <div>
+          <p class="m-0 text-[0.76rem] font-bold uppercase tracking-[0.17em] text-[rgba(255,223,176,0.86)]">{{ section.name }}</p>
+          <p class="m-0 mt-[0.22rem] text-[0.92rem] font-medium text-white/70">{{ section.subsection }}</p>
+        </div>
+      </header>
+      <div class="grid gap-[0.85rem]">
+        <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em]">See the atmosphere before you arrive.</h2>
+        <p class="m-0 text-base leading-[1.8]">Walk through interior and exterior areas, get a feel for the layout, and see how the home balances historic character with updated comfort.</p>
+      </div>
+    </div>
+
+    <div class="relative aspect-video overflow-hidden rounded-[1.7rem] bg-white/5">
+      <iframe class="absolute inset-0 h-full w-full border-0" [src]="'https://www.youtube.com/embed/' + videoId | safe" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen> </iframe>
+    </div>
+  </div>
+</section>

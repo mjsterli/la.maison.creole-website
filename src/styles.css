@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ink: hsl(214 54% 16%);
+    --gold: hsl(42 76% 57%);
+    --gold-deep: hsl(38 72% 42%);
+    --white: hsl(0 0% 100%);
+    --shadow-soft: 0 24px 60px rgba(12, 26, 37, 0.12);
+    --shadow-strong: 0 30px 80px rgba(8, 17, 24, 0.22);
+    --hero-overlay: linear-gradient(115deg, rgba(7, 16, 22, 0.72), rgba(10, 24, 35, 0.28) 48%, rgba(169, 109, 58, 0.14));
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    margin: 0;
+    min-width: 320px;
+    background:
+      radial-gradient(circle at top left, rgba(191, 146, 84, 0.18), transparent 32%),
+      radial-gradient(circle at top right, rgba(35, 70, 78, 0.14), transparent 28%),
+      linear-gradient(180deg, #f8f2e8 0%, #f4ecdf 26%, #efe6d6 100%);
+  }
+
+  body {
+    color: var(--ink);
+    font-family: "Montserrat", sans-serif;
+    text-rendering: optimizeLegibility;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    border-radius: 1.2rem;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+@media (max-width: 1080px) {
+  :root {
+    scroll-padding-top: 78px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    scroll-padding-top: 74px;
+  }
+}

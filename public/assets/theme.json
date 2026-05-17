@@ -1,0 +1,18 @@
+{
+  "cssVariables": {
+  },
+  "palette": {
+    "creole": {
+      "main": "#ffffff",
+      "light": "",
+      "dark": "",
+      "contrastText": "hsl(220, 96%, 28%)"
+    },
+    "primary": {
+      "main": "hsl(220, 96%, 28%)",
+      "custom": {
+        "creole-blue": "rgba(70, 75, 117, 0.5)"
+      }
+    }
+  }
+}

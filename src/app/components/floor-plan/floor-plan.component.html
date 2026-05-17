@@ -1,0 +1,20 @@
+<section id="floor-plan" class="relative z-[1] px-4 py-6">
+  <div class="mx-auto grid w-[min(1240px,100%)] grid-cols-[minmax(280px,0.75fr)_minmax(0,1.25fr)] items-start gap-6 rounded-[2rem] bg-[linear-gradient(180deg,hsl(142_20%_82%),hsl(135_18%_74%))] p-[clamp(1.5rem,4vw,3rem)] text-[var(--ink)] shadow-[var(--shadow-soft)] max-[1080px]:grid-cols-1">
+    <div class="grid gap-[0.85rem]">
+      <header class="flex items-center gap-[0.95rem]">
+        <img [src]="logoSrc" class="h-12 w-12 rounded-[0.9rem] bg-white/15 p-2" alt="logo" />
+        <div>
+          <p class="m-0 text-[0.76rem] font-bold uppercase tracking-[0.17em] text-[rgba(255,223,176,0.86)]">{{ section.name }}</p>
+          <p class="m-0 mt-[0.22rem] text-[0.92rem] font-medium text-white/70">{{ section.subsection }}</p>
+        </div>
+      </header>
+      <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em]">Plan the stay before you pack.</h2>
+      <p class="m-0 text-base leading-[1.8]">The floor plan makes it easier for families, friend groups, and longer-stay guests to understand the flow of the home before they arrive.</p>
+      <p class="m-0 text-base leading-[1.8] text-[rgba(23,43,56,0.82)]">Bedrooms, shared spaces, and circulation are all easy to read at a glance, which helps guests choose the home with confidence.</p>
+    </div>
+
+    <div class="rounded-[1.8rem] bg-white/40 p-4">
+      <img [src]="floorPlanSrc" alt="Floor plan" class="w-full rounded-[1.25rem] object-contain" />
+    </div>
+  </div>
+</section>

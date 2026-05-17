@@ -1,0 +1,29 @@
+<div class="fixed inset-0 z-[100] flex items-center justify-center bg-[rgba(5,14,20,0.74)] p-4 backdrop-blur-lg" (click)="close()">
+  <div class="relative w-[min(1040px,100%)] overflow-hidden rounded-[1.8rem] bg-[rgba(6,15,22,0.9)] shadow-[var(--shadow-strong)]" (click)="$event.stopPropagation()">
+    <div class="bg-[linear-gradient(135deg,rgba(171,117,45,0.88),rgba(135,73,39,0.92))] py-[1.15rem] pl-[1.35rem] pr-16 text-[1.15rem] font-bold text-white">
+      {{ displayImage.description }}
+    </div>
+
+    <img [src]="path + displayImage.filename"
+         [alt]="displayImage.description"
+         class="max-h-[78vh] w-full rounded-none object-contain" />
+
+    <button type="button" (click)="navigate(false)" class="absolute left-4 top-1/2 inline-flex h-[3.35rem] min-h-[3.35rem] w-[3.35rem] min-w-[3.35rem] -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border-0 bg-white/10 text-white">
+      <svg class="h-[1.3rem] w-[1.3rem]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+    </button>
+
+    <button type="button" (click)="navigate(true)" class="absolute right-4 top-1/2 inline-flex h-[3.35rem] min-h-[3.35rem] w-[3.35rem] min-w-[3.35rem] -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border-0 bg-white/10 text-white">
+      <svg class="h-[1.3rem] w-[1.3rem]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+      </svg>
+    </button>
+
+    <button type="button" (click)="close()" class="absolute right-[0.8rem] top-3 inline-flex h-[2.4rem] w-[2.4rem] cursor-pointer items-center justify-center rounded-full border-0 bg-[rgba(8,18,27,0.24)] text-white" aria-label="Close dialog">
+      <svg class="h-[1.15rem] w-[1.15rem]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+</div>

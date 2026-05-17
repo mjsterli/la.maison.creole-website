@@ -1,0 +1,82 @@
+@if (!isMobile) {
+  <header class="sticky top-0 z-[60] px-4 pt-4 max-[768px]:px-3">
+    <div class="mx-auto w-[min(1240px,100%)]">
+      <nav class="flex min-h-[74px] items-center justify-between gap-5 rounded-full border border-white/40 bg-[rgba(249,245,237,0.74)] px-4 py-3 shadow-[0_10px_35px_rgba(38,27,12,0.08)] backdrop-blur-2xl max-[768px]:rounded-[1.35rem] max-[768px]:px-[0.85rem] max-[768px]:py-[0.7rem]">
+        <a href="#" class="inline-flex shrink-0 items-center gap-[0.85rem] no-underline">
+          <img [src]="logoSrc" alt="La Maison Creole house logo" class="h-[2.9rem] w-[2.9rem] rounded-[0.9rem] bg-[linear-gradient(145deg,rgba(255,255,255,0.95),rgba(243,229,210,0.84))] p-[0.45rem] shadow-[inset_0_1px_0_rgba(255,255,255,0.8),0_8px_22px_rgba(39,29,16,0.08)]" />
+          <span class="flex flex-col gap-[0.1rem]">
+            <span class="text-[0.95rem] font-bold tracking-[0.02em] text-[var(--ink)]">La Maison Creole</span>
+            <span class="text-[0.74rem] font-medium uppercase tracking-[0.12em] text-[rgba(29,47,58,0.7)]">New Iberia, Louisiana</span>
+          </span>
+        </a>
+        <div class="flex flex-1 items-center justify-center gap-[0.35rem]">
+          @for (section of sections; track section.href) {
+            <a
+              [href]="section.href"
+              class="inline-flex items-center justify-center rounded-full px-[0.95rem] py-[0.65rem] text-[0.9rem] font-semibold text-[rgba(24,42,54,0.72)] no-underline transition-[color,background-color,transform] duration-200 ease-in hover:-translate-y-px hover:bg-[rgba(255,255,255,0.86)] hover:text-[var(--ink)]"
+              [ngClass]="section.href === activeSection ? 'bg-[rgba(255,255,255,0.86)] text-[var(--ink)] -translate-y-px' : ''"
+            >
+              {{ section.name }}
+            </a>
+          }
+        </div>
+        <a
+          [href]="airbnbUrl"
+          id="btnBookStay"
+          class="inline-flex items-center justify-center rounded-full border-0 bg-[linear-gradient(135deg,var(--gold),var(--gold-deep))] px-5 py-[0.85rem] text-[0.88rem] font-bold tracking-[0.04em] text-[#fff9ee] no-underline shadow-[0_12px_28px_rgba(171,116,34,0.28)]"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Book Your Stay
+        </a>
+      </nav>
+    </div>
+  </header>
+} @else {
+  <header class="sticky top-0 z-[60] px-4 pt-4 max-[768px]:px-3">
+    <div class="mx-auto w-[min(1240px,100%)]">
+      <nav class="flex min-h-[72px] items-center justify-between gap-5 rounded-full border border-white/40 bg-[rgba(249,245,237,0.74)] px-4 py-3 shadow-[0_10px_35px_rgba(38,27,12,0.08)] backdrop-blur-2xl max-[768px]:rounded-[1.35rem] max-[768px]:px-[0.85rem] max-[768px]:py-[0.7rem]">
+        <a href="#" class="inline-flex shrink-0 items-center gap-[0.85rem] no-underline">
+          <img [src]="logoSrc" alt="La Maison Creole house logo" class="h-[2.9rem] w-[2.9rem] rounded-[0.9rem] bg-[linear-gradient(145deg,rgba(255,255,255,0.95),rgba(243,229,210,0.84))] p-[0.45rem] shadow-[inset_0_1px_0_rgba(255,255,255,0.8),0_8px_22px_rgba(39,29,16,0.08)]" />
+          <span class="flex flex-col gap-[0.1rem]">
+            <span class="text-[0.95rem] font-bold tracking-[0.02em] text-[var(--ink)]">La Maison Creole</span>
+            <span class="text-[0.74rem] font-medium uppercase tracking-[0.12em] text-[rgba(29,47,58,0.7)]">New Iberia</span>
+          </span>
+        </a>
+
+        <div class="inline-flex shrink-0 items-center gap-3">
+          <a
+            [href]="airbnbUrl"
+            id="btnBookStayMobile"
+            class="inline-flex items-center justify-center rounded-full border-0 bg-[linear-gradient(135deg,var(--gold),var(--gold-deep))] px-[0.95rem] py-[0.72rem] text-[0.78rem] font-bold tracking-[0.04em] text-[#fff9ee] no-underline shadow-[0_12px_28px_rgba(171,116,34,0.28)]"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Book
+          </a>
+          <button type="button" (click)="toggleMenu()" class="inline-flex h-[2.95rem] w-[2.95rem] cursor-pointer items-center justify-center rounded-full border border-[rgba(23,48,65,0.1)] bg-white/80 text-[var(--ink)]" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-[1.3rem] w-[1.3rem]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div *ngIf="mobileMenuOpen" class="fixed inset-0 z-50 bg-[rgba(6,14,20,0.28)] backdrop-blur-[2px]" (click)="closeMenu()"></div>
+
+    <div *ngIf="mobileMenuOpen" class="fixed left-4 right-4 top-4 z-[70] rounded-[1.8rem] border border-white/40 bg-[rgba(249,245,237,0.94)] p-4 shadow-[var(--shadow-soft)]">
+      <div class="mb-[0.85rem] flex items-center justify-between gap-4 border-b border-[rgba(24,44,56,0.08)] pb-[0.85rem]">
+        <p class="m-0 text-[0.72rem] font-bold uppercase tracking-[0.16em] text-[rgba(26,42,51,0.66)]">Explore the home</p>
+        <a [href]="airbnbUrl" class="text-[0.82rem] font-bold text-[var(--gold-deep)] no-underline" target="_blank" rel="noreferrer">Book on Airbnb</a>
+      </div>
+      <ul class="m-0 grid list-none gap-[0.45rem] p-0">
+        <li *ngFor="let section of sections">
+          <a [href]="section.href" (click)="closeMenu()" class="block rounded-2xl bg-white/55 px-4 py-[0.85rem] font-semibold text-[var(--ink)] no-underline">
+            {{ section.name }}
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+}

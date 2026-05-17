@@ -1,0 +1,54 @@
+<section id="things-to-do" class="relative z-[1] px-4 py-6">
+  <div class="mx-auto w-[min(1240px,100%)] rounded-[2rem] bg-[linear-gradient(180deg,hsl(42_100%_83%),hsl(38_74%_67%))] p-[clamp(1.5rem,4vw,3rem)] text-[var(--ink)] shadow-[var(--shadow-soft)]">
+    <div class="mb-7 grid grid-cols-[minmax(0,0.95fr)_minmax(0,1.2fr)] items-end gap-7 max-[1080px]:grid-cols-1">
+      <header class="flex items-center gap-[0.95rem]">
+        <img [src]="logoSrc" class="h-12 w-12 rounded-[0.9rem] bg-white/15 p-2" alt="logo" />
+        <div>
+          <p class="m-0 text-[0.76rem] font-bold uppercase tracking-[0.17em] text-[rgba(18,46,60,0.76)]">{{ section.name }}</p>
+          <p class="m-0 mt-[0.22rem] text-[0.92rem] font-medium text-[rgba(24,42,54,0.68)]">{{ section.subsection }}</p>
+        </div>
+      </header>
+      <div class="grid gap-[0.85rem]">
+        <h2 class="m-0 text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.05] tracking-[-0.03em] text-[rgba(23,43,56,0.82)]">Make your stay a true South Louisiana Experience!</h2>
+        <p class="m-0 text-base leading-[1.8] text-[rgba(23,43,56,0.82)]">From TABASCO and Jungle Gardens to local history and bayou landmarks, these nearby stops help guests turn an overnight stay into a real trip.</p>
+      </div>
+    </div>
+
+    <div *ngIf="isMobile" class="grid gap-4">
+      <a *ngFor="let attraction of attractions" [href]="attraction.link" target="_blank" rel="noreferrer" class="no-underline">
+        <div class="relative overflow-hidden rounded-[1.4rem]">
+          <img [src]="'/assets/attractions/' + attraction.filename" [alt]="attraction.title" loading="lazy" class="h-56 w-full rounded-[1.4rem] object-cover" />
+          <div class="absolute inset-x-0 bottom-0 bg-[linear-gradient(180deg,transparent,rgba(7,16,22,0.78))] p-4 font-bold text-white">
+            {{ attraction.title }}
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <div *ngIf="!isMobile" class="mt-2 flex w-full justify-center">
+      <div
+        #desktopPanel
+        *ngFor="let attraction of visibleAttractions; let i = index"
+        class="relative m-[0.55rem] flex h-[min(74vh,37rem)] flex-[0.4] cursor-default rounded-[2rem] bg-cover bg-center bg-no-repeat transition-[flex] duration-700 ease-[ease] [&.active]:flex-[5] [&.active_a]:text-white [&.active_a]:no-underline [&.active_h1]:block [&.clickable]:cursor-pointer [&.display_h3]:opacity-100 [&_h1]:m-0 [&_h1]:hidden [&_h1]:p-[1.4rem] [&_h1]:text-[clamp(2rem,4vw,3.2rem)] [&_h1]:leading-[0.95] [&_h3]:absolute [&_h3]:inset-x-[1.4rem] [&_h3]:bottom-[1.35rem] [&_h3]:m-0 [&_h3]:text-base [&_h3]:leading-[1.65] [&_h3]:text-white/85 [&_h3]:opacity-0 [&_h3]:transition-opacity [&_h3]:delay-500 [&_h3]:duration-300 [&_h3]:ease-in"
+        [class.active]="i === 0"
+        [class.display]="i === 0"
+        [style.background-image]="'url(/assets/attractions/' + attraction.filename + ')'"
+      >
+        <div
+          data-panel-overlay
+          class="h-full w-full rounded-[2rem] bg-[linear-gradient(180deg,rgba(7,17,23,0.05),rgba(7,17,23,0.12))] opacity-0 transition-opacity delay-700 duration-700 ease-[ease] [&.active]:bg-[linear-gradient(180deg,rgba(8,18,26,0.16),rgba(8,18,26,0.72))] [&.active]:opacity-100"
+          [class.active]="i === 0"
+        >
+          <h1>
+            <a [href]="attraction.link" target="_blank" rel="noreferrer">{{ attraction.title }}</a>
+          </h1>
+          <h3>{{ attraction.description }}</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-[1.1rem] flex justify-end">
+      <a [href]="tripAdvisorUrl" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center rounded-full bg-[rgba(18,45,60,0.08)] px-[1.15rem] py-[0.88rem] text-[0.88rem] font-bold text-[var(--ink)] no-underline"> Discover More &rarr; </a>
+    </div>
+  </div>
+</section>
