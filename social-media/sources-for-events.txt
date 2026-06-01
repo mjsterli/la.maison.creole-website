@@ -1,0 +1,20 @@
+# La Maison Creole — event source URLs (date-sorted, accumulating)
+# Format: mm.dd.yyyy  Event Name — https://source-url
+
+06.03.2026  Traveling With Denella: America 250 - Lafayette Premiere — https://www.lafayettetravel.com/listing/acadiana-center-for-the-arts/1110/
+06.04.2026  Bill Frisell Trio — https://www.lafayettetravel.com/listing/acadiana-center-for-the-arts/1110/
+06.04.2026  Sunset Sessions ft. Tran-K Band — https://www.lafayettetravel.com/event/sunset-sessions-ft-tran-k-band/47763/
+06.06.2026  The Magic of Eric Eaton — https://www.lafayettetravel.com/listing/doubletree-by-hilton-lafayette/1367/
+06.10.2026  An Evening with Band of Heathens — https://www.lafayettetravel.com/listing/acadiana-center-for-the-arts/1110/
+06.12.2026  Shuler King — https://www.lafayettetravel.com/listing/doubletree-by-hilton-lafayette/1367/
+06.13.2026  ArtWalk Downtown Lafayette — https://www.downtownlafayette.org/events-landing/artwalk
+06.13.2026  Juneteenth Folklife Celebration — https://www.lafayettetravel.com/event/juneteenth-folklife-celebration/22218/
+06.20.2026  Pride Acadiana Parade — https://www.lafayettetravel.com/event/pride-acadiana-parade/47061/
+06.26.2026  ADO SOUL & THE TRIBE — https://www.lafayettetravel.com/listing/acadiana-center-for-the-arts/1110/
+07.03.2026  Youngsville Independence Day Celebration — https://www.lafayettetravel.com/blog/stories/post/summertime-and-visiting-is-easy/
+07.10.2026  Dion Pierre Quartet — https://www.lafayettetravel.com/listing/acadiana-center-for-the-arts/1110/
+07.15.2026  20th Annual Taste of Acadiana — https://www.lafayettetravel.com/event/20th-annual-taste-of-acadiana/37695/
+08.09.2026  Acadian Culture Day — https://www.lafayettetravel.com/blog/stories/post/summertime-and-visiting-is-easy/
+08.29.2026  Tank and the Bangas — https://www.lafayettetravel.com/listing/acadiana-center-for-the-arts/1110/
+10.02.2026  Louisiana Cattle Festival & Fair — https://louisianacattlefestival.org/
+11.07.2026  Giant Omelette Celebration — https://www.giantomelette.org/

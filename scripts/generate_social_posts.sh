@@ -19,15 +19,16 @@
 #   DRY_RUN=1     build the prompt and print the command, but don't call the LLM
 #
 # Output:
-#   social-media/<mm.dd.yyyy>/<Platform>/NN-<slug>/{source-image.jpg,post-image.jpg,caption.txt,comments.txt}
+#   social-media/posts/<mm.dd.yyyy>/<Platform>/NN-<slug>/{source-image.jpg,post-image.jpg,caption.txt,comments.txt}
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 RENDER_SCRIPT="$ROOT_DIR/scripts/lib/render_post_image.sh"
 APPEND_EVENT="$ROOT_DIR/scripts/lib/append_event.sh"
 BRIEF_TEMPLATE="$ROOT_DIR/social-media/post-generator/generation-brief.md"
-# Persistent, accumulating calendar shared across all runs (never overwritten).
+# Persistent, accumulating files shared across all runs (never overwritten).
 CALENDAR="$ROOT_DIR/social-media/event-calendar.txt"
+SOURCES="$ROOT_DIR/social-media/sources-for-events.txt"
 
 die() { echo "Error: $*" >&2; exit 1; }
 
@@ -56,7 +57,7 @@ chmod +x "$RENDER_SCRIPT" "$APPEND_EVENT" 2>/dev/null || true
 RUN_DATE_ISO="${RUN_DATE:6:4}-${RUN_DATE:0:2}-${RUN_DATE:3:2}"
 RUN_DATE_LONG="$(date -d "$RUN_DATE_ISO" +"%A, %B %-d, %Y" 2>/dev/null || echo "$RUN_DATE")"
 
-OUTPUT_DIR="$ROOT_DIR/social-media/$RUN_DATE"
+OUTPUT_DIR="$ROOT_DIR/social-media/posts/$RUN_DATE"
 mkdir -p "$OUTPUT_DIR"
 
 # --- platform list ------------------------------------------------------------
@@ -82,6 +83,7 @@ echo "Engine:      $ENGINE"
 echo "Run date:    $RUN_DATE ($RUN_DATE_LONG)"
 echo "Output dir:  $OUTPUT_DIR"
 echo "Calendar:    $CALENDAR (accumulating)"
+echo "Sources:     $SOURCES (accumulating)"
 echo "Platforms:   ${PLATFORMS_LIST[*]}"
 echo
 

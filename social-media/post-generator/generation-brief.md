@@ -31,11 +31,17 @@ This file is shared across every run and grows over time — **append only, neve
 delete or overwrite existing events.** Use the provided helper for each event,
 which appends in the correct format and skips exact duplicates:
 
-    {{APPEND_EVENT}} "mm.dd.yyyy  Event Name — short description (city)"
+    {{APPEND_EVENT}} "mm.dd.yyyy  Event Name — short description (city) [https://source-url]"
+
+End every line with the **source website URL in square brackets `[ ]`** — the
+page where you found the event. The helper re-sorts the file by date on each
+append and skips exact duplicates. It also mirrors the source URL into a
+date-sorted `sources-for-events.txt` automatically, so you don't write that file
+yourself.
 
 Run the web search **every time** and append any new events you find. Do not
-invent events or dates. Aim to add ~8–15 real entries per run (duplicates from
-prior runs will be skipped automatically).
+invent events, dates, or source URLs. Aim to add ~8–15 real entries per run
+(duplicates from prior runs are skipped automatically).
 
 ## Step 2 — Choose 4 post concepts
 
