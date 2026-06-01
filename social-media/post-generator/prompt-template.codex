@@ -1,0 +1,37 @@
+For most uses, the best prompt format is a clear, structured brief:
+
+```text
+Goal: What you want created or answered.
+
+Context: Any background, audience, source material, constraints, or examples.
+
+Task: The exact thing to do.
+
+Requirements:
+- Format, length, tone, style, tools, files, or must-include details.
+- What to avoid.
+- Any acceptance criteria.
+
+Output format: How the final answer should be structured.
+```
+
+Example:
+
+```text
+Goal: Create an Instagram caption for a Creole restaurant.
+
+Context: The post features crawfish etouffee. Audience is local food lovers in New Orleans.
+
+Task: Write 3 caption options.
+
+Requirements:
+- Warm, appetizing, and local
+- Under 125 characters each
+- Include one call to action
+- No hashtags
+
+Output format:
+Numbered list with 3 captions.
+```
+
+The main rule: say what you want, give only relevant context, define constraints, and specify the output format.

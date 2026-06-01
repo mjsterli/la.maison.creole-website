@@ -1,0 +1,28 @@
+Goal: I would like to be able to generate 4 unquie social media posts for our AirBnB _La Maison Creole_. The 4 unique posts would be the same on each social media platform but would be 4 unique posts altogether.
+
+Context:
+
+- The AirBnB is in New Iberia, LA.
+- The audience is for potential vistors for our AirBnB.
+- I would like for you to use festivals, holidays, or events that's happening in the area to customize the social media post along with any pictures that promote the event.
+- Use the constraints for character text for each social media site.
+
+Requirements:
+
+- Please search the internet for a calendar of events in the surrounding areas, about an hour drive away. Please file these events into a file called 'event-calendar.txt'. The part of the line will be the date of the event in the format of 'mm.dd.yyyy'. Then put the name of the event with the description.
+- Change the layout of the image, the font text, and style that is being generated between social media posts.
+- Use the date that I run the social media post generator as a reference for looking up festivals, holidays or events
+- When creating the social media post, create a folder with the current date in the format of 'mm.dd.yyyy'. Inside of that folder, create a folder for each social media site labeling the folding with the name of the social media site. Inside of that folder, put all of the assets in that folder for the social media post.
+- To be able to generate these posts, I would like to invoke a bash script. The bash script will take a parameter in to either use claude or codex to generate the social media posts. I am not using the api but the claude or codex cli.
+- Don't use any of the asset images for social media posts. Try generating images when you can't find any images online relative to the event.
+
+Social channels:
+
+- Facebook
+- Instagram
+- X
+- TikTok
+- Pinterest
+- YouTube Shorts
+- Google Business Profile
+- Vrbo
