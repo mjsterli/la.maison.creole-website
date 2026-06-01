@@ -24,7 +24,10 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 RENDER_SCRIPT="$ROOT_DIR/scripts/lib/render_post_image.sh"
+APPEND_EVENT="$ROOT_DIR/scripts/lib/append_event.sh"
 BRIEF_TEMPLATE="$ROOT_DIR/social-media/post-generator/generation-brief.md"
+# Persistent, accumulating calendar shared across all runs (never overwritten).
+CALENDAR="$ROOT_DIR/social-media/event-calendar.txt"
 
 die() { echo "Error: $*" >&2; exit 1; }
 
@@ -46,7 +49,8 @@ command -v magick    >/dev/null 2>&1 || die "ImageMagick 'magick' not found (nee
 command -v rsvg-convert >/dev/null 2>&1 || die "'rsvg-convert' not found (needed to render the logo)"
 [[ -f "$BRIEF_TEMPLATE" ]] || die "generation brief not found: $BRIEF_TEMPLATE"
 [[ -f "$RENDER_SCRIPT"   ]] || die "image renderer not found: $RENDER_SCRIPT"
-chmod +x "$RENDER_SCRIPT" 2>/dev/null || true
+[[ -f "$APPEND_EVENT"    ]] || die "event appender not found: $APPEND_EVENT"
+chmod +x "$RENDER_SCRIPT" "$APPEND_EVENT" 2>/dev/null || true
 
 # Long, human date for the prompt (e.g. "Sunday, May 31, 2026").
 RUN_DATE_ISO="${RUN_DATE:6:4}-${RUN_DATE:0:2}-${RUN_DATE:3:2}"
@@ -63,11 +67,12 @@ PLATFORMS="$(printf -- '- %s\n' "${PLATFORMS_LIST[@]}")"
 PROMPT="$(
   RUN_DATE="$RUN_DATE" RUN_DATE_LONG="$RUN_DATE_LONG" REPO_ROOT="$ROOT_DIR" \
   OUTPUT_DIR="$OUTPUT_DIR" RENDER_SCRIPT="$RENDER_SCRIPT" \
+  APPEND_EVENT="$APPEND_EVENT" CALENDAR="$CALENDAR" \
   PLATFORMS="$PLATFORMS" \
   python3 - "$BRIEF_TEMPLATE" <<'PY'
 import os, sys
 tmpl = open(sys.argv[1]).read()
-for k in ("RUN_DATE","RUN_DATE_LONG","REPO_ROOT","OUTPUT_DIR","RENDER_SCRIPT","PLATFORMS"):
+for k in ("RUN_DATE","RUN_DATE_LONG","REPO_ROOT","OUTPUT_DIR","RENDER_SCRIPT","APPEND_EVENT","CALENDAR","PLATFORMS"):
     tmpl = tmpl.replace("{{%s}}" % k, os.environ[k])
 sys.stdout.write(tmpl)
 PY
@@ -76,6 +81,7 @@ PY
 echo "Engine:      $ENGINE"
 echo "Run date:    $RUN_DATE ($RUN_DATE_LONG)"
 echo "Output dir:  $OUTPUT_DIR"
+echo "Calendar:    $CALENDAR (accumulating)"
 echo "Platforms:   ${PLATFORMS_LIST[*]}"
 echo
 
