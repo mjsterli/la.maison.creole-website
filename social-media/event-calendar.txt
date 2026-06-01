@@ -1,5 +1,6 @@
-La Maison Creole — Events within ~1 hour of New Iberia, LA
-Generated from the run date 06.01.2026 (looking ahead). Verify times before publishing.
+# La Maison Creole — accumulating event calendar
+# Events within ~1 hour of New Iberia, LA. Appended on each run; never deleted.
+# Format: mm.dd.yyyy  Event Name — short description (city)
 
 06.19.2026  Juneteenth R&B Festival — Family-friendly R&B, food trucks, karaoke & shopping benefiting LARC, 4–10 p.m. (Lafayette)
 06.21.2026  Father's Day — Holiday weekend; treat Dad to a Cajun Country getaway (Acadiana / New Iberia)
@@ -10,3 +11,5 @@ Generated from the run date 06.01.2026 (looking ahead). Verify times before publ
 09.07.2026  Labor Day — Holiday weekend; long-weekend getaway in Cajun Country (Acadiana)
 10.09.2026  Festivals Acadiens et Créoles — Free Cajun, Creole & zydeco music, food and crafts in Girard Park (Lafayette, 10.09–10.11)
 10.15.2026  International Rice Festival — Parades, music, cooking & rice-eating contests (Crowley, 10.15–10.18)
+08.27.2026  Gueydan Duck Festival — 50th year; live music (Tracy Byrd headlines), duck/goose calling contests, cook-off & carnival (Gueydan, 08.27–08.30)
+09.25.2026  Louisiana Sugar Cane Festival — Parades, fais-do-do, music, pageant & food in downtown New Iberia (New Iberia, 09.25–09.28)

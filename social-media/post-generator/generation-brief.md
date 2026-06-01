@@ -23,16 +23,19 @@ New Iberia, Lafayette, St. Martinville, Breaux Bridge, Abbeville, Avery Island,
 Jeanerette, Morgan City, Franklin. Focus on events dated **on or after
 {{RUN_DATE}}** (look ~2–3 months ahead).
 
-Write them to this file (create it):
+Add each event to the persistent, **accumulating** calendar:
 
-    {{OUTPUT_DIR}}/event-calendar.txt
+    {{CALENDAR}}
 
-One event per line, **sorted by date**, in exactly this format:
+This file is shared across every run and grows over time — **append only, never
+delete or overwrite existing events.** Use the provided helper for each event,
+which appends in the correct format and skips exact duplicates:
 
-    mm.dd.yyyy  Event Name — short description (city)
+    {{APPEND_EVENT}} "mm.dd.yyyy  Event Name — short description (city)"
 
-Include the source/date for each only as needed to be accurate; do not invent
-events or dates. Aim for 8–15 real entries.
+Run the web search **every time** and append any new events you find. Do not
+invent events or dates. Aim to add ~8–15 real entries per run (duplicates from
+prior runs will be skipped automatically).
 
 ## Step 2 — Choose 4 post concepts
 
@@ -148,4 +151,5 @@ Business Profile and Vrbo should not use hashtags.
 
 When done, print a short summary: the 4 chosen events (with dates) and their
 variants, whether each used a downloaded image or a generated graphic, and the
-count of folders/files created (including event-calendar.txt).
+count of folders/files created, and how many new events were appended to the
+accumulating calendar (vs. skipped as duplicates).

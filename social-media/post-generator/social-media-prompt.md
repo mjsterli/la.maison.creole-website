@@ -9,7 +9,8 @@ Context:
 
 Requirements:
 
-- Please search the internet for a calendar of events in the surrounding areas, about an hour drive away. Please file these events into a file called 'event-calendar.txt'. The part of the line will be the date of the event in the format of 'mm.dd.yyyy'. Then put the name of the event with the description.
+- Create a bash script that will generate social media posts.
+- Please search the internet everytime the script is invoked for a calendar of events in the surrounding areas, about an hour drive away. Please file these events into a file called 'event-calendar.txt'. The part of the line will be the date of the event in the format of 'mm.dd.yyyy'. Then put the name of the event with the description. I want to append to the 'event-calendar.txt' file to accumulate events. Do not delete any events.
 - Change the layout of the image, the font text, and style that is being generated between social media posts.
 - Use the date that I run the social media post generator as a reference for looking up festivals, holidays or events
 - When creating the social media post, create a folder with the current date in the format of 'mm.dd.yyyy'. Inside of that folder, create a folder for each social media site labeling the folding with the name of the social media site. Inside of that folder, put all of the assets in that folder for the social media post.
