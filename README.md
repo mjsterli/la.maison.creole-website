@@ -1,12 +1,70 @@
-# React + Vite
+# La Maison Creole
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A single-page vacation rental website for **La Maison Creole**, built with Angular 21 (standalone components), TailwindCSS v4, and the Angular CLI. The site showcases the property through video tours, photo galleries, floor plans, local experiences, and guest reviews.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Angular 21** — standalone components, no NgModules
+- **TailwindCSS v4** — imported via `@import "tailwindcss"` in `src/styles.css`
+- **TypeScript ~5.9**
+- **Font Awesome 7** — icons
+- **Elfsight** — guest reviews widget
 
-## Expanding the ESLint configuration
+## Prerequisites
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Node.js 22+ (developed against v22)
+- npm 11+
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+The dev server runs at <http://localhost:4200> and reloads on file changes.
+
+## Available Scripts
+
+| Command          | Description                                          |
+| ---------------- | ---------------------------------------------------- |
+| `npm run dev`    | Start the dev server (`ng serve`) on port 4200       |
+| `npm start`      | Alias for `ng serve`                                 |
+| `npm run build`  | Produce an optimized production build in `dist/`      |
+| `npm run watch`  | Rebuild on change using the development configuration |
+| `npm test`       | Run unit tests (`ng test`)                           |
+
+## Project Structure
+
+```
+src/app/
+├── app.ts / app.html        Root component orchestrating all sections
+├── safe.pipe.ts             DomSanitizer pipe for the YouTube iframe src
+├── components/              One standalone component per page section:
+│   ├── nav-bar/             Sticky responsive nav with mobile drawer
+│   ├── story/               Hero/landing section with social icons
+│   ├── video/               Embedded YouTube tour
+│   ├── photo/               Photo gallery with dialog viewer
+│   ├── floor-plan/          Property floor plan
+│   ├── things-to-do/        Local attractions carousel
+│   └── reviews/             Guest testimonials (Elfsight widget)
+└── data/                    Component data (JSON):
+    ├── navbar-sections.json Navigation section definitions
+    ├── image-info.json      Photo gallery metadata (31 images)
+    └── attractions.json     Attraction data (5 attractions)
+```
+
+Static assets live in `public/assets/` (served at root) and `src/assets/` (build-time).
+
+## Theming
+
+Brand colors are defined as CSS custom properties in `src/styles.css` (e.g. `--creole-yellow`, `--creole-red`, `--creole-green`, `--creole-blue`). Components combine these with Tailwind utility classes and a few shared global classes such as `.section-header` and `.panel`.
+
+## Responsive Design
+
+Components respond to viewport width using `@HostListener('window:resize')` with breakpoints at 391, 432, 484, 570, 665, 764, 768, 975, and 1080 px. The navigation collapses to a hamburger menu at ≤975px.
+
+## Further Documentation
+
+See [`CLAUDE.md`](./CLAUDE.md) for a deeper architecture reference, including the navigation system, data flow, and external integrations.
+```
