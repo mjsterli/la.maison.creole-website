@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" role="img" aria-labelledby="t d">
+  <title id="t">Cajun/Creole Farmers Market in Louisiana</title>
+  <desc id="d">A jubilant, stylish cartoon vector scene of people of Cajun and Creole descent enjoying a sunny modern farmers market in Louisiana, with produce stalls, live oak and Spanish moss, a church steeple and a Creole cottage.</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9FD7EC"/>
+      <stop offset="0.42" stop-color="#CDEBE6"/>
+      <stop offset="0.74" stop-color="#FBEAC2"/>
+      <stop offset="1" stop-color="#FFE0A8"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF6D8"/>
+      <stop offset="0.35" stop-color="#FFE9A6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFE9A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ECD9A6"/>
+      <stop offset="1" stop-color="#D6BB82"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C58A50"/>
+      <stop offset="1" stop-color="#97632F"/>
+    </linearGradient>
+    <linearGradient id="woodTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6BC7C"/>
+      <stop offset="1" stop-color="#CB9356"/>
+    </linearGradient>
+    <linearGradient id="umb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A5BB0"/>
+      <stop offset="1" stop-color="#26408A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===================== SKY ===================== -->
+  <rect x="0" y="0" width="500" height="500" fill="url(#sky)"/>
+  <circle cx="412" cy="78" r="120" fill="url(#sun)"/>
+  <circle cx="412" cy="78" r="40" fill="#FFF7E0"/>
+  <!-- clouds -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="95" cy="70" rx="42" ry="17"/>
+    <ellipse cx="125" cy="60" rx="30" ry="15"/>
+    <ellipse cx="70" cy="62" rx="24" ry="13"/>
+    <ellipse cx="300" cy="48" rx="36" ry="14"/>
+    <ellipse cx="328" cy="40" rx="24" ry="12"/>
+  </g>
+
+  <!-- ===================== DISTANT TOWN (hazy) ===================== -->
+  <g opacity="0.92">
+    <!-- palmettos behind cottage -->
+    <g stroke="#7FA877" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.8">
+      <path d="M470,250 q-26,-20 -44,-12 M470,250 q-6,-30 -26,-34 M470,250 q12,-28 34,-26 M470,250 q26,-12 40,4"/>
+    </g>
+    <rect x="466" y="250" width="6" height="66" fill="#9A7B53"/>
+    <!-- Creole cottage -->
+    <g>
+      <rect x="356" y="252" width="120" height="64" fill="#F3E2AE"/>
+      <path d="M348,254 L416,214 L484,254 Z" fill="#C58566"/>
+      <rect x="356" y="252" width="120" height="8" fill="#E8D29A"/>
+      <g fill="#C58566" opacity="0.9"><rect x="372" y="270" width="14" height="22"/><rect x="446" y="270" width="14" height="22"/></g>
+      <g stroke="#D9C58C" stroke-width="5"><path d="M398,316 V270 M420,316 V270 M442,316 V270"/></g>
+    </g>
+    <!-- church steeple -->
+    <g>
+      <rect x="168" y="236" width="34" height="80" fill="#EAE3D0"/>
+      <path d="M163,236 L185,196 L207,236 Z" fill="#BFB596"/>
+      <rect x="183" y="180" width="4" height="16" fill="#9A9070"/>
+      <rect x="178" y="185" width="14" height="4" fill="#9A9070"/>
+      <path d="M178,236 q7,-12 14,0 Z" fill="#CFC6A8"/>
+    </g>
+  </g>
+
+  <!-- ===================== GROUND ===================== -->
+  <rect x="0" y="312" width="500" height="188" fill="url(#ground)"/>
+  <path d="M0,312 H500 V330 Q250,318 0,330 Z" fill="#F2E3B6" opacity="0.6"/>
+  <ellipse cx="250" cy="452" rx="250" ry="40" fill="#000000" opacity="0.07"/>
+
+  <!-- ===================== LIVE OAK + SPANISH MOSS (top-left) ===================== -->
+  <g>
+    <g fill="#2E6B43">
+      <circle cx="18" cy="14" r="58"/><circle cx="84" cy="2" r="52"/><circle cx="150" cy="26" r="44"/>
+      <circle cx="42" cy="74" r="50"/><circle cx="112" cy="80" r="46"/><circle cx="168" cy="78" r="34"/>
+    </g>
+    <g fill="#499A5C">
+      <circle cx="30" cy="6" r="34"/><circle cx="92" cy="-4" r="30"/><circle cx="58" cy="52" r="30"/><circle cx="128" cy="58" r="26"/>
+    </g>
+    <g fill="#82C273">
+      <circle cx="40" cy="2" r="16"/><circle cx="98" cy="6" r="13"/><circle cx="150" cy="40" r="12"/><circle cx="70" cy="40" r="11"/>
+    </g>
+    <!-- Spanish moss -->
+    <g stroke="#AFBE9E" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85">
+      <path d="M34,108 q-7,28 1,52 q-8,20 0,40"/>
+      <path d="M78,118 q6,26 -2,50 q7,22 -1,40"/>
+      <path d="M126,104 q-6,24 2,46 q-7,18 1,34"/>
+      <path d="M162,96 q7,20 -1,38"/>
+    </g>
+  </g>
+
+  <!-- ===================== BUNTING + STRING LIGHTS ===================== -->
+  <g>
+    <path d="M150,118 Q325,178 498,116" stroke="#5A4632" stroke-width="2" fill="none"/>
+    <g>
+      <circle cx="186" cy="139" r="5" fill="#FFD774"/><circle cx="186" cy="139" r="9" fill="#FFD774" opacity="0.3"/>
+      <circle cx="232" cy="153" r="5" fill="#FFD774"/><circle cx="232" cy="153" r="9" fill="#FFD774" opacity="0.3"/>
+      <circle cx="282" cy="161" r="5" fill="#FFD774"/><circle cx="282" cy="161" r="9" fill="#FFD774" opacity="0.3"/>
+      <circle cx="332" cy="159" r="5" fill="#FFD774"/><circle cx="332" cy="159" r="9" fill="#FFD774" opacity="0.3"/>
+      <circle cx="384" cy="149" r="5" fill="#FFD774"/><circle cx="384" cy="149" r="9" fill="#FFD774" opacity="0.3"/>
+      <circle cx="438" cy="133" r="5" fill="#FFD774"/><circle cx="438" cy="133" r="9" fill="#FFD774" opacity="0.3"/>
+    </g>
+    <!-- triangle flag bunting from corner -->
+    <path d="M6,44 Q90,86 170,128" stroke="#5A4632" stroke-width="2" fill="none"/>
+    <g>
+      <path d="M18,50 l20,4 l-14,15 Z" fill="#9E1B0B"/>
+      <path d="M44,60 l20,5 l-13,16 Z" fill="#C9971A"/>
+      <path d="M70,72 l20,5 l-12,16 Z" fill="#04663A"/>
+      <path d="M96,86 l20,6 l-12,16 Z" fill="#26408A"/>
+      <path d="M122,100 l20,6 l-11,16 Z" fill="#9E1B0B"/>
+      <path d="M148,116 l19,7 l-11,15 Z" fill="#C9971A"/>
+    </g>
+  </g>
+
+  <!-- ===================== BACK MARKET UMBRELLA (blue) ===================== -->
+  <g>
+    <rect x="368" y="156" width="4" height="150" fill="#7C715A"/>
+    <path d="M298,160 Q370,104 442,160 Q406,150 370,150 Q334,150 298,160 Z" fill="url(#umb)"/>
+    <g fill="#EAF0FB" opacity="0.92">
+      <path d="M370,150 L330,156 Q352,128 370,114 Z"/>
+      <path d="M370,150 L410,156 Q388,128 370,114 Z"/>
+    </g>
+    <path d="M298,160 q9,11 18,0 q9,11 18,0 q9,11 18,0 q9,11 18,0 q9,11 18,0 q9,11 18,0 q9,11 18,0 q9,11 18,0" fill="none" stroke="#26408A" stroke-width="3"/>
+    <circle cx="370" cy="110" r="4" fill="#26408A"/>
+  </g>
+
+  <!-- ===================== STRIPED AWNING (left stall, red/cream) ===================== -->
+  <g>
+    <rect x="60" y="170" width="152" height="30" fill="#FBF1DC"/>
+    <g fill="#A2210F">
+      <rect x="60" y="170" width="25" height="30"/><rect x="110" y="170" width="25" height="30"/>
+      <rect x="160" y="170" width="25" height="30"/><rect x="200" y="170" width="12" height="30"/>
+    </g>
+    <!-- scalloped valance -->
+    <g>
+      <path d="M60,200 a12.5,14 0 0 0 25,0 Z" fill="#A2210F"/>
+      <path d="M85,200 a12.5,14 0 0 0 25,0 Z" fill="#FBF1DC"/>
+      <path d="M110,200 a12.5,14 0 0 0 25,0 Z" fill="#A2210F"/>
+      <path d="M135,200 a12.5,14 0 0 0 25,0 Z" fill="#FBF1DC"/>
+      <path d="M160,200 a12.5,14 0 0 0 25,0 Z" fill="#A2210F"/>
+      <path d="M185,200 a12.5,14 0 0 0 25,0 Z" fill="#FBF1DC"/>
+    </g>
+    <rect x="60" y="166" width="152" height="6" rx="3" fill="#8A1908"/>
+    <!-- posts -->
+    <rect x="64" y="200" width="5" height="158" fill="#7C715A"/>
+    <rect x="203" y="200" width="5" height="158" fill="#6F6450"/>
+  </g>
+
+  <!-- far-right green awning sliver -->
+  <g>
+    <rect x="458" y="196" width="42" height="22" fill="#FBF1DC"/>
+    <rect x="458" y="196" width="14" height="22" fill="#04663A"/>
+    <rect x="486" y="196" width="14" height="22" fill="#04663A"/>
+    <path d="M458,218 a10,12 0 0 0 20,0 a10,12 0 0 0 20,0 Z" fill="#04663A"/>
+  </g>
+
+  <!-- ===================== BACKGROUND CROWD (hazy depth) ===================== -->
+  <g opacity="0.5">
+    <g transform="translate(250,236) scale(0.72)">
+      <circle cx="0" cy="0" r="18" fill="#C18E5C"/>
+      <path d="M-26,60 C-28,24 -16,16 0,16 C16,16 28,24 26,60 Z" fill="#B26A86"/>
+      <path d="M-18,-6 C-22,-24 -8,-30 0,-29 C10,-30 22,-22 18,-6 C20,2 12,8 0,8 C-12,8 -20,2 -18,-6 Z" fill="#3C2A22"/>
+    </g>
+    <g transform="translate(292,240) scale(0.66)">
+      <circle cx="0" cy="0" r="18" fill="#8C5631"/>
+      <path d="M-26,60 C-28,24 -16,16 0,16 C16,16 28,24 26,60 Z" fill="#4F86B8"/>
+      <ellipse cx="0" cy="-14" rx="30" ry="9" fill="#E8D08A"/>
+    </g>
+  </g>
+
+  <!-- ===================== HERO CHARACTERS ===================== -->
+  <!-- A: left shopper, light skin, straw hat, blue floral top, basket -->
+  <g transform="translate(108,300)">
+    <path d="M-22,2 C-26,-18 -10,-28 0,-27 C12,-28 26,-18 21,2 C25,12 20,22 12,22 L-12,22 C-20,22 -26,12 -22,2 Z" fill="#5B3A29"/>
+    <rect x="-6" y="12" width="12" height="14" rx="5" fill="#F1C7A1"/>
+    <path d="M-31,76 C-34,34 -20,24 0,24 C20,24 34,34 31,76 Z" fill="#3E73B5"/>
+    <g fill="#BFE0F2" opacity="0.95"><circle cx="-12" cy="46" r="3.4"/><circle cx="6" cy="40" r="3.4"/><circle cx="16" cy="56" r="3.4"/><circle cx="-2" cy="60" r="3.4"/></g>
+    <circle cx="0" cy="0" r="20" fill="#F1C7A1"/>
+    <circle cx="-11" cy="7" r="5" fill="#F1A9A0" opacity="0.6"/>
+    <circle cx="11" cy="7" r="5" fill="#F1A9A0" opacity="0.6"/>
+    <path d="M-11,-2 q4,-6 8,0 M3,-2 q4,-6 8,0" stroke="#6B3A2A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M-7,9 q7,9 14,0" stroke="#6B3A2A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <!-- straw hat -->
+    <ellipse cx="0" cy="-13" rx="33" ry="10" fill="#E7C271"/>
+    <path d="M-21,-15 Q0,-40 21,-15 Z" fill="#F0D389"/>
+    <path d="M-21,-14 Q0,-22 21,-14" stroke="#C99A4E" stroke-width="4" fill="none"/>
+    <!-- basket -->
+    <g transform="translate(26,52)">
+      <path d="M-16,0 Q0,-10 16,0 L12,22 Q0,28 -12,22 Z" fill="#C8965A"/>
+      <path d="M-16,0 Q0,16 16,0" stroke="#8A5A2B" stroke-width="2" fill="none"/>
+      <g fill="#E2502E"><circle cx="-6" cy="-2" r="5"/><circle cx="5" cy="-3" r="5"/><circle cx="0" cy="2" r="5"/></g>
+      <g fill="#F5972A"><circle cx="-10" cy="2" r="4.5"/><circle cx="10" cy="1" r="4.5"/></g>
+    </g>
+  </g>
+
+  <!-- B: center woman, medium skin, curly hair, yellow dress, greens basket -->
+  <g transform="translate(196,288)">
+    <path d="M-23,4 C-30,-20 -12,-32 0,-31 C14,-32 30,-20 23,4 C30,10 24,24 14,24 L-14,24 C-24,24 -30,10 -23,4 Z" fill="#2A1C16"/>
+    <g fill="#2A1C16"><circle cx="-20" cy="-6" r="8"/><circle cx="20" cy="-6" r="8"/><circle cx="-22" cy="10" r="7"/><circle cx="22" cy="10" r="7"/><circle cx="0" cy="-24" r="9"/></g>
+    <rect x="-6" y="14" width="12" height="14" rx="5" fill="#C88A56"/>
+    <path d="M-32,78 C-36,32 -20,22 0,22 C20,22 36,32 32,78 Z" fill="#F3C73B"/>
+    <path d="M-26,40 Q0,52 26,40 L24,30 Q0,40 -24,30 Z" fill="#FCDD7A"/>
+    <g fill="#FFFFFF" opacity="0.85"><circle cx="-12" cy="52" r="3"/><circle cx="10" cy="48" r="3"/><circle cx="0" cy="62" r="3"/></g>
+    <circle cx="0" cy="0" r="21" fill="#C88A56"/>
+    <circle cx="-12" cy="8" r="5.2" fill="#B05F52" opacity="0.55"/>
+    <circle cx="12" cy="8" r="5.2" fill="#B05F52" opacity="0.55"/>
+    <path d="M-12,-2 q4.5,-6 9,0 M3,-2 q4.5,-6 9,0" stroke="#3A2218" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M-8,9 q8,10 16,0" stroke="#3A2218" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <!-- gold hoop earrings -->
+    <circle cx="-20" cy="14" r="3.5" fill="none" stroke="#E3A91C" stroke-width="2.4"/>
+    <circle cx="20" cy="14" r="3.5" fill="none" stroke="#E3A91C" stroke-width="2.4"/>
+    <!-- basket of greens held in front -->
+    <g transform="translate(0,60)">
+      <path d="M-20,0 Q0,-12 20,0 L15,24 Q0,30 -15,24 Z" fill="#C8965A"/>
+      <path d="M-20,0 Q0,18 20,0" stroke="#8A5A2B" stroke-width="2" fill="none"/>
+      <g fill="#3F9A45"><path d="M-10,-2 q-4,-14 4,-18 q3,12 -4,18Z"/><path d="M0,-4 q0,-16 8,-18 q1,14 -8,18Z"/><path d="M9,-2 q5,-13 12,-13 q-2,12 -12,13Z"/></g>
+      <g fill="#5BB85B"><path d="M-3,-3 q-2,-15 5,-17 q2,13 -5,17Z"/></g>
+    </g>
+  </g>
+
+  <!-- C: vendor, deep skin, Creole tignon headwrap, apron, waving -->
+  <g transform="translate(300,276)">
+    <!-- raised waving arm -->
+    <path d="M24,30 C40,8 50,-2 56,-14" stroke="#8A4F2C" stroke-width="13" fill="none" stroke-linecap="round"/>
+    <circle cx="58" cy="-18" r="9" fill="#8A4F2C"/>
+    <rect x="-6" y="14" width="12" height="14" rx="5" fill="#8A4F2C"/>
+    <path d="M-34,80 C-38,34 -22,24 0,24 C22,24 38,34 34,80 Z" fill="#FFFFFF"/>
+    <!-- apron -->
+    <path d="M-16,30 C-18,52 -16,74 -14,80 L14,80 C16,74 18,52 16,30 C8,36 -8,36 -16,30 Z" fill="#9E1B0B"/>
+    <path d="M-16,30 L-22,26 M16,30 L22,26" stroke="#9E1B0B" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="21" fill="#8A4F2C"/>
+    <circle cx="-12" cy="8" r="5.2" fill="#6E3320" opacity="0.5"/>
+    <circle cx="12" cy="8" r="5.2" fill="#6E3320" opacity="0.5"/>
+    <path d="M-12,-2 q4.5,-6 9,0 M3,-2 q4.5,-6 9,0" stroke="#2C1812" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M-8,9 q8,10 16,0" stroke="#2C1812" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <!-- beaded necklace -->
+    <path d="M-13,20 Q0,30 13,20" stroke="#C9971A" stroke-width="2" fill="none"/>
+    <g fill="#E2502E"><circle cx="-8" cy="23" r="2.4"/><circle cx="0" cy="26" r="2.4"/><circle cx="8" cy="23" r="2.4"/></g>
+    <!-- tignon headwrap (gold + red) -->
+    <path d="M-22,-6 C-26,-26 -8,-34 0,-33 C12,-34 26,-24 22,-4 C16,-16 -10,-18 -22,-6 Z" fill="#E0A91E"/>
+    <path d="M-22,-6 C-18,-14 14,-16 22,-4 C18,-10 16,-12 8,-14 C2,-22 -14,-20 -22,-6 Z" fill="#B5160B"/>
+    <path d="M18,-18 q14,-6 12,8 q-8,-2 -12,-8 Z" fill="#E0A91E"/>
+    <path d="M-18,-12 q8,-3 16,0 M-14,-18 q8,-3 16,1" stroke="#FBE7A6" stroke-width="2" fill="none" opacity="0.7"/>
+  </g>
+
+  <!-- D: right man, medium-deep skin, cap, holding sunflowers -->
+  <g transform="translate(404,302)">
+    <path d="M-30,76 C-33,34 -20,24 0,24 C20,24 33,34 30,76 Z" fill="#4C9A6E"/>
+    <rect x="-6" y="13" width="12" height="13" rx="5" fill="#A5683C"/>
+    <path d="M-19,2 C-22,-12 -10,-18 0,-18 C10,-18 22,-12 19,2 Z" fill="#22160F"/>
+    <circle cx="0" cy="0" r="19" fill="#A5683C"/>
+    <circle cx="-10" cy="7" r="4.6" fill="#7E4326" opacity="0.5"/>
+    <circle cx="10" cy="7" r="4.6" fill="#7E4326" opacity="0.5"/>
+    <path d="M-11,-1 q4,-5 8,0 M3,-1 q4,-5 8,0" stroke="#241410" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M-7,9 q7,9 14,0" stroke="#241410" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <!-- short beard -->
+    <path d="M-13,6 C-12,18 -6,24 0,24 C6,24 12,18 13,6 C8,14 -8,14 -13,6 Z" fill="#22160F" opacity="0.9"/>
+    <!-- cap -->
+    <path d="M-20,-4 C-22,-22 -8,-30 0,-30 C12,-30 22,-20 21,-4 Z" fill="#1F3A6E"/>
+    <path d="M-21,-4 L-34,0 Q-26,-8 -18,-7 Z" fill="#16294F"/>
+    <!-- sunflower bunch -->
+    <g transform="translate(-26,40)">
+      <path d="M0,2 L-2,40 M6,4 L10,40 M-7,4 L-14,38" stroke="#3F8A3C" stroke-width="3" fill="none"/>
+      <g><g fill="#F4B81C"><circle cx="0" cy="0" r="3" transform="rotate(0)"/></g></g>
+      <g transform="translate(0,0)"><g fill="#F4B81C"><ellipse cx="0" cy="-9" rx="3.4" ry="6"/><ellipse cx="6.4" cy="-6.4" rx="3.4" ry="6" transform="rotate(45 0 0)"/><ellipse cx="9" cy="0" rx="3.4" ry="6" transform="rotate(90 0 0)"/><ellipse cx="6.4" cy="6.4" rx="3.4" ry="6" transform="rotate(135 0 0)"/><ellipse cx="0" cy="9" rx="3.4" ry="6"/><ellipse cx="-6.4" cy="6.4" rx="3.4" ry="6" transform="rotate(45 0 0)"/><ellipse cx="-9" cy="0" rx="3.4" ry="6" transform="rotate(90 0 0)"/><ellipse cx="-6.4" cy="-6.4" rx="3.4" ry="6" transform="rotate(135 0 0)"/></g><circle r="5.5" fill="#6B4423"/></g>
+      <g transform="translate(8,4)"><g fill="#F6C32E"><ellipse cx="0" cy="-8" rx="3" ry="5.4"/><ellipse cx="8" cy="0" rx="3" ry="5.4" transform="rotate(90 0 0)"/><ellipse cx="0" cy="8" rx="3" ry="5.4"/><ellipse cx="-8" cy="0" rx="3" ry="5.4" transform="rotate(90 0 0)"/><ellipse cx="5.6" cy="-5.6" rx="3" ry="5.4" transform="rotate(45 0 0)"/><ellipse cx="5.6" cy="5.6" rx="3" ry="5.4" transform="rotate(135 0 0)"/><ellipse cx="-5.6" cy="5.6" rx="3" ry="5.4" transform="rotate(45 0 0)"/><ellipse cx="-5.6" cy="-5.6" rx="3" ry="5.4" transform="rotate(135 0 0)"/></g><circle r="4.8" fill="#6B4423"/></g>
+    </g>
+  </g>
+
+  <!-- ===================== FOREGROUND STALL TABLE + PRODUCE ===================== -->
+  <g>
+    <ellipse cx="250" cy="392" rx="246" ry="20" fill="#000000" opacity="0.06"/>
+    <path d="M12,378 C150,360 350,360 488,378 L488,392 C350,372 150,372 12,392 Z" fill="url(#woodTop)"/>
+    <path d="M12,388 L12,452 Q12,460 22,460 L478,460 Q488,460 488,452 L488,388 C350,372 150,372 12,388 Z" fill="url(#wood)"/>
+    <g stroke="#7E5226" stroke-width="1.4" opacity="0.5"><path d="M40,396 V456 M150,398 V458 M260,398 V458 M370,398 V458 M450,396 V456"/></g>
+
+    <!-- crates / baskets of produce sitting on the table -->
+    <!-- tomatoes -->
+    <g transform="translate(58,360)">
+      <path d="M-30,0 Q0,-12 30,0 L24,20 Q0,28 -24,20 Z" fill="#B97C42"/>
+      <path d="M-30,0 Q0,14 30,0" stroke="#7E5226" stroke-width="2" fill="none"/>
+      <g fill="#E23B26"><circle cx="-16" cy="-2" r="7"/><circle cx="-2" cy="-5" r="7"/><circle cx="12" cy="-3" r="7"/><circle cx="22" cy="-1" r="6"/><circle cx="-9" cy="4" r="7"/><circle cx="6" cy="3" r="7"/><circle cx="18" cy="6" r="6"/></g>
+      <g fill="#3F9A45"><circle cx="-2" cy="-9" r="1.8"/><circle cx="12" cy="-7" r="1.8"/></g>
+      <g fill="#FF6A4F" opacity="0.7"><circle cx="-4" cy="-7" r="2"/><circle cx="10" cy="-5" r="2"/></g>
+    </g>
+    <!-- peppers (red/green/yellow) -->
+    <g transform="translate(132,362)">
+      <path d="M-28,0 Q0,-12 28,0 L22,20 Q0,28 -22,20 Z" fill="#C8965A"/>
+      <g>
+        <path d="M-16,-4 q-6,8 0,14 q8,2 8,-8 q0,-8 -8,-6Z" fill="#43A047"/>
+        <path d="M-4,-5 q-6,9 1,15 q8,1 7,-9 q-1,-8 -8,-6Z" fill="#E23B26"/>
+        <path d="M9,-4 q-6,8 0,14 q8,2 8,-8 q0,-8 -8,-6Z" fill="#F4C430"/>
+        <g stroke="#2C6B30" stroke-width="2" fill="none"><path d="M-14,-4 v-4 M-1,-5 v-4 M11,-4 v-4"/></g>
+      </g>
+    </g>
+    <!-- corn -->
+    <g transform="translate(206,360)">
+      <path d="M-28,2 Q0,-10 28,2 L22,20 Q0,28 -22,20 Z" fill="#B97C42"/>
+      <g>
+        <g fill="#F4C430"><ellipse cx="-14" cy="-2" rx="5" ry="13"/><ellipse cx="-2" cy="-5" rx="5" ry="13"/><ellipse cx="10" cy="-3" rx="5" ry="13"/></g>
+        <g fill="#8FBF3F"><path d="M-18,8 q4,8 8,2 Z"/><path d="M-6,6 q4,9 8,2 Z"/><path d="M6,8 q4,8 8,2 Z"/></g>
+        <g stroke="#D9A91E" stroke-width="0.8" opacity="0.6"><path d="M-14,-12 v22 M-2,-15 v22 M10,-13 v22"/></g>
+      </g>
+    </g>
+    <!-- eggplants -->
+    <g transform="translate(280,362)">
+      <path d="M-28,0 Q0,-12 28,0 L22,20 Q0,28 -22,20 Z" fill="#C8965A"/>
+      <g fill="#6A3D8F">
+        <path d="M-14,-6 q-8,4 -6,14 q2,8 10,6 q8,-3 5,-13 q-3,-9 -9,-7Z"/>
+        <path d="M2,-7 q-8,4 -6,15 q2,8 10,6 q8,-3 5,-14 q-3,-9 -9,-7Z"/>
+      </g>
+      <g fill="#3F9A45"><path d="M-12,-6 q2,-5 6,-4 q-1,4 -6,4Z"/><path d="M4,-7 q2,-5 6,-4 q-1,4 -6,4Z"/></g>
+      <g fill="#9B6FC0" opacity="0.6"><ellipse cx="-12" cy="2" rx="2" ry="4"/><ellipse cx="4" cy="1" rx="2" ry="4"/></g>
+    </g>
+    <!-- oranges / citrus -->
+    <g transform="translate(354,360)">
+      <path d="M-30,0 Q0,-12 30,0 L24,20 Q0,28 -24,20 Z" fill="#B97C42"/>
+      <g fill="#F5972A"><circle cx="-16" cy="-2" r="7"/><circle cx="-1" cy="-5" r="7"/><circle cx="13" cy="-3" r="7"/><circle cx="-8" cy="4" r="7"/><circle cx="7" cy="3" r="7"/><circle cx="20" cy="2" r="6"/></g>
+      <g fill="#FFBE5C" opacity="0.8"><circle cx="-18" cy="-4" r="2"/><circle cx="-3" cy="-7" r="2"/><circle cx="11" cy="-5" r="2"/></g>
+    </g>
+    <!-- okra + greens -->
+    <g transform="translate(430,362)">
+      <path d="M-26,0 Q0,-12 26,0 L20,20 Q0,28 -20,20 Z" fill="#C8965A"/>
+      <g fill="#4E9A3D" stroke="#2C6B30" stroke-width="0.8">
+        <path d="M-14,-4 q-3,10 2,16 q3,-1 2,-10 q-1,-6 -4,-6Z"/>
+        <path d="M-4,-6 q-3,11 2,17 q3,-1 2,-11 q-1,-6 -4,-6Z"/>
+        <path d="M6,-4 q-3,10 2,16 q3,-1 2,-10 q-1,-6 -4,-6Z"/>
+        <path d="M15,-3 q-3,9 2,15 q3,-1 2,-10 q-1,-5 -4,-5Z"/>
+      </g>
+    </g>
+
+    <!-- bucket of sunflowers at left end of table -->
+    <g transform="translate(28,352)">
+      <g stroke="#3F8A3C" stroke-width="3" fill="none"><path d="M0,8 V-18 M-7,8 V-10 M7,8 V-12"/></g>
+      <g transform="translate(0,-20)"><g fill="#F4B81C"><ellipse cx="0" cy="-8" rx="3" ry="6"/><ellipse cx="7" cy="0" rx="3" ry="6" transform="rotate(90 0 0)"/><ellipse cx="0" cy="8" rx="3" ry="6"/><ellipse cx="-7" cy="0" rx="3" ry="6" transform="rotate(90 0 0)"/><ellipse cx="5" cy="-5" rx="3" ry="6" transform="rotate(45 0 0)"/><ellipse cx="5" cy="5" rx="3" ry="6" transform="rotate(135 0 0)"/><ellipse cx="-5" cy="5" rx="3" ry="6" transform="rotate(45 0 0)"/><ellipse cx="-5" cy="-5" rx="3" ry="6" transform="rotate(135 0 0)"/></g><circle r="4.6" fill="#6B4423"/></g>
+      <g transform="translate(-8,-12)"><g fill="#F6C32E"><ellipse cx="0" cy="-7" rx="2.6" ry="5"/><ellipse cx="7" cy="0" rx="2.6" ry="5" transform="rotate(90 0 0)"/><ellipse cx="0" cy="7" rx="2.6" ry="5"/><ellipse cx="-7" cy="0" rx="2.6" ry="5" transform="rotate(90 0 0)"/></g><circle r="4" fill="#6B4423"/></g>
+      <path d="M-12,8 L-15,30 Q0,36 15,30 L12,8 Z" fill="#7C8A95"/>
+      <path d="M-12,8 Q0,16 12,8" stroke="#5E6B75" stroke-width="2" fill="none"/>
+    </g>
+  </g>
+
+  <!-- ===================== FOREGROUND PROPS ===================== -->
+  <!-- A-frame chalkboard sign (bottom right) -->
+  <g transform="translate(430,452)">
+    <ellipse cx="0" cy="34" rx="42" ry="7" fill="#000000" opacity="0.12"/>
+    <path d="M-26,32 L-16,-22 L16,-22 L26,32 Z" fill="#8A5A2B"/>
+    <rect x="-19" y="-20" width="38" height="40" rx="3" fill="#2B3A30"/>
+    <rect x="-19" y="-20" width="38" height="40" rx="3" fill="none" stroke="#C58A50" stroke-width="3"/>
+    <g stroke="#F4E9C9" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.95">
+      <path d="M-13,-12 H13 M-13,-6 H9"/>
+      <path d="M-12,4 H12 M-12,10 H6"/>
+    </g>
+    <path d="M-9,-1 h18" stroke="#E3A91C" stroke-width="2"/>
+  </g>
+
+  <!-- crate of squash / scattered produce (bottom left) -->
+  <g transform="translate(56,448)">
+    <ellipse cx="0" cy="30" rx="50" ry="8" fill="#000000" opacity="0.12"/>
+    <rect x="-40" y="0" width="80" height="34" rx="4" fill="#B07A43"/>
+    <g stroke="#8A5A2B" stroke-width="2"><path d="M-22,0 V34 M0,0 V34 M22,0 V34"/></g>
+    <g fill="#E89A1F"><ellipse cx="-22" cy="-2" rx="11" ry="9"/><ellipse cx="0" cy="-4" rx="11" ry="9"/><ellipse cx="22" cy="-2" rx="11" ry="9"/></g>
+    <g fill="#F2B84A" opacity="0.7"><ellipse cx="-24" cy="-5" rx="3" ry="2.4"/><ellipse cx="-2" cy="-7" rx="3" ry="2.4"/><ellipse cx="20" cy="-5" rx="3" ry="2.4"/></g>
+    <g fill="#3F8A3C"><path d="M-22,-10 q2,-6 7,-6 q-1,5 -7,6Z"/><path d="M0,-12 q2,-6 7,-6 q-1,5 -7,6Z"/></g>
+    <!-- stray tomatoes on ground -->
+    <g fill="#E23B26"><circle cx="-46" cy="30" r="6"/><circle cx="48" cy="28" r="6"/></g>
+    <g fill="#3F9A45"><circle cx="-46" cy="25" r="1.6"/><circle cx="48" cy="23" r="1.6"/></g>
+  </g>
+</svg>
