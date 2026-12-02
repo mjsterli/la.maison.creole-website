@@ -16,8 +16,8 @@ Requirements:
 - Use the date that I run the social media post generator as a reference for looking up festivals, holidays or events
 - When creating the social media post, create a folder with the current date in the format of 'mm.dd.yyyy'. Inside of that folder, create a folder for each social media site labeling the folding with the name of the social media site. Inside of that folder, put all of the assets in that folder for the social media post.
 - To be able to generate these posts, I would like to invoke a bash script. The bash script will take a parameter in to either use claude or codex to generate the social media posts. I am not using the api but the claude or codex cli.
-- Don't use any of the asset images for social media posts. Try generating images when you can't find any images online relative to the event. If 50% or more of the image is an abstract background, pleaes generate a graphic picture of the event. Use the context of the event to create the graphic image.
-- When using the logo to generate images, only use the logo 'la.maison.creole.logo-v1.svg'
+- Generate original event artwork using `image-generation-guide.md`: choose abstract (no people or faces), illustrated (people and faces), mixed (alternate between events), or both (two versions of every event). Default to titled abstract artwork. Research the event before generating its visual concept. Use the approved campaign images as style references.
+- Use the built-in image tool when available. If unavailable, save the briefs, exact prompts and captions and report artwork as pending. Do not substitute stock photos, ImageMagick templates, gradients, or icon drawings. Keep booking details in the caption and omit logos from generated art.
 - Put all generated 'dated-post folders' in a folder called 'posts'. Example -> posts/06.01.2026, posts/05.31.2026
 
 Social channels:

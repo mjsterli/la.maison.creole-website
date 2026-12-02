@@ -3,8 +3,9 @@
 The reusable format for La Maison Creole social posts (caption copy, CTA, hashtags,
 first comment).
 
-> Note: this is for the **post copy itself**. For formatting an *AI/LLM prompt* that
-> generates copy, see `prompt-template.codex.md` instead.
+> This describes the post copy. The scripts use [generation-brief.md](generation-brief.md)
+> for platform-specific captions and [image-generation-guide.md](image-generation-guide.md)
+> for researched illustrated or abstract event artwork. See [README.md](README.md) to run them.
 
 ## Format
 
